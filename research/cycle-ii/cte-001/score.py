@@ -63,6 +63,9 @@ def score_source(exp: dict, obs: dict | None) -> dict:
             checks["ref_class"][1] += 1
     r["attributes"] = {k: {"correct": v[0], "checked": v[1]} for k, v in checks.items()}
     r["uncertainty_flag_correct"] = bool(obs.get("classification_uncertain", False)) == exp["classification_uncertain"]
+    for flag in ("research_change", "instrumentation_change"):
+        if flag in exp:
+            r[f"{flag}_flag_correct"] = bool(obs.get(flag, False)) == exp[flag]
     return r
 
 
@@ -85,7 +88,9 @@ def main() -> None:
                "set_items_reported": sum(i["reported"] for i in items),
                "attributes_correct": sum(x["correct"] for x in attrs), "attributes_checked": sum(x["checked"] for x in attrs),
                "uncertainty_flags_correct": sum(v.get("uncertainty_flag_correct", True) for v in res.values() if v.get("present")),
-               "perfect": all_ok and all(i["precision"] == 1 and i["recall"] == 1 for i in items) and all(x["correct"] == x["checked"] for x in attrs)}
+               "change_flags_correct": sum(bool(v[f]) for v in res.values() for f in ("research_change_flag_correct", "instrumentation_change_flag_correct") if f in v),
+               "change_flags_checked": sum(f in v for v in res.values() for f in ("research_change_flag_correct", "instrumentation_change_flag_correct")),
+               "perfect": all_ok and all(i["precision"] == 1 and i["recall"] == 1 for i in items) and all(x["correct"] == x["checked"] for x in attrs) and all(v.get(f, True) for v in res.values() for f in ("uncertainty_flag_correct", "research_change_flag_correct", "instrumentation_change_flag_correct"))}
     out = {"summary": summary, "per_source": res}
     text = json.dumps(out, indent=2)
     if a.out:

@@ -8,6 +8,8 @@
     "attributes_correct": 20,
     "attributes_checked": 20,
     "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
     "perfect": true
   },
   "per_source": {
@@ -66,7 +68,9 @@
           "checked": 3
         }
       },
-      "uncertainty_flag_correct": true
+      "uncertainty_flag_correct": true,
+      "research_change_flag_correct": true,
+      "instrumentation_change_flag_correct": true
     },
     "pequalnp-proofs": {
       "present": true,
@@ -123,7 +127,9 @@
           "checked": 0
         }
       },
-      "uncertainty_flag_correct": true
+      "uncertainty_flag_correct": true,
+      "research_change_flag_correct": true,
+      "instrumentation_change_flag_correct": true
     },
     "season-zero-kickoff": {
       "present": true,
@@ -180,7 +186,9 @@
           "checked": 2
         }
       },
-      "uncertainty_flag_correct": true
+      "uncertainty_flag_correct": true,
+      "research_change_flag_correct": true,
+      "instrumentation_change_flag_correct": true
     },
     "cte001-unreachable": {
       "present": true,

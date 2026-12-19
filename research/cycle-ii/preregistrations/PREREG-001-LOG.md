@@ -77,3 +77,11 @@ The comparison protocol was registered **before any comparison run**: [CTE-001](
 - **Cold run in the harness:** 578 s. Serving the 1.4 GB partial pequalnp copy from a local remote is slow.
 - **Protocol additions:** reporting rules (cold and warm reported separately; five runs show preliminary variance, not tails; every arm graded on the independent key), arm D in the arm table, and the scaling plan.
 - **Unchanged:** `L_t` stays at 33 h.
+
+### 2026-12-19, about 18:15 EST: calibration and generalization separated
+
+- **Protocol §3a:** the calibration fixture (seen before the freeze) establishes correctness only. An **unseen fixture G1** comes from the same predeclared change categories, with seed `sha256("CTE-001-G1:" + frozen commit + ":" + M1-passing receipt)`. That seed cannot be known before the freeze.
+- **Fixed now:** the generator, scorer and calibration-key hashes.
+- **Generator checks on test seeds** fixed two generator bugs: annotated tags used as branch bases, and empty plans.
+- **Protocol §3b:** computational compression (arms A–C) and causal compression (arm D) are named separately.
+- **Unchanged:** `L_t` stays at 33 h.

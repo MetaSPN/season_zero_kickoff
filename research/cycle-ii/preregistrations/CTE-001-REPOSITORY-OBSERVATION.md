@@ -39,6 +39,46 @@ Live repositories change between runs, so arms are compared on a **frozen plante
 
 **The answer key is known by construction**, from the script that planted the changes. It does not come from the watcher, so arm C is not graded against itself.
 
+### 3a. Calibration and generalization
+
+The calibration fixture was used to check the watcher **before** the freeze, so it can establish correctness but not generalization. The protocol therefore separates four tests:
+
+| Test | Establishes |
+| :--- | :--- |
+| Calibration fixture (§3, seen before freeze) | Correctness against known requirements |
+| **Unseen fixture G1** (generated after freeze) | Transfer to unfamiliar instances of the same predeclared change categories |
+| Repeated executions | Performance variance |
+| Adoption by a new operator (arm D) | Reproduction of the capability |
+
+**The unseen fixture is drawn from the predeclared change categories** in `research/cycle-ii/cte-001/build_snapshot.py` (`CHANGE_CATEGORIES`), using a **reserved seed that cannot be known until after the freeze**:
+
+`seed_G1 = sha256("CTE-001-G1:" + <commit sha tagged cte-001/watcher-v1> + ":" + <payload_sha256 of the run receipt that passed M1>)`, as lowercase hex.
+
+Both inputs are fixed by events on or after 2026-12-20, and anyone can verify them. Nothing has to be kept secret.
+
+**Versions fixed now, before the seed exists.** The generator and scorer may not change before G1 is scored:
+- generator `build_snapshot.py`, sha256 `fc6fcf7759138c06fb81a6c34b24569d91ac26bfb90af0dfa706afba318720ff`;
+- scorer `score.py`, sha256 `dff8f5cd3b91879509d5061d94e52e56e51239584c87b37ec17fc9d2e3db88b0`;
+- calibration answer key, sha256 `6b19a8d89a845704d2ce95df9cdf13f67e0095e1356308f67b72ab4919736960`.
+
+**Generator checks done before the freeze, on test seeds only (not the reserved seed):**
+- seeds `7e57` and `1`–`5` all build;
+- on seed `7e57` the unfrozen watcher and the generator's answer key agree perfectly;
+- with 256-bit hash seeds, the unchanged source is drawn uniformly (about 1,000 of 3,000 each).
+
+These checks fixed two generator bugs:
+- annotated tags were used as branch bases;
+- a source could draw an empty plan. Only the drawn unchanged source may now be untouched.
+
+Arms A, B and C are each scored on **both** fixtures. Calibration and G1 results are reported separately.
+
+### 3b. Two kinds of compression
+
+- **Computational compression** (arms A, B, C): how much less the compiled watcher costs than an agent, for an equivalent result on the same fixture.
+- **Causal compression** (arm D): how much less a new operator must learn and do to acquire the capability: deploy it, verify it on G1, repair a planted fault, and extend the watchlist.
+
+The cycle being measured is: discover → compile → independently verify → freeze → distribute → measure inheritance.
+
 ## 4. Freeze
 
 The watcher is **frozen as the CTE-001 benchmark baseline once M1's acceptance test passes** (two consecutive daily observations; earliest 2026-12-20):
