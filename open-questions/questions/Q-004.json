@@ -31,6 +31,11 @@
       "claim_id": "clm-openscore-001",
       "route_status": "rejected",
       "rationale": "Open Score found no evidence that White Mirror encodes computational instructions."
+    },
+    {
+      "claim_id": "clm-cc-005",
+      "route_status": "tentative",
+      "rationale": "Compiling solver structure into reusable artifacts is a transfer route; hypothesis, not run; NEG-002, NEG-003, NEG-022 are boundaries."
     }
   ],
   "negative_evidence": [
@@ -41,7 +46,8 @@
   "partial_resolutions": [],
   "available_tools": [
     "STO Phase II correspondence verifier",
-    "SSX-003C3 benchmark suite"
+    "SSX-003C3 benchmark suite",
+    "Cycle II layer-2 research note (research/cycle-ii/CAUSAL_COMPRESSION_AND_TEMPORAL_VELOCITY.md)"
   ],
   "next_falsifiable_task": "Qualify an independently occurring public scientific dataset against strict STO-003B decoy and caching baselines, or formally document abstention."
 }

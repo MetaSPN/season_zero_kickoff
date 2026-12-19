@@ -31,6 +31,21 @@
       "claim_id": "clm-launch-s0-001",
       "route_status": "tentative",
       "rationale": "Provisional Season 0 operational plan; no empirical human results yet."
+    },
+    {
+      "claim_id": "clm-cc-006",
+      "route_status": "tentative",
+      "rationale": "Temporal velocity as a measure of verified progress; proposal."
+    },
+    {
+      "claim_id": "clm-cc-008",
+      "route_status": "tentative",
+      "rationale": "Capability growth in others without the teacher's presence; proposal, unmeasured."
+    },
+    {
+      "claim_id": "clm-cc-009",
+      "route_status": "tentative",
+      "rationale": "Public goals as preregistered experiments; proposal; no goal preregistered (MIS-013)."
     }
   ],
   "negative_evidence": [
@@ -41,7 +56,8 @@
   "partial_resolutions": [],
   "available_tools": [
     "MetaSPN Season 0 contributor templates",
-    "Append-only temporal discovery ledger"
+    "Append-only temporal discovery ledger",
+    "Cycle II layer-2 research note (research/cycle-ii/CAUSAL_COMPRESSION_AND_TEMPORAL_VELOCITY.md)"
   ],
   "next_falsifiable_task": "Run a formal O(N) vs O(N^2) scaling test on TSX-019 across N in {10, 30, 100, 300} and collect the first consenting pilot measurements in Season 0."
 }

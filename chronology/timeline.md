@@ -27,6 +27,8 @@
 
 - **`2026-12-19` (`evt-20261219-th-001` … `evt-20261219-th-007`)** — **Cycle II seed recorded:** Leo Guinan's temporal-hardness proposal and the solver/observer asymmetry framework ([research note](../research/cycle-ii/TEMPORAL_HARDNESS_AND_ASYMMETRY.md); `clm-th-001`…`clm-th-005`). The monotonicity step is internally verified as elementary; everything else is `proposal`/`hypothesis`, unreviewed. Linked to Q-003 (`tentative`) and to the earlier non-novelty audit (`rel-006`). Gaps `MIS-010`, `MIS-011`. Attribution to Steph Macurdy confirmed later the same day (`evt-20261219-th-008`).
 
+- **`2026-12-19` (`evt-20261219-cc-001` … `evt-20261219-cc-013`)** — **Cycle II layer 2 recorded:** causal compression and temporal velocity ([research note](../research/cycle-ii/CAUSAL_COMPRESSION_AND_TEMPORAL_VELOCITY.md); `clm-cc-001`…`clm-cc-009`, all proposal/hypothesis, unreviewed). Builds on the merged layer 1 (`d4b03d1`) without changing it. Bounded by Cycle I negatives `NEG-002`, `NEG-003`, `NEG-017`, `NEG-021`, `NEG-022` (`rel-008`, `rel-012`). Gaps `MIS-012`, `MIS-013`. Release checksums regenerated after layer 1 left them stale (`COR-006`).
+
 ---
 
 ## Epoch C — Future Append-Only Updates (`> 2026-12-19`)

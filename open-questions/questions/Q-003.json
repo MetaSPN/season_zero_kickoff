@@ -51,6 +51,41 @@
       "claim_id": "clm-th-004",
       "route_status": "tentative",
       "rationale": "Proposed net-return measure R_n for an observation under full-lifecycle accounting; hypothesis."
+    },
+    {
+      "claim_id": "clm-cc-001",
+      "route_status": "tentative",
+      "rationale": "Timespace geometry: memory-dependent effective distance; proposal."
+    },
+    {
+      "claim_id": "clm-cc-002",
+      "route_status": "tentative",
+      "rationale": "Fold net value; proposal; bounded by NEG-021."
+    },
+    {
+      "claim_id": "clm-cc-003",
+      "route_status": "tentative",
+      "rationale": "Accountable work separates authorized reuse from bypass; proposal."
+    },
+    {
+      "claim_id": "clm-cc-004",
+      "route_status": "tentative",
+      "rationale": "Coordination objective with independent sensors; proposal."
+    },
+    {
+      "claim_id": "clm-cc-005",
+      "route_status": "tentative",
+      "rationale": "Solver compilation into cheap artifacts; hypothesis bounded by NEG-002/003/022."
+    },
+    {
+      "claim_id": "clm-cc-006",
+      "route_status": "tentative",
+      "rationale": "Temporal velocity of remaining cost to a goal; proposal."
+    },
+    {
+      "claim_id": "clm-cc-007",
+      "route_status": "tentative",
+      "rationale": "Causal compression factor M; proposal."
     }
   ],
   "negative_evidence": [
@@ -64,7 +99,8 @@
   "available_tools": [
     "Cycle I SHA-256 verified experiment suites",
     "MetaSPN Season 0 pilot protocol",
-    "Cycle II research note: research/cycle-ii/TEMPORAL_HARDNESS_AND_ASYMMETRY.md"
+    "Cycle II research note: research/cycle-ii/TEMPORAL_HARDNESS_AND_ASYMMETRY.md",
+    "Cycle II layer-2 research note (research/cycle-ii/CAUSAL_COMPRESSION_AND_TEMPORAL_VELOCITY.md)"
   ],
   "next_falsifiable_task": "Run independent worst-case behavioral parameter sweeps on TSX-017 through TSX-021 and measure empirical reuse multipliers in the Season 0 pilot."
 }

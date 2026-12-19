@@ -9,9 +9,13 @@
 From inside `RELEASE_CANDIDATE/`:
 
 ```bash
-# Verify every file in this release candidate against SHA256SUMS
+# SHA256SUMS is the v0.1.1 freeze manifest. Verify it at the tag it was frozen with:
+git checkout v0.1.1-season-0-published
 shasum -a 256 -c SHA256SUMS
+git checkout -   # return to your branch
 ```
+
+> **Note (COR-006):** files changed after the freeze, such as the append-only ledgers and Cycle II notes, are not covered by `SHA256SUMS` and will not match it on `main`. Their history is tracked in `chronology/` and `CORRECTIONS.md`.
 
 > **Note:** Checksum verification confirms exact byte integrity; it does **not** constitute an independent rerun of synthetic experiments or proof of mathematical claims.
 
