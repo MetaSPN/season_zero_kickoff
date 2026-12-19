@@ -1,0 +1,221 @@
+{
+  "schema_version": "0.1",
+  "generated_at_utc": "2026-12-19T00:22:00Z",
+  "freeze_cutoff_local": "2026-12-18T19:16:42-05:00",
+  "timezone": "America/New_York",
+  "cost_unit_policy": "Strict multi-unit vector; null means unmeasured (never zero); proxies are never converted to physical Joules.",
+  "envelopes": [
+    {
+      "study_id": "STD-CYCLE-I-SSCO",
+      "program_id": "PRG-01",
+      "title": "Cycle I Sensor-Solver & Temporal-Social Economics Corpus (SSX-001A through TSX-021)",
+      "claim_type": "synthetic_simulation",
+      "verification_status": "internally_verified_manifest_ok",
+      "completion_status": "frozen_complete",
+      "primary_artifacts": [
+        "research/cycle-i/CORPUS_CONSOLIDATION_CYCLE_I.md",
+        "research/cycle-i/THE_ECONOMICS_OF_ACCUMULATED_INTELLIGENCE.md",
+        "research/cycle-i/CYCLE_I_MANIFEST.sha256"
+      ],
+      "manifest_integrity": {
+        "master_entries_ok": 41,
+        "master_entries_total": 41,
+        "sub_manifests_ok": 35,
+        "sub_manifest_entries_ok": 336,
+        "phase1_manifest_raw_ok": 0,
+        "phase1_manifest_prefix_mapped_ok": 23,
+        "unique_verified_files": 394,
+        "note": "Checksum verification binds bytes only; not an independent rerun or proof of behavioral validity."
+      },
+      "comparators": [
+        "Direct solver without cached structural sensors (SSX)",
+        "Warm modular Boolean synthesis (FNI)",
+        "Integrated Activity baseline A and MVP Gitwood B (TSX-003/004)",
+        "Static assurance S0 and flat dividend A1 (TSX-005/006)",
+        "Digital-only L0 and centralized L1 vs physical storefronts (TSX-007/008)",
+        "Pre-funded O0, subscription O1, demand-funded O2 vs self-funding factory O3 (TSX-012/013)",
+        "Matched flat archive A1 vs relational Fold A2 (TSX-015)",
+        "Model G2 vs frozen-node network G3 under 85% OOD novelty (TSX-016)"
+      ],
+      "tests_documented": {
+        "status": "passed_at_freeze",
+        "details": "36 preregistered experiments with floating-point accounting invariants (< 1e-8) and SHA-256 manifests."
+      },
+      "tests_rerun_in_release_prep": {
+        "status": "not_rerun",
+        "reason": "No new experiments or reruns required for frozen Cycle I during staging; manifest integrity verified 100%."
+      },
+      "resource_receipt": {
+        "usd": null,
+        "tokens": null,
+        "cpu_seconds": null,
+        "wall_clock_seconds": null,
+        "storage_bytes": null,
+        "measured_energy_joules": null,
+        "human_minutes": null,
+        "notes": "Synthetic local Python runs; exact aggregate compute/human time not uniformly logged across all 36 sub-experiments; physical energy unmeasured."
+      },
+      "preserved_negative_results": [
+        "NEG-001", "NEG-002", "NEG-005", "NEG-006", "NEG-007", "NEG-008",
+        "NEG-009", "NEG-012", "NEG-013", "NEG-014", "NEG-015", "NEG-018",
+        "NEG-020", "NEG-021", "NEG-022", "NEG-023", "NEG-024", "NEG-025"
+      ],
+      "unresolved_questions": [
+        "Behavioral parameter sensitivity in TSX-017 through TSX-021 under adversarial sweeps",
+        "Formal O(N) vs O(N^2) trust-repair scaling across N in {10, 30, 100, 300} (TSX-019 fixed N=30)",
+        "Multi-round learning sniper equilibrium against early-pledger rebates (TSX-010/011A)",
+        "Real-world physical lease, regulatory escrow, and human re-onboarding friction"
+      ]
+    },
+    {
+      "study_id": "STD-TDO-WATCH",
+      "program_id": "PRG-03",
+      "title": "Temporal Dynamics Observatory — P vs NP Research Watch (pequalnp.com)",
+      "claim_type": "empirically_observed",
+      "verification_status": "dormant_observation_unavailable",
+      "completion_status": "operational_dormant",
+      "primary_artifacts": [
+        "snapshots/2026-11-30..2026-12-18 (local observatory)",
+        "state/dormancy_state.json (archived in PRIVATE_ARCHIVE)"
+      ],
+      "comparators": [
+        "Active remote collection baseline (2026-11-30 to 2026-12-03) vs pre-acquisition dormant mode (2026-12-04 to 2026-12-18)"
+      ],
+      "tests_documented": {
+        "status": "passed_at_freeze",
+        "details": "Deterministic pipeline with 15 consecutive dormant runs verified."
+      },
+      "tests_rerun_in_release_prep": {
+        "status": "not_rerun",
+        "reason": "Offline staging freeze; no network calls permitted."
+      },
+      "resource_receipt": {
+        "usd": 0.0,
+        "tokens": 0,
+        "cpu_seconds": 0.5405,
+        "wall_clock_seconds": 0.2933,
+        "storage_bytes": null,
+        "measured_energy_joules": null,
+        "human_minutes": null,
+        "notes": "Latest dormant run (2026-12-18T13:01:40Z): 0 network bytes, 4 remote attempts avoided, LLM semantic pass disabled."
+      },
+      "preserved_negative_results": ["NEG-034"],
+      "unresolved_questions": [
+        "Upstream commit delta on github.com/open-goat/pequalnp-proofs since 2026-12-04 (18-day max observation gap)"
+      ]
+    },
+    {
+      "study_id": "STD-STO-PHASE2",
+      "program_id": "PRG-06",
+      "title": "Structural Transfer Observatory (STO-001 through STO-003C)",
+      "claim_type": "empirically_observed",
+      "verification_status": "verified_with_correction",
+      "completion_status": "phase_ii_complete_gated",
+      "primary_artifacts": [
+        "structural-transfer-observatory/PHASE-II-OBSERVATION-FIRST-REPORT.md",
+        "structural-transfer-observatory/sto-003/PREREGISTRATION.sha256",
+        "structural-transfer-observatory/sto-c/PREREGISTRATION-003C.sha256"
+      ],
+      "comparators": [
+        "Direct solving with optimized baseline vs cheap descriptors vs staged recognition + exact certification",
+        "Prepared-lease mechanism vs direct caching (STO-002A analytical comparison)"
+      ],
+      "tests_documented": {
+        "status": "passed_with_correction",
+        "details": "STO-001C committed numbers corrected in commit 6805e82; STO-003B returned documented qualification failure."
+      },
+      "tests_rerun_in_release_prep": {
+        "status": "not_rerun",
+        "reason": "Preregistration SHA-256 hashes verified (2/2 OK); frozen repo untouched."
+      },
+      "resource_receipt": {
+        "usd": 0.0,
+        "tokens": 0,
+        "cpu_seconds": null,
+        "wall_clock_seconds": null,
+        "storage_bytes": null,
+        "measured_energy_joules": null,
+        "human_minutes": null,
+        "notes": "Local runs with zero paid API calls; physical energy unmeasured."
+      },
+      "preserved_negative_results": ["NEG-028"],
+      "unresolved_questions": [
+        "Whether any independently occurring (non-apparatus) physical dataset passes strict STO-003B qualification"
+      ]
+    },
+    {
+      "study_id": "STD-CROSS-RAD-001",
+      "program_id": "PRG-09",
+      "title": "Cross-Program Bounded Literature Mapping & Scientific Citation Audit",
+      "claim_type": "empirically_observed",
+      "verification_status": "internally_verified",
+      "completion_status": "frozen_complete",
+      "primary_artifacts": [
+        "cross-program-literature-audit/LITERATURE_AUDIT_REPORT.md",
+        "cross-program-literature-audit/CONTRADICTORY_EVIDENCE_REGISTER.md"
+      ],
+      "comparators": [
+        "24 admitted primary literature sources across 10 deep mathematical comparisons"
+      ],
+      "tests_documented": {
+        "status": "passed_at_freeze",
+        "details": "All 5 frozen sibling programs untouched (Modified=False)."
+      },
+      "tests_rerun_in_release_prep": {
+        "status": "not_rerun",
+        "reason": "Read-only audit already frozen at commit 2314e28."
+      },
+      "resource_receipt": {
+        "usd": null,
+        "tokens": null,
+        "cpu_seconds": null,
+        "wall_clock_seconds": 240.0,
+        "storage_bytes": null,
+        "measured_energy_joules": null,
+        "human_minutes": null,
+        "notes": "~4 min wall clock reported out of 120 min budget; 14/30 search queries consumed."
+      },
+      "preserved_negative_results": ["NEG-027"],
+      "unresolved_questions": [
+        "External peer review of operational accounting contributions outside classical theorem novelty"
+      ]
+    },
+    {
+      "study_id": "STD-SEASON-ZERO-002",
+      "program_id": "PRG-08",
+      "title": "Season Zero Live Collective Intelligence Benchmark (Phase 4)",
+      "claim_type": "empirically_observed",
+      "verification_status": "internally_verified",
+      "completion_status": "frozen_complete",
+      "primary_artifacts": [
+        "season-zero-live/COLLECTIVE_INTELLIGENCE_LEADERBOARD.md",
+        "season-zero/PREREGISTERED_SEASON_ZERO_PROTOCOL.md"
+      ],
+      "comparators": [
+        "Best fixed individual model (claude_haiku: 4/5 valid, 1.183 cr, 18,279 ms) vs heterogeneous collective composition (local_cap + deepseek_flash_ref: 5/5 valid, 0.078 cr)"
+      ],
+      "tests_documented": {
+        "status": "passed_at_freeze",
+        "details": "All participating branches including losing candidates charged in full."
+      },
+      "tests_rerun_in_release_prep": {
+        "status": "not_rerun",
+        "reason": "Requires live provider API calls, which are prohibited during offline freeze."
+      },
+      "resource_receipt": {
+        "usd": 0.001183,
+        "tokens": null,
+        "cpu_seconds": null,
+        "wall_clock_seconds": 18.279,
+        "storage_bytes": null,
+        "measured_energy_joules": null,
+        "human_minutes": null,
+        "notes": "Baseline settled credits reported in leaderboard (0.078 cr optimal collective vs 1.183 cr single model); physical energy unmeasured."
+      },
+      "preserved_negative_results": [],
+      "unresolved_questions": [
+        "Generalization beyond the 5-task benchmark to open-ended human-in-the-loop MetaSPN challenges"
+      ]
+    }
+  ]
+}

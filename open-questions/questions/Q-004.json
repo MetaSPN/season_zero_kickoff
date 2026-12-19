@@ -1,0 +1,47 @@
+{
+  "schema_version": "0.1",
+  "question_id": "Q-004",
+  "title": "Verifiable Structural Transfer Across Problem Families",
+  "category": "engineering_challenge",
+  "status": "open",
+  "status_checked_at": "2026-12-18",
+  "canonical_definition": "Can an automated system discover, certify, and transfer structural correspondences between distinct problem families (including real physical or empirical datasets) with positive net savings after charging blind mapping, decoy rejection, and fallback costs?",
+  "known_assumptions": [
+    "Generator truth is strictly separated from recognition input",
+    "Certificates must preserve the target observable, not merely cheap graph descriptors"
+  ],
+  "authoritative_sources": [
+    {
+      "label": "Structural Transfer Observatory Phase II Report (2026-12-14)",
+      "url": "CORPUS_INDEX.md"
+    },
+    {
+      "label": "Cycle I SSX-003C3 Cross-Family Transfer Ledger",
+      "url": "research/cycle-i/CORPUS_CONSOLIDATION_CYCLE_I.md"
+    }
+  ],
+  "resolution_criteria": "At least one independently occurring non-apparatus dataset passes strict STO-003B qualification AND demonstrates positive net transfer savings against an optimized direct-solving and caching baseline on held-out tasks.",
+  "related_claims": [
+    {
+      "claim_id": "clm-sto-001",
+      "route_status": "rejected",
+      "rationale": "STO-003B returned a documented qualification failure (0 physically measured atlas families); STO-002A stayed unexecuted because caching beat prepared leases analytically."
+    },
+    {
+      "claim_id": "clm-openscore-001",
+      "route_status": "rejected",
+      "rationale": "Open Score found no evidence that White Mirror encodes computational instructions."
+    }
+  ],
+  "negative_evidence": [
+    "NEG-006 (SSX-003C3): Asymmetric transfer matrix with negative transfer on E8.",
+    "NEG-028 (STO-003B): Documented qualification failure on real physical datasets.",
+    "NEG-033 (Open Score): No evidence of encoded computational structure."
+  ],
+  "partial_resolutions": [],
+  "available_tools": [
+    "STO Phase II correspondence verifier",
+    "SSX-003C3 benchmark suite"
+  ],
+  "next_falsifiable_task": "Qualify an independently occurring public scientific dataset against strict STO-003B decoy and caching baselines, or formally document abstention."
+}

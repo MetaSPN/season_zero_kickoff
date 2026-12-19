@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "artifact.schema.json",
+  "title": "Artifact",
+  "type": "object",
+  "required": [
+    "locator",
+    "sha256",
+    "license"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "locator": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

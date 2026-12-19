@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "news_digest.schema.json",
+  "title": "NewsDigest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "digest_id",
+    "cutoff_utc",
+    "no_material_update",
+    "manifest",
+    "stories",
+    "corrections",
+    "negative_results",
+    "candidate_connections",
+    "unresolved_questions",
+    "completeness_gaps",
+    "resource_accounting"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "digest_id": {
+      "type": "string"
+    },
+    "cutoff_utc": {
+      "type": "string"
+    },
+    "no_material_update": {
+      "type": "boolean"
+    },
+    "manifest": {
+      "type": "object"
+    },
+    "stories": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "corrections": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "negative_results": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "candidate_connections": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "unresolved_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "completeness_gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "resource_accounting": {
+      "$ref": "cost_receipt.schema.json"
+    }
+  }
+}

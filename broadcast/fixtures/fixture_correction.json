@@ -1,0 +1,30 @@
+{
+  "input_id": "fixture-correction-day",
+  "synthetic_fixture": true,
+  "cutoff_utc": "2026-12-22T12:00:00Z",
+  "attribution": ["MetaSPN Newsroom Offline Fixture"],
+  "events": [
+    {
+      "schema_version": "0.1",
+      "event_id": "evt-mock-cor-001",
+      "event_type": "correction",
+      "claim_id": "clm-cycle1-001",
+      "actor_ids": ["act-mock-external-reviewer"],
+      "question_ids": ["Q-003"],
+      "occurred_at": "2026-12-22T11:00:00Z",
+      "first_documented_at": "2026-12-22T11:00:00Z",
+      "public_disclosed_at": "2026-12-22T11:00:00Z",
+      "recorded_at": "2026-12-22T12:00:00Z",
+      "time_precision": "hour",
+      "claim_type": "empirically_observed",
+      "verification_status": "verified_with_correction",
+      "summary": "SYNTHETIC FIXTURE CORRECTION: Supersedes evt-mock-ext-001 after discovering a seed-indexing discrepancy; original record preserved for audit.",
+      "assumptions": ["Synthetic offline test fixture only"],
+      "evidence": [{"locator": "CORRECTIONS.md", "sha256": null, "license": "CC-BY-4.0-proposed"}],
+      "resource_receipt": null,
+      "supersedes": ["evt-mock-ext-001"],
+      "visibility": "public"
+    }
+  ],
+  "completeness_gaps": []
+}

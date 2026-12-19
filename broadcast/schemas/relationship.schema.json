@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "relationship.schema.json",
+  "title": "ClaimRelationship",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "relationship_id",
+    "source_claim_id",
+    "target_claim_id",
+    "relationship_type",
+    "assumptions",
+    "method",
+    "counterexamples",
+    "confidence",
+    "reviewer",
+    "evidence",
+    "recorded_at",
+    "cost_receipt",
+    "visibility"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "relationship_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "source_claim_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "target_claim_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "relationship_type": {
+      "enum": [
+        "same_under_assumptions",
+        "partial_overlap",
+        "generalization",
+        "specialization",
+        "independent_rediscovery",
+        "transfer",
+        "contradiction",
+        "unknown"
+      ]
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "method": {
+      "type": "string"
+    },
+    "counterexamples": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        "unknown"
+      ]
+    },
+    "reviewer": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "recorded_at": {
+      "type": "string"
+    },
+    "cost_receipt": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "cost_receipt.schema.json"
+        }
+      ]
+    },
+    "visibility": {
+      "enum": [
+        "public",
+        "private",
+        "restricted"
+      ]
+    }
+  }
+}

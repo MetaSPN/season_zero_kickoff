@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1",
+  "question_id": "Q-006",
+  "title": "Physically Measured Energy Efficiency of Persistent Knowledge Networks",
+  "category": "empirical_target",
+  "status": "open",
+  "status_checked_at": "2026-12-18",
+  "canonical_definition": "When physical energy consumption is directly measured in Joules (via calibrated hardware telemetry, never token proxies), under what workload regimes does dormant relational preservation outperform hot inference or repeated recomputation?",
+  "known_assumptions": [
+    "Direct hardware energy measurement (RAPL, calibrated wall wattmeter, or datacenter meter)",
+    "Strict separation of Joules, wall-clock seconds, tokens, and USD"
+  ],
+  "authoritative_sources": [
+    {
+      "label": "Cycle I TSX-014 & TSX-015 Synthetic Energy Winter Studies",
+      "url": "research/cycle-i/THE_ECONOMICS_OF_ACCUMULATED_INTELLIGENCE.md"
+    },
+    {
+      "label": "MISSING.md (MIS-008: Unmeasured Physical Energy)",
+      "url": "MISSING.md"
+    }
+  ],
+  "resolution_criteria": "Hardware-metered Joule benchmarks comparing dormant relational archives, flat archives, and recomputation under matched accuracy and staleness constraints.",
+  "related_claims": [
+    {
+      "claim_id": "clm-cycle1-001",
+      "route_status": "tentative",
+      "rationale": "TSX-014/015 model energy budgets synthetically; zero physical Joules have been measured yet."
+    }
+  ],
+  "negative_evidence": [
+    "NEG-021 (TSX-015 S2): Relational Fold loses -3.08% V/E to flat archive when archival cost is 5x.",
+    "MIS-008: All physical energy receipts in Season 0 are explicitly null (unmeasured)."
+  ],
+  "partial_resolutions": [],
+  "available_tools": [
+    "Multi-unit cost_receipt.schema.json"
+  ],
+  "next_falsifiable_task": "Attach calibrated local power telemetry to a Cycle I replication run and publish the first non-null measured_energy_joules receipt."
+}

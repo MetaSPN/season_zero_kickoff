@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "question.schema.json",
+  "title": "OpenQuestion",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "question_id",
+    "title",
+    "category",
+    "status",
+    "status_checked_at",
+    "canonical_definition",
+    "known_assumptions",
+    "authoritative_sources",
+    "resolution_criteria",
+    "related_claims",
+    "negative_evidence",
+    "partial_resolutions",
+    "available_tools",
+    "next_falsifiable_task"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "question_id": {
+      "type": "string",
+      "pattern": "^Q-[0-9]{3}$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "category": {
+      "enum": [
+        "formal_conjecture",
+        "empirical_target",
+        "engineering_challenge",
+        "normative_question"
+      ]
+    },
+    "status": {
+      "enum": [
+        "open",
+        "partial_progress",
+        "candidate_resolution",
+        "verified_within_scope",
+        "disputed",
+        "resolved_by_accepted_criteria"
+      ]
+    },
+    "status_checked_at": {
+      "type": "string"
+    },
+    "canonical_definition": {
+      "type": "string"
+    },
+    "known_assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "authoritative_sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "url"
+        ],
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "resolution_criteria": {
+      "type": "string"
+    },
+    "related_claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "claim_id",
+          "route_status",
+          "rationale"
+        ],
+        "properties": {
+          "claim_id": {
+            "type": "string"
+          },
+          "route_status": {
+            "enum": [
+              "rejected",
+              "tentative",
+              "indirect",
+              "verified_within_scope"
+            ]
+          },
+          "rationale": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "negative_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "partial_resolutions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "available_tools": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_falsifiable_task": {
+      "type": "string"
+    }
+  }
+}

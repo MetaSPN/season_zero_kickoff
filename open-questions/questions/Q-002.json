@@ -1,0 +1,29 @@
+{
+  "schema_version": "0.1",
+  "question_id": "Q-002",
+  "title": "The Riemann Hypothesis",
+  "category": "formal_conjecture",
+  "status": "open",
+  "status_checked_at": "2026-12-18",
+  "canonical_definition": "Do all non-trivial zeros of the Riemann zeta function zeta(s) have real part equal to 1/2?",
+  "known_assumptions": [
+    "Analytic continuation of zeta(s) over the complex plane C \\ {1}"
+  ],
+  "authoritative_sources": [
+    {
+      "label": "Clay Mathematics Institute \u2014 Riemann Hypothesis (Enrico Bombieri, 2000)",
+      "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+    }
+  ],
+  "resolution_criteria": "A formally accepted mathematical proof or explicit counterexample (a non-trivial zero off the critical line Re(s) = 1/2).",
+  "related_claims": [],
+  "negative_evidence": [
+    "No claim in the MetaSPN Season 0 corpus addresses or claims partial progress on the Riemann Hypothesis."
+  ],
+  "partial_resolutions": [],
+  "available_tools": [
+    "Lean 4 / Mathlib",
+    "Arbitrary-precision interval arithmetic verifiers"
+  ],
+  "next_falsifiable_task": "Index open machine-checked formalization milestones for analytic number theory prerequisites in Mathlib without making speculative closure claims."
+}

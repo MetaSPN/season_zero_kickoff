@@ -1,0 +1,59 @@
+{
+  "schema_version": "0.1",
+  "question_id": "Q-003",
+  "title": "Two-Axis Computational Economics of Accumulated Intelligence C(n, t)",
+  "category": "empirical_target",
+  "status": "partial_progress",
+  "status_checked_at": "2026-12-18",
+  "canonical_definition": "Under strict full-lifecycle accounting (charging sensing, discovery, metareasoning, verification, storage, auditing, switching, and error costs), under what empirically verifiable regimes does preserving and pruning validated relationships across history t reduce net future work compared to strongest matched baselines?",
+  "known_assumptions": [
+    "Finite instance sizes n and finite interaction histories t",
+    "Multi-unit resource accounting; proxies are not converted to physical energy"
+  ],
+  "authoritative_sources": [
+    {
+      "label": "The Economics of Accumulated Intelligence (Cycle I Working Paper, 2026-12-18)",
+      "url": "research/cycle-i/THE_ECONOMICS_OF_ACCUMULATED_INTELLIGENCE.md"
+    },
+    {
+      "label": "Temporal Dynamics Monograph v4.0/v4.1",
+      "url": "research/monograph/monograph-temporal-dynamics.md"
+    }
+  ],
+  "resolution_criteria": "Independent adversarial replication of Cycle I synthetic failure modes plus empirical validation on real-world multi-participant workloads showing positive net avoided work after all overheads.",
+  "related_claims": [
+    {
+      "claim_id": "clm-cycle1-001",
+      "route_status": "verified_within_scope",
+      "rationale": "36 preregistered synthetic experiments establish accounting invariants (< 1e-8) and six architectural mechanisms within synthetic regimes."
+    },
+    {
+      "claim_id": "clm-cycle1-neg-001",
+      "route_status": "verified_within_scope",
+      "rationale": "Documents concrete negative regimes (SSX-003B1, TSX-012 F3/F4, TSX-015 S2, TSX-016 X1/X2)."
+    },
+    {
+      "claim_id": "clm-s0-001",
+      "route_status": "indirect",
+      "rationale": "Live 5-task Season Zero Phase 4 benchmark shows heterogeneous collective composition beating best single model at lower credit cost."
+    },
+    {
+      "claim_id": "clm-met-001",
+      "route_status": "rejected",
+      "rationale": "MET-001C bounded prediction arm ended with an accepted negative result."
+    }
+  ],
+  "negative_evidence": [
+    "NEG-002 (SSX-003B1): Online per-step metareasoning loses net work.",
+    "NEG-021 (TSX-015 S2): Relational Fold loses -3.08% V/E to flat archive at 5x archival cost.",
+    "NEG-022 (TSX-016 X2): Model G2 beats frozen-node G3 by 3.30x at 85% OOD novelty."
+  ],
+  "partial_resolutions": [
+    "Cycle I synthetic corpus (394 verified files) establishes finite accounting laws and boundary failures; real-world empirical validation remains open."
+  ],
+  "available_tools": [
+    "Cycle I SHA-256 verified experiment suites",
+    "MetaSPN Season 0 pilot protocol"
+  ],
+  "next_falsifiable_task": "Run independent worst-case behavioral parameter sweeps on TSX-017 through TSX-021 and measure empirical reuse multipliers in the Season 0 pilot."
+}

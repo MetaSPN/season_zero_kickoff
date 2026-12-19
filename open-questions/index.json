@@ -1,0 +1,106 @@
+{
+  "schema_version": "0.1",
+  "generated_at_utc": "2026-12-19T00:28:00Z",
+  "status_checked_at": "2026-12-18",
+  "status_taxonomy": [
+    "open",
+    "partial_progress",
+    "candidate_resolution",
+    "verified_within_scope",
+    "disputed",
+    "resolved_by_accepted_criteria"
+  ],
+  "downgrade_policy": "Any question status may be downgraded following a superseding correction event or counterexample. New data is news, not automatically a closed problem.",
+  "questions": [
+    {
+      "question_id": "Q-001",
+      "title": "P vs NP Problem",
+      "category": "formal_conjecture",
+      "status": "open",
+      "status_checked_at": "2026-12-18",
+      "file": "questions/Q-001.json"
+    },
+    {
+      "question_id": "Q-002",
+      "title": "The Riemann Hypothesis",
+      "category": "formal_conjecture",
+      "status": "open",
+      "status_checked_at": "2026-12-18",
+      "file": "questions/Q-002.json"
+    },
+    {
+      "question_id": "Q-003",
+      "title": "Two-Axis Computational Economics of Accumulated Intelligence C(n, t)",
+      "category": "empirical_target",
+      "status": "partial_progress",
+      "status_checked_at": "2026-12-18",
+      "file": "questions/Q-003.json"
+    },
+    {
+      "question_id": "Q-004",
+      "title": "Verifiable Structural Transfer Across Problem Families",
+      "category": "engineering_challenge",
+      "status": "open",
+      "status_checked_at": "2026-12-18",
+      "file": "questions/Q-004.json"
+    },
+    {
+      "question_id": "Q-005",
+      "title": "Human Agency, Verified Feedback Gradients, and Voluntary Time Reclamation",
+      "category": "normative_question",
+      "status": "open",
+      "status_checked_at": "2026-12-18",
+      "file": "questions/Q-005.json"
+    },
+    {
+      "question_id": "Q-006",
+      "title": "Physically Measured Energy Efficiency of Persistent Knowledge Networks",
+      "category": "empirical_target",
+      "status": "open",
+      "status_checked_at": "2026-12-18",
+      "file": "questions/Q-006.json"
+    }
+  ],
+  "transfer_and_correspondence_registry": [
+    {
+      "mapping_id": "TRF-001",
+      "source_family": "Cycle I SSX-003C3 (SAT, Graph Coloring, Scheduling, Routing)",
+      "target_observable": "Net residual solver work after blind mapping and verification cost",
+      "decoy_tested": true,
+      "source_and_target_costs_charged": true,
+      "verdict": "asymmetric_partial_with_negative_transfer",
+      "evidence": "research/cycle-i/CORPUS_CONSOLIDATION_CYCLE_I.md (negative transfer recorded on E8)"
+    },
+    {
+      "mapping_id": "TRF-002",
+      "source_family": "STO-003B Structural Transfer Atlas (7 candidate families)",
+      "target_observable": "Third-party-checkable independently occurring physical process equivalence",
+      "decoy_tested": true,
+      "source_and_target_costs_charged": true,
+      "verdict": "abstained_qualification_failure",
+      "evidence": "NEGATIVE_RESULTS.md (NEG-028: 0 physically measured families; only 1 apparatus candidate)"
+    },
+    {
+      "mapping_id": "TRF-003",
+      "source_family": "Open Score / White Mirror structural proposal",
+      "target_observable": "Encoded computational instructions",
+      "decoy_tested": true,
+      "source_and_target_costs_charged": false,
+      "verdict": "abstained_no_evidence",
+      "evidence": "NEGATIVE_RESULTS.md (NEG-033: proposal only; no evidence found)"
+    }
+  ],
+  "scoring_vector_dimensions": [
+    "verified_task_progress",
+    "retained_evidence_integrity",
+    "independent_replication",
+    "out_of_distribution_generalization",
+    "full_lifecycle_resource_cost",
+    "negative_results_and_counterexamples",
+    "translation_and_teaching_quality"
+  ],
+  "scoring_invariants": [
+    "No scalar score for sheer theorem count, raw activity, or attention alone.",
+    "Evaluate claims and artifacts strictly \u2014 never intrinsic human worth."
+  ]
+}

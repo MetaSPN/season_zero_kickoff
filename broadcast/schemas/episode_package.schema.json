@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "episode_package.schema.json",
+  "title": "EpisodePackage",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "show_id",
+    "episode_id",
+    "version",
+    "parent_episode_id",
+    "segment_ids",
+    "input_digest_sha256",
+    "text_assets",
+    "media_references",
+    "voice_and_instrument_rights",
+    "attribution",
+    "source_evidence",
+    "change_notes",
+    "cost_ledger",
+    "output_paths",
+    "validation_status",
+    "review_status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "show_id": {
+      "type": "string"
+    },
+    "episode_id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "parent_episode_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "segment_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "input_digest_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "text_assets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "media_references": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "voice_and_instrument_rights": {
+      "type": "object"
+    },
+    "attribution": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "change_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cost_ledger": {
+      "$ref": "cost_receipt.schema.json"
+    },
+    "output_paths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "validation_status": {
+      "enum": [
+        "passed",
+        "failed",
+        "pending"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "draft_inputs_only",
+        "awaiting_editorial_review",
+        "approved_for_broadcast",
+        "blocked"
+      ]
+    }
+  }
+}

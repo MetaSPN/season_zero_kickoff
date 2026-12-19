@@ -1,0 +1,47 @@
+{
+  "schema_version": "0.1",
+  "question_id": "Q-005",
+  "title": "Human Agency, Verified Feedback Gradients, and Voluntary Time Reclamation",
+  "category": "normative_question",
+  "status": "open",
+  "status_checked_at": "2026-12-18",
+  "canonical_definition": "Can open collaborative research and local civic infrastructure (Gitwood / MetaSPN / Bottega Bodega) empirically increase participants' verified capability and voluntary reclaimed human time without inducing economic concentration, manipulation, or trust collapse?",
+  "known_assumptions": [
+    "Voluntary participation and consent only; zero forced cooperation",
+    "Empirical human outcomes cannot be inferred from synthetic Q-learner models alone"
+  ],
+  "authoritative_sources": [
+    {
+      "label": "Cycle I Consolidation \u2014 Minimum Viable Gitwood & MetaSPN Season 0 Pilot Protocol",
+      "url": "research/cycle-i/CORPUS_CONSOLIDATION_CYCLE_I.md"
+    },
+    {
+      "label": "Bottega Q1 Provisional Roadmap",
+      "url": "vision/BOTTEGA_Q1_ROADMAP.md"
+    }
+  ],
+  "resolution_criteria": "Empirical field measurements across consenting human participants satisfying all five Season 0 pilot metrics (reuse multiplier, realized capture, verification overhead, non-activity attribution continuity, and voluntarily reclaimed human time).",
+  "related_claims": [
+    {
+      "claim_id": "clm-cycle1-001",
+      "route_status": "tentative",
+      "rationale": "Synthetic models (TSX-017 through TSX-021) illustrate mechanisms (Agency Dividend, O(N) verified history), but require real-world human validation."
+    },
+    {
+      "claim_id": "clm-launch-s0-001",
+      "route_status": "tentative",
+      "rationale": "Provisional Season 0 operational plan; no empirical human results yet."
+    }
+  ],
+  "negative_evidence": [
+    "NEG-015 (TSX-007): Single-function physical storefronts lose value in 5/6 regimes.",
+    "NEG-023 (TSX-017): Emergent trust scarring persists even after productivity rebounds.",
+    "NEG-025 (TSX-019): Pairwise trust repair hits O(N^2) bottleneck; naive reputation wipes bleed under chronic defectors."
+  ],
+  "partial_resolutions": [],
+  "available_tools": [
+    "MetaSPN Season 0 contributor templates",
+    "Append-only temporal discovery ledger"
+  ],
+  "next_falsifiable_task": "Run a formal O(N) vs O(N^2) scaling test on TSX-019 across N in {10, 30, 100, 300} and collect the first consenting pilot measurements in Season 0."
+}

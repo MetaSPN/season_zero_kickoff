@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "forecast_outcome.schema.json",
+  "title": "ForecastAndOutcome",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "forecast_id",
+    "claim_id",
+    "forecast_date",
+    "target",
+    "resolution_criteria",
+    "stated_probability",
+    "observation_deadline",
+    "status",
+    "actual_outcome",
+    "outcome_evidence",
+    "calibration_error",
+    "subsequent_correction",
+    "visibility"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "forecast_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "claim_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "forecast_date": {
+      "type": "string"
+    },
+    "target": {
+      "type": "string"
+    },
+    "resolution_criteria": {
+      "type": "string"
+    },
+    "stated_probability": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "observation_deadline": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "unresolved",
+        "resolved_positive",
+        "resolved_negative",
+        "resolved_partial",
+        "cancelled"
+      ]
+    },
+    "actual_outcome": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "outcome_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "calibration_error": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "subsequent_correction": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "visibility": {
+      "enum": [
+        "public",
+        "private",
+        "restricted"
+      ]
+    }
+  }
+}

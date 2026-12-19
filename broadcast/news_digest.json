@@ -1,0 +1,821 @@
+{
+  "candidate_connections": [
+    {
+      "confidence": "high",
+      "counterexamples": [
+        "OTC propositions do not establish new asymptotic complexity separations"
+      ],
+      "relationship_id": "rel-001",
+      "relationship_type": "specialization",
+      "source_claim_id": "clm-crossrad-001",
+      "target_claim_id": "clm-mono-001"
+    },
+    {
+      "confidence": "high",
+      "counterexamples": [
+        "TSX-016 X2 (G2 beats G3 3.30x)",
+        "TSX-015 S2 (A2 loses -3.08% V/E to A1)",
+        "TSX-012 F3/F4 (O3 0% survival)"
+      ],
+      "relationship_id": "rel-002",
+      "relationship_type": "contradiction",
+      "source_claim_id": "clm-cycle1-neg-001",
+      "target_claim_id": "clm-cycle1-001"
+    },
+    {
+      "confidence": "medium",
+      "counterexamples": [
+        "STO-003B found 0 physically measured atlas families; SSX-003C3 observed negative transfer on E8"
+      ],
+      "relationship_id": "rel-003",
+      "relationship_type": "partial_overlap",
+      "source_claim_id": "clm-sto-001",
+      "target_claim_id": "clm-cycle1-001"
+    },
+    {
+      "confidence": "medium",
+      "counterexamples": [
+        "Small 5-task scope; untested on open-ended human collaboration"
+      ],
+      "relationship_id": "rel-004",
+      "relationship_type": "transfer",
+      "source_claim_id": "clm-s0-001",
+      "target_claim_id": "clm-cycle1-001"
+    },
+    {
+      "confidence": "low",
+      "counterexamples": [],
+      "relationship_id": "rel-005",
+      "relationship_type": "unknown",
+      "source_claim_id": "clm-ext-walter-001",
+      "target_claim_id": "clm-tdo-001"
+    }
+  ],
+  "completeness_gaps": [
+    "MIS-001: Walter's original source URL, exact wording, and mathematical scope not yet verified; held as watch entry only.",
+    "MIS-002: Independent December-drop participants' materials not yet confirmed released or cleared.",
+    "MIS-007: Temporal Dynamics Observatory P vs NP watch dormant for 13 consecutive calendar days due to environment DNS restriction.",
+    "MIS-008: Physical energy consumption (Joules) unmeasured across all Cycle I and observatory runs (null)."
+  ],
+  "corrections": [
+    {
+      "event_id": "evt-cor-001",
+      "summary": "Correction COR-001: Frozen Phase I MANIFEST.sha256 retains legacy 'research/' path prefix (0/23 raw match); stripping prefix verifies 23/23 files byte-for-byte. Historical manifest untouched.",
+      "supersedes": [
+        "evt-20261218-cycle1-001"
+      ]
+    },
+    {
+      "event_id": "evt-cor-002",
+      "summary": "Correction COR-002: Reconciled exact Cycle I counts from actual tree: 41 master entries, 35 sub-experiment manifests (336 entries), 1 Phase I manifest (23 entries), and 394 unique verified files (vs 365+ reported).",
+      "supersedes": [
+        "evt-20261218-cycle1-001"
+      ]
+    },
+    {
+      "event_id": "evt-cor-003",
+      "summary": "Correction COR-003: STO-001C previously committed numbers were found erroneous and corrected in commit 6805e82.",
+      "supersedes": [
+        "evt-20261214-sto-001"
+      ]
+    },
+    {
+      "event_id": "evt-cor-004",
+      "summary": "Correction COR-004: Open Score reopening brief named non-existent commit 2934237; actual base commit is 11a31a0 (HEAD e7b1e99).",
+      "supersedes": [
+        "evt-20261212-openscore-001"
+      ]
+    },
+    {
+      "event_id": "evt-cor-005",
+      "summary": "Correction COR-005: archive/v4.0_freeze/SHA256SUMS.json references 2 legacy relative paths absent at workspace root; monograph and release package verified directly.",
+      "supersedes": [
+        "evt-20261206-monograph-001"
+      ]
+    }
+  ],
+  "cutoff_utc": "2026-12-19T14:42:04Z",
+  "digest_id": "digest-2026-12-19-season-0-genesis",
+  "manifest": {
+    "attribution": [
+      "Leo Guinan / MetaSPN Season 0",
+      "Leo Guinan / Temporal Dynamics & Cycle I Corpus"
+    ],
+    "correction_lineage": {
+      "evt-cor-001": [
+        "evt-20261218-cycle1-001"
+      ],
+      "evt-cor-002": [
+        "evt-20261218-cycle1-001"
+      ],
+      "evt-cor-003": [
+        "evt-20261214-sto-001"
+      ],
+      "evt-cor-004": [
+        "evt-20261212-openscore-001"
+      ],
+      "evt-cor-005": [
+        "evt-20261206-monograph-001"
+      ]
+    },
+    "digest_sha256": "bb9a86bdf66c546f044e3627b96bb63dd1d6b6af652cb06739aa1bec5e285051",
+    "digest_version": "0.1",
+    "duplicates_suppressed": 0,
+    "events_gated_out": 0,
+    "source_event_hashes": {
+      "evt-20261130-tdo-001": "428a42902136ca96c1fe50283387eebc42e984c8861853df01e3d53511170722",
+      "evt-20261206-monograph-001": "eee7403f730091ebecbcc226cabbaafef5c4f2fd69631cd356461deacaf73af8",
+      "evt-20261208-crossrad-001": "dbe66b951bc42871b105b632187d83add95665e849dfef2f6a07507e7576ec92",
+      "evt-20261209-s0-001": "2f5110827553d9da44a0a84ef527666d0119f9c6286811516cee51ef46f6c578",
+      "evt-20261211-met-001": "384e8d0bb19baa2ccb99d693ab4aaf07e79005608b6035971c3b48f8017d37d3",
+      "evt-20261212-openscore-001": "6bdaafedc71d51894cdc1c88389c0310d20ae2f93e1cacf63e516fb9f2b07142",
+      "evt-20261214-sto-001": "fc37204107278e395299043c04bf7a3f8be4f9b39c194db21b04fc7bf241395d",
+      "evt-20261218-cycle1-001": "dd066f37bb112dfda41e8b7158bffac089162b1a12d9743b7691b9a4e31fef5b",
+      "evt-20261218-cycle1-neg-001": "ed39966f5a30f8eea7ca62a79844e24ed7fedbfab73110410c6e70d767251c4e",
+      "evt-20261218-tdo-dormant": "c9058432aab9302b5c8a7b11586af87e6cedfb9ef090e32fe5ff53f2d2549d95",
+      "evt-20261219-launch-001": "9ae70099b565ff4aed1f2956fda47526120a2695b834fe6991c8389ffb9b8bb5",
+      "evt-20261219-signoff-001": "855341b49eeb72e6b3797ef708aa8e512d855b0fbed2c98b162e39339d9ec3bc",
+      "evt-cor-001": "22d59d9e782704328c666db423e6c298350ca847ffbbc9d3d5d381ee8606de2c",
+      "evt-cor-002": "235de879d43d7868d9241f0ee7b0e146371b4ccb17e640e2acd540a4bd42e73d",
+      "evt-cor-003": "007ea7d815ee4f55ad27f25dfab61623e03c663bd84dcd00e0fbddb7a32b1e16",
+      "evt-cor-004": "338ad4beb97db7c3561b1edd19bb04dc97b8f0a7668ea86549418cda3ed7d235",
+      "evt-cor-005": "fe736b50d1607322953a68414cea3d07d313153944590473e1e2d7a6011e4c54",
+      "evt-watch-dec-drops-001": "8c35308c91b2f0128363103826169c27b1951453ae0427d9f30959183aea3feb",
+      "evt-watch-walter-001": "4f064ad77c879ef1b10d77a2ffac007a40d6529f16393a0cfa4ebc86811ea136"
+    },
+    "source_inputs": [
+      {
+        "file": "drop-2026-12-18-freeze.json",
+        "input_id": "drop-2026-12-18-freeze",
+        "sha256": "dff6e0f75b7863b21f50e9838c76b79dd658fddc7c05f944a8a89a9b5b8c571f"
+      },
+      {
+        "file": "delta-2026-12-19-launch.json",
+        "input_id": "delta-2026-12-19-launch",
+        "sha256": "e85c608ddc8dd663a3eb62b8ba2325f8e60949e2929e8fe3d7ad59791a276352"
+      }
+    ]
+  },
+  "negative_results": [
+    {
+      "claim_id": "clm-crossrad-001",
+      "event_id": "evt-20261208-crossrad-001",
+      "summary": "CROSS-RAD-001 bounded literature audit across 24 primary sources and 10 mathematical comparisons records zero novel mathematical theorems in OTC propositions relative to classical literature."
+    },
+    {
+      "claim_id": "clm-met-001",
+      "event_id": "evt-20261211-met-001",
+      "summary": "Observer Network Metrology MET-001C closed with an accepted negative result on bounded prediction; program frozen as reusable apparatus with no further predictive optimization authorized."
+    },
+    {
+      "claim_id": "clm-openscore-001",
+      "event_id": "evt-20261212-openscore-001",
+      "summary": "Open Score OS-003B frozen: no evidence found that White Mirror encodes computational instructions; 17% glyph-grid uncertainty remains unresolved and connection stays an unverified proposal."
+    },
+    {
+      "claim_id": "clm-sto-001",
+      "event_id": "evt-20261214-sto-001",
+      "summary": "Structural Transfer Observatory Phase II recorded a documented qualification failure on strict STO-003B (7 atlas families, 0 physically measured; only 1 apparatus candidate) and left STO-002A unexecuted after analytical comparison favored caching."
+    },
+    {
+      "claim_id": "clm-cycle1-neg-001",
+      "event_id": "evt-20261218-cycle1-neg-001",
+      "summary": "Cycle I preserved major boundary failures: SSX-003B1 online metareasoning G2 negative; TSX-007 single-function Bottega negative in 5/6 regimes; TSX-012 O3 factory 0% survival in F3/F4; TSX-015 relational Fold loses -3.08% V/E to flat archive at 5x cost; TSX-016 model beats frozen-node 3.30x at 85% OOD novelty."
+    }
+  ],
+  "no_material_update": false,
+  "resource_accounting": {
+    "cpu_seconds": null,
+    "human_minutes": null,
+    "measured_energy_joules": null,
+    "notes": "Offline deterministic Python stdlib digest; zero paid inference calls; physical energy unmeasured.",
+    "storage_bytes": null,
+    "tokens": 0,
+    "usd": 0.0,
+    "wall_clock_seconds": null
+  },
+  "schema_version": "0.1",
+  "stories": [
+    {
+      "assumptions": [
+        "Public repository and web snapshots reflect observable activity only"
+      ],
+      "claim_id": "clm-tdo-001",
+      "claim_type": "empirically_observed",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-20261130-tdo-001",
+      "event_type": "claim_recorded",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "CORPUS_INDEX.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Independent clean-room replication or counterexample contradicting the stated scope.",
+      "occurred_at": "2026-11-30T13:52:00Z",
+      "question_ids": [
+        "Q-001"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "Temporal Dynamics Observatory initiated deterministic P vs NP research watch on pequalnp.com and github.com/open-goat/pequalnp-proofs; establishes observational baseline without claiming any P vs NP resolution.",
+      "superseded_by": [],
+      "supersedes": [],
+      "time_precision": "day",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Operational accounting framework over finite computational histories"
+      ],
+      "claim_id": "clm-mono-001",
+      "claim_type": "empirically_observed",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-20261206-monograph-001",
+      "event_type": "claim_recorded",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "research/monograph/monograph-temporal-dynamics.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Independent clean-room replication or counterexample contradicting the stated scope.",
+      "occurred_at": "2026-12-06T14:54:00Z",
+      "question_ids": [
+        "Q-003"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "Consolidated Temporal Dynamics Monograph v4.0/v4.1 compresses Paper 0's 10 operational primitives into an acyclic 7-core + 3-shorthand dependency DAG with a 43-claim audited registry.",
+      "superseded_by": [
+        "evt-cor-005"
+      ],
+      "supersedes": [],
+      "time_precision": "day",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Bounded audit of 5 frozen local programs against classical complexity/information theory"
+      ],
+      "claim_id": "clm-crossrad-001",
+      "claim_type": "failed_or_null",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-20261208-crossrad-001",
+      "event_type": "verification",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "NEGATIVE_RESULTS.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "A reproducible counter-experiment beating the strongest matched baseline under full lifecycle accounting.",
+      "occurred_at": "2026-12-08T13:40:00Z",
+      "question_ids": [
+        "Q-001",
+        "Q-003"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "CROSS-RAD-001 bounded literature audit across 24 primary sources and 10 mathematical comparisons records zero novel mathematical theorems in OTC propositions relative to classical literature.",
+      "superseded_by": [],
+      "supersedes": [],
+      "time_precision": "day",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "5-task benchmark under declared provider pricing; generalization to open-ended tasks remains untested"
+      ],
+      "claim_id": "clm-s0-001",
+      "claim_type": "empirically_observed",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-20261209-s0-001",
+      "event_type": "outcome",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "research/EVIDENCE_ENVELOPES.json",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Independent clean-room replication or counterexample contradicting the stated scope.",
+      "occurred_at": "2026-12-09T13:10:00Z",
+      "question_ids": [
+        "Q-003",
+        "Q-005"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "SEASON-ZERO-002 Phase 4 benchmark: heterogeneous collective composition (local_cap + deepseek_flash_ref) achieved 5/5 valid tasks at 0.078 credits vs best single model claude_haiku at 4/5 valid and 1.183 credits, charging all losing branches.",
+      "superseded_by": [],
+      "supersedes": [],
+      "time_precision": "day",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Finite synthetic benchmark suite"
+      ],
+      "claim_id": "clm-met-001",
+      "claim_type": "failed_or_null",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-20261211-met-001",
+      "event_type": "outcome",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "NEGATIVE_RESULTS.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "A reproducible counter-experiment beating the strongest matched baseline under full lifecycle accounting.",
+      "occurred_at": "2026-12-11T15:38:00Z",
+      "question_ids": [
+        "Q-003"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "Observer Network Metrology MET-001C closed with an accepted negative result on bounded prediction; program frozen as reusable apparatus with no further predictive optimization authorized.",
+      "superseded_by": [],
+      "supersedes": [],
+      "time_precision": "day",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Metadata-only provenance check; no copyrighted book text redistributed"
+      ],
+      "claim_id": "clm-openscore-001",
+      "claim_type": "failed_or_null",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-20261212-openscore-001",
+      "event_type": "claim_recorded",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "NEGATIVE_RESULTS.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "A reproducible counter-experiment beating the strongest matched baseline under full lifecycle accounting.",
+      "occurred_at": "2026-12-12T14:22:00Z",
+      "question_ids": [
+        "Q-004"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "Open Score OS-003B frozen: no evidence found that White Mirror encodes computational instructions; 17% glyph-grid uncertainty remains unresolved and connection stays an unverified proposal.",
+      "superseded_by": [
+        "evt-cor-004"
+      ],
+      "supersedes": [],
+      "time_precision": "day",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Strict third-party-checkable physical process qualification rule"
+      ],
+      "claim_id": "clm-sto-001",
+      "claim_type": "failed_or_null",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-20261214-sto-001",
+      "event_type": "outcome",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "NEGATIVE_RESULTS.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "A reproducible counter-experiment beating the strongest matched baseline under full lifecycle accounting.",
+      "occurred_at": "2026-12-14T20:09:00Z",
+      "question_ids": [
+        "Q-004"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "Structural Transfer Observatory Phase II recorded a documented qualification failure on strict STO-003B (7 atlas families, 0 physically measured; only 1 apparatus candidate) and left STO-002A unexecuted after analytical comparison favored caching.",
+      "superseded_by": [
+        "evt-cor-003"
+      ],
+      "supersedes": [],
+      "time_precision": "day",
+      "verification_status": "verified_with_correction"
+    },
+    {
+      "assumptions": [
+        "Finite synthetic simulations with floating-point accounting invariants < 1e-8; behavioral parameters require adversarial replication"
+      ],
+      "claim_id": "clm-cycle1-001",
+      "claim_type": "synthetic_simulation",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "bounded_claim",
+      "event_id": "evt-20261218-cycle1-001",
+      "event_type": "claim_recorded",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "research/cycle-i/CORPUS_CONSOLIDATION_CYCLE_I.md",
+          "sha256": "4b844713aee44674bcdbe17a9d7705b521756a76eabbb6e8cc56f4f52ac9083d"
+        },
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "research/cycle-i/THE_ECONOMICS_OF_ACCUMULATED_INTELLIGENCE.md",
+          "sha256": "c9e440662a623c0eb0286d5c8a3ac24a0e9d1bb38017cab40d5da83577cda10b"
+        }
+      ],
+      "falsifiable_by": "Independent adversarial parameter sweep or real-world empirical pilot disproving the simulated regime.",
+      "occurred_at": "2026-12-18T21:44:00Z",
+      "question_ids": [
+        "Q-003",
+        "Q-005",
+        "Q-006"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "Cycle I frozen (SSX-001A through TSX-021, 36 preregistered synthetic experiments, no TSX-022): documents six structural failure modes and architectural countermeasures in C(n,t) under full lifecycle accounting; 394 unique files verified via SHA-256 chain. Does not settle P vs NP or prove real-world human behavior.",
+      "superseded_by": [
+        "evt-cor-001",
+        "evt-cor-002"
+      ],
+      "supersedes": [],
+      "time_precision": "minute",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Matched baselines charged full acquisition, verification, storage, and failure costs"
+      ],
+      "claim_id": "clm-cycle1-neg-001",
+      "claim_type": "failed_or_null",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-20261218-cycle1-neg-001",
+      "event_type": "outcome",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "NEGATIVE_RESULTS.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "A reproducible counter-experiment beating the strongest matched baseline under full lifecycle accounting.",
+      "occurred_at": "2026-12-18T21:44:00Z",
+      "question_ids": [
+        "Q-003",
+        "Q-005",
+        "Q-006"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "Cycle I preserved major boundary failures: SSX-003B1 online metareasoning G2 negative; TSX-007 single-function Bottega negative in 5/6 regimes; TSX-012 O3 factory 0% survival in F3/F4; TSX-015 relational Fold loses -3.08% V/E to flat archive at 5x cost; TSX-016 model beats frozen-node 3.30x at 85% OOD novelty.",
+      "superseded_by": [],
+      "supersedes": [],
+      "time_precision": "minute",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Local environment DNS blocked for pequalnp.com and api.github.com"
+      ],
+      "claim_id": "clm-tdo-002",
+      "claim_type": "empirically_observed",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-20261218-tdo-dormant",
+      "event_type": "outcome",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "MISSING.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Independent clean-room replication or counterexample contradicting the stated scope.",
+      "occurred_at": "2026-12-18T13:01:40Z",
+      "question_ids": [
+        "Q-001"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "Temporal Dynamics Observatory logged 13th consecutive dormant calendar day (2026-12-04 to 2026-12-18, 15 runs) due to environment DNS restriction; observation_outcome is observation_unavailable with 0 network bytes.",
+      "superseded_by": [],
+      "supersedes": [],
+      "time_precision": "second",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Subject to Leo Guinan publish approval before any public release or solicitation"
+      ],
+      "claim_id": "clm-launch-s0-001",
+      "claim_type": "proposal",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "proposal_or_interpretation",
+      "event_id": "evt-20261219-launch-001",
+      "event_type": "forecast",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "vision/METASPN_SEASON_0.md",
+          "sha256": null
+        },
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "vision/BOTTEGA_Q1_ROADMAP.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Independent clean-room replication or counterexample contradicting the stated scope.",
+      "occurred_at": "2026-12-19T05:00:00Z",
+      "question_ids": [
+        "Q-003",
+        "Q-005"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "MetaSPN Season 0 launch snapshot prepared for 2026-12-19 (America/New_York), proposing replication/folding/qualifier milestones and provisional Q1 2027 Lancaster-area Bottega Bodega goal (target by 2027-03-31; not a signed lease or commitment).",
+      "superseded_by": [
+        "evt-20261219-signoff-001"
+      ],
+      "supersedes": [],
+      "time_precision": "day",
+      "verification_status": "unreviewed"
+    },
+    {
+      "assumptions": [
+        "External push/upload occurs separately once target public repository URL is connected"
+      ],
+      "claim_id": "clm-launch-s0-001",
+      "claim_type": "empirically_observed",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-20261219-signoff-001",
+      "event_type": "verification",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "vision/BOTTEGA_Q1_ROADMAP.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Independent clean-room replication or counterexample contradicting the stated scope.",
+      "occurred_at": "2026-12-19T14:42:04Z",
+      "question_ids": [
+        "Q-003",
+        "Q-005"
+      ],
+      "recorded_at": "2026-12-19T14:42:04Z",
+      "summary": "Owner Leo Guinan confirmed Lancaster, Ohio, area for the provisional Q1 2027 Bottega Bodega roadmap and signed off on publication of MetaSPN Season 0 (G5/G6 cleared; public_disclosed_at remains null until pushed to a live public destination).",
+      "superseded_by": [],
+      "supersedes": [
+        "evt-20261219-launch-001"
+      ],
+      "time_precision": "second",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Original files moved from research/ to sensor-solver-complexity-observatory/"
+      ],
+      "claim_id": "clm-cycle1-001",
+      "claim_type": "empirically_observed",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-cor-001",
+      "event_type": "correction",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "CORRECTIONS.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Further primary evidence showing the recorded correction itself is inaccurate.",
+      "occurred_at": "2026-12-19T00:20:00Z",
+      "question_ids": [
+        "Q-003"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "Correction COR-001: Frozen Phase I MANIFEST.sha256 retains legacy 'research/' path prefix (0/23 raw match); stripping prefix verifies 23/23 files byte-for-byte. Historical manifest untouched.",
+      "superseded_by": [],
+      "supersedes": [
+        "evt-20261218-cycle1-001"
+      ],
+      "time_precision": "minute",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Deduplicated union across verified SHA-256 chain"
+      ],
+      "claim_id": "clm-cycle1-001",
+      "claim_type": "empirically_observed",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-cor-002",
+      "event_type": "correction",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "CORRECTIONS.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Further primary evidence showing the recorded correction itself is inaccurate.",
+      "occurred_at": "2026-12-19T00:20:00Z",
+      "question_ids": [
+        "Q-003"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "Correction COR-002: Reconciled exact Cycle I counts from actual tree: 41 master entries, 35 sub-experiment manifests (336 entries), 1 Phase I manifest (23 entries), and 394 unique verified files (vs 365+ reported).",
+      "superseded_by": [],
+      "supersedes": [
+        "evt-20261218-cycle1-001"
+      ],
+      "time_precision": "minute",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Recorded in PHASE-II-OBSERVATION-FIRST-REPORT.md"
+      ],
+      "claim_id": "clm-sto-001",
+      "claim_type": "empirically_observed",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-cor-003",
+      "event_type": "correction",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "CORRECTIONS.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Further primary evidence showing the recorded correction itself is inaccurate.",
+      "occurred_at": "2026-12-14T20:09:00Z",
+      "question_ids": [
+        "Q-004"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "Correction COR-003: STO-001C previously committed numbers were found erroneous and corrected in commit 6805e82.",
+      "superseded_by": [],
+      "supersedes": [
+        "evt-20261214-sto-001"
+      ],
+      "time_precision": "day",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Verified via git cat-file -t"
+      ],
+      "claim_id": "clm-openscore-001",
+      "claim_type": "empirically_observed",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-cor-004",
+      "event_type": "correction",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "CORRECTIONS.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Further primary evidence showing the recorded correction itself is inaccurate.",
+      "occurred_at": "2026-12-12T14:22:00Z",
+      "question_ids": [
+        "Q-004"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "Correction COR-004: Open Score reopening brief named non-existent commit 2934237; actual base commit is 11a31a0 (HEAD e7b1e99).",
+      "superseded_by": [],
+      "supersedes": [
+        "evt-20261212-openscore-001"
+      ],
+      "time_precision": "day",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Historical freeze file left untouched"
+      ],
+      "claim_id": "clm-mono-001",
+      "claim_type": "empirically_observed",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-cor-005",
+      "event_type": "correction",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "CORRECTIONS.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Further primary evidence showing the recorded correction itself is inaccurate.",
+      "occurred_at": "2026-12-19T00:20:00Z",
+      "question_ids": [
+        "Q-003"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "Correction COR-005: archive/v4.0_freeze/SHA256SUMS.json references 2 legacy relative paths absent at workspace root; monograph and release package verified directly.",
+      "superseded_by": [],
+      "supersedes": [
+        "evt-20261206-monograph-001"
+      ],
+      "time_precision": "minute",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
+        "Do not assume an announced drop has occurred until primary source URL and license/permission are verified"
+      ],
+      "claim_id": "clm-ext-dec-drops-001",
+      "claim_type": "unresolved",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "proposal_or_interpretation",
+      "event_id": "evt-watch-dec-drops-001",
+      "event_type": "question_update",
+      "evidence": [
+        {
+          "license": "unknown",
+          "locator": "MISSING.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Independent clean-room replication or counterexample contradicting the stated scope.",
+      "occurred_at": null,
+      "question_ids": [
+        "Q-001",
+        "Q-003",
+        "Q-004"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "WATCH ENTRY: Other December-drop independent participants' research materials are not yet confirmed released or ingested; no third-party full materials redistributed.",
+      "superseded_by": [],
+      "supersedes": [],
+      "time_precision": "unknown",
+      "verification_status": "unreviewed"
+    },
+    {
+      "assumptions": [
+        "Independent external claim; awaiting original primary source URL and independent mathematical scope assessment"
+      ],
+      "claim_id": "clm-ext-walter-001",
+      "claim_type": "source_reported",
+      "editorial_gate": "gated_watch_only",
+      "editorial_gate_note": "Unverified sweeping mathematical claim gated to watch-only until primary source and formal proof are independently verified.",
+      "epistemic_layer": "bounded_claim",
+      "event_id": "evt-watch-walter-001",
+      "event_type": "claim_recorded",
+      "evidence": [
+        {
+          "license": "unknown",
+          "locator": "MISSING.md",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Inspection of the exact primary source URL and independent mathematical scope check.",
+      "occurred_at": null,
+      "question_ids": [
+        "Q-001",
+        "Q-003"
+      ],
+      "recorded_at": "2026-12-19T00:25:00Z",
+      "summary": "WATCH ENTRY (unverified external claim): Reported provocation attributed to Walter that 'math has been solved at a fundamental unit.' Original URL, exact wording, release date, and mathematical scope are NOT YET VERIFIED. Does not establish that math, P vs NP, or any open problem is solved.",
+      "superseded_by": [],
+      "supersedes": [],
+      "time_precision": "unknown",
+      "verification_status": "unreviewed"
+    }
+  ],
+  "unresolved_questions": [
+    "Q-001",
+    "Q-003",
+    "Q-004",
+    "Q-005",
+    "Q-006"
+  ]
+}

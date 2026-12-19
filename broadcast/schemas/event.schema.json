@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "event.schema.json",
+  "title": "LedgerEvent",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "event_id",
+    "event_type",
+    "claim_id",
+    "actor_ids",
+    "question_ids",
+    "occurred_at",
+    "first_documented_at",
+    "public_disclosed_at",
+    "recorded_at",
+    "time_precision",
+    "claim_type",
+    "verification_status",
+    "summary",
+    "assumptions",
+    "evidence",
+    "resource_receipt",
+    "supersedes",
+    "visibility"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "event_type": {
+      "enum": [
+        "claim_recorded",
+        "forecast",
+        "outcome",
+        "verification",
+        "correction",
+        "relationship",
+        "question_update"
+      ]
+    },
+    "claim_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "actor_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "question_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "occurred_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "first_documented_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "public_disclosed_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "recorded_at": {
+      "type": "string",
+      "minLength": 10
+    },
+    "time_precision": {
+      "enum": [
+        "second",
+        "minute",
+        "hour",
+        "day",
+        "month",
+        "year",
+        "unknown"
+      ]
+    },
+    "claim_type": {
+      "enum": [
+        "formally_proved",
+        "empirically_observed",
+        "replicated",
+        "synthetic_simulation",
+        "exploratory",
+        "source_reported",
+        "proposal",
+        "failed_or_null",
+        "disputed",
+        "unresolved",
+        "hypothesis"
+      ]
+    },
+    "verification_status": {
+      "enum": [
+        "unreviewed",
+        "internally_verified",
+        "independently_replicated",
+        "verified_with_correction",
+        "disputed",
+        "falsified",
+        "dormant_observation_unavailable"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 5
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "artifact.schema.json"
+      }
+    },
+    "resource_receipt": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "cost_receipt.schema.json"
+        }
+      ]
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "visibility": {
+      "enum": [
+        "public",
+        "private",
+        "restricted"
+      ]
+    }
+  }
+}

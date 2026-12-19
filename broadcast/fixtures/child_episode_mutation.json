@@ -1,0 +1,60 @@
+{
+  "attribution": [
+    "Leo Guinan / MetaSPN Season 0",
+    "Leo Guinan / Temporal Dynamics & Cycle I Corpus",
+    "Mutated from future-radio/fr-s0-ep00-kickoff-inputs (v0.1.0)",
+    "Lancaster Local Radio Community Desk (CC-BY-SA-4.0)"
+  ],
+  "change_notes": [
+    "Initial Season 0 kickoff input package (no screenplay or audio rendered yet).",
+    "Prioritized Lancaster, Ohio Bottega Q1 roadmap and Cycle I failure modes for local community listeners."
+  ],
+  "cost_ledger": {
+    "cpu_seconds": null,
+    "human_minutes": null,
+    "measured_energy_joules": null,
+    "notes": "Offline deterministic Python stdlib digest; zero paid inference calls; physical energy unmeasured.",
+    "storage_bytes": null,
+    "tokens": 0,
+    "usd": 0.0,
+    "wall_clock_seconds": null
+  },
+  "episode_id": "llr-s0-ep01-bottega-focus",
+  "input_digest_sha256": "bb9a86bdf66c546f044e3627b96bb63dd1d6b6af652cb06739aa1bec5e285051",
+  "media_references": [],
+  "output_paths": [],
+  "parent_episode_id": "fr-s0-ep00-kickoff-inputs",
+  "review_status": "draft_inputs_only",
+  "schema_version": "0.1",
+  "segment_ids": [
+    "seg-01-internet-2-0-signal",
+    "seg-06-bottega-q1-roadmap",
+    "seg-03-own-research-drop",
+    "seg-08-closing-cta"
+  ],
+  "show_id": "lancaster-local-radio",
+  "source_evidence": [
+    "CORPUS_INDEX.md",
+    "CORRECTIONS.md",
+    "MISSING.md",
+    "NEGATIVE_RESULTS.md",
+    "research/EVIDENCE_ENVELOPES.json",
+    "research/cycle-i/CORPUS_CONSOLIDATION_CYCLE_I.md",
+    "research/cycle-i/THE_ECONOMICS_OF_ACCUMULATED_INTELLIGENCE.md",
+    "research/monograph/monograph-temporal-dynamics.md",
+    "vision/BOTTEGA_Q1_ROADMAP.md",
+    "vision/METASPN_SEASON_0.md"
+  ],
+  "text_assets": [
+    "broadcast/future_radio_kickoff.template.md",
+    "broadcast/news_digest.md"
+  ],
+  "validation_status": "passed",
+  "version": "0.1.0",
+  "voice_and_instrument_rights": {
+    "locale": "en-US",
+    "mode": "child_station_local_rights_only",
+    "note": "Parent copyrighted voice/media assets are never auto-cloned; child station supplies its own cleared voice/media.",
+    "third_party_cloned_assets_permitted": false
+  }
+}

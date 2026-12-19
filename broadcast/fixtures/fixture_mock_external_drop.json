@@ -1,0 +1,51 @@
+{
+  "input_id": "fixture-synthetic-mock-external-drop",
+  "synthetic_fixture": true,
+  "cutoff_utc": "2026-12-20T12:00:00Z",
+  "attribution": ["SYNTHETIC MOCK EXTERNAL LAB (OFFLINE FIXTURE ONLY — NOT REAL RESEARCH)"],
+  "events": [
+    {
+      "schema_version": "0.1",
+      "event_id": "evt-mock-ext-001",
+      "event_type": "claim_recorded",
+      "claim_id": "clm-cycle1-001",
+      "actor_ids": ["act-mock-external-reviewer"],
+      "question_ids": ["Q-003"],
+      "occurred_at": "2026-12-20T10:00:00Z",
+      "first_documented_at": "2026-12-20T10:00:00Z",
+      "public_disclosed_at": "2026-12-20T10:00:00Z",
+      "recorded_at": "2026-12-20T12:00:00Z",
+      "time_precision": "hour",
+      "claim_type": "replicated",
+      "verification_status": "independently_replicated",
+      "summary": "SYNTHETIC FIXTURE: Mock independent clean-room replication confirmed Cycle I SHA-256 chain and reproduced TSX-016 OOD falsification on fresh seeds.",
+      "assumptions": ["Synthetic offline test fixture only"],
+      "evidence": [{"locator": "CORPUS_INDEX.md", "sha256": null, "license": "CC-BY-4.0-proposed"}],
+      "resource_receipt": {"usd": 0.0, "tokens": 0, "cpu_seconds": 4.2, "wall_clock_seconds": 5.0, "measured_energy_joules": null},
+      "supersedes": [],
+      "visibility": "public"
+    },
+    {
+      "schema_version": "0.1",
+      "event_id": "evt-mock-private-leak",
+      "event_type": "claim_recorded",
+      "claim_id": "clm-cycle1-001",
+      "actor_ids": ["act-private"],
+      "question_ids": ["Q-003"],
+      "occurred_at": null,
+      "first_documented_at": null,
+      "public_disclosed_at": null,
+      "recorded_at": "2026-12-20T12:00:00Z",
+      "time_precision": "unknown",
+      "claim_type": "exploratory",
+      "verification_status": "unreviewed",
+      "summary": "SYNTHETIC FIXTURE: Private note that MUST be gated out of public digest.",
+      "assumptions": [],
+      "evidence": [{"locator": "MISSING.md", "sha256": null, "license": "private"}],
+      "resource_receipt": null,
+      "supersedes": [],
+      "visibility": "private"
+    }
+  ],
+  "completeness_gaps": ["SYNTHETIC FIXTURE: Mock external drop for offline pipeline testing only."]
+}

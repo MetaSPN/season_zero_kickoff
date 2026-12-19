@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1",
+  "question_id": "Q-001",
+  "title": "P vs NP Problem",
+  "category": "formal_conjecture",
+  "status": "open",
+  "status_checked_at": "2026-12-18",
+  "canonical_definition": "Does every decision problem whose candidate solutions can be verified in polynomial time by a deterministic Turing machine (NP) also admit a polynomial-time deterministic solving algorithm (P)?",
+  "known_assumptions": [
+    "Standard deterministic and nondeterministic Turing machine computational models",
+    "Asymptotic worst-case time complexity over formal languages"
+  ],
+  "authoritative_sources": [
+    {
+      "label": "Clay Mathematics Institute \u2014 P vs NP Problem (Stephen Cook, 2000)",
+      "url": "https://www.claymath.org/millennium/p-vs-np/"
+    }
+  ],
+  "resolution_criteria": "A peer-reviewed, formally accepted proof of P = NP or P != NP meeting Clay Mathematics Institute Millennium Prize standards (ideally machine-checked in Lean/Coq/Isabelle).",
+  "related_claims": [
+    {
+      "claim_id": "clm-tdo-001",
+      "route_status": "indirect",
+      "rationale": "Observes external Lean 4 proof attempts (pequalnp.com) as a computational process; does not attempt or claim to solve P vs NP."
+    },
+    {
+      "claim_id": "clm-crossrad-001",
+      "route_status": "rejected",
+      "rationale": "CROSS-RAD-001 confirmed zero novel asymptotic complexity theorems in OTC propositions."
+    },
+    {
+      "claim_id": "clm-ext-walter-001",
+      "route_status": "tentative",
+      "rationale": "Unverified external watch entry; NOT accepted as progress or resolution until primary source and formal scope are independently verified."
+    }
+  ],
+  "negative_evidence": [
+    "NEG-027: CROSS-RAD-001 recorded zero novel mathematical theorems relative to classical complexity theory.",
+    "NEG-034: Local P vs NP watch has been dormant for 13 calendar days due to environment DNS restriction.",
+    "Cycle I TTT-001 explicitly states G3-T NOT EVALUATED and makes no asymptotic P=NP claim."
+  ],
+  "partial_resolutions": [],
+  "available_tools": [
+    "Lean 4",
+    "CaDiCaL SAT solver",
+    "Temporal Dynamics Observatory deterministic diff pipeline"
+  ],
+  "next_falsifiable_task": "Reconnect the P vs NP Research Watch under authorized network access to measure actual upstream Lean 4 theorem reuse vs duplication."
+}

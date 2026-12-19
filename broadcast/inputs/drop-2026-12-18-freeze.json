@@ -1,0 +1,29 @@
+{
+  "input_id": "drop-2026-12-18-freeze",
+  "epoch": "historical_freeze",
+  "cutoff_utc": "2026-12-19T00:16:42Z",
+  "cutoff_local": "2026-12-18T19:16:42-05:00",
+  "timezone": "America/New_York",
+  "attribution": ["Leo Guinan / Temporal Dynamics & Cycle I Corpus"],
+  "events": [
+    "evt-20261130-tdo-001",
+    "evt-20261206-monograph-001",
+    "evt-20261208-crossrad-001",
+    "evt-20261209-s0-001",
+    "evt-20261211-met-001",
+    "evt-20261212-openscore-001",
+    "evt-20261214-sto-001",
+    "evt-20261218-cycle1-001",
+    "evt-20261218-cycle1-neg-001",
+    "evt-20261218-tdo-dormant",
+    "evt-cor-001",
+    "evt-cor-002",
+    "evt-cor-003",
+    "evt-cor-004",
+    "evt-cor-005"
+  ],
+  "completeness_gaps": [
+    "MIS-007: Temporal Dynamics Observatory P vs NP watch dormant for 13 consecutive calendar days due to environment DNS restriction.",
+    "MIS-008: Physical energy consumption (Joules) unmeasured across all Cycle I and observatory runs (null)."
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "claim.schema.json",
+  "title": "Claim",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "claim_id",
+    "study_id",
+    "claim_type",
+    "verification_status",
+    "summary",
+    "scope",
+    "assumptions",
+    "baseline_comparator",
+    "question_ids",
+    "visibility"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "claim_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "study_id": {
+      "type": "string",
+      "minLength": 2
+    },
+    "claim_type": {
+      "enum": [
+        "formally_proved",
+        "empirically_observed",
+        "replicated",
+        "synthetic_simulation",
+        "exploratory",
+        "source_reported",
+        "proposal",
+        "failed_or_null",
+        "disputed",
+        "unresolved",
+        "hypothesis"
+      ]
+    },
+    "verification_status": {
+      "enum": [
+        "unreviewed",
+        "internally_verified",
+        "independently_replicated",
+        "verified_with_correction",
+        "disputed",
+        "falsified",
+        "dormant_observation_unavailable"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 5
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 2
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "baseline_comparator": {
+      "type": "string"
+    },
+    "question_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "visibility": {
+      "enum": [
+        "public",
+        "private",
+        "restricted"
+      ]
+    }
+  }
+}

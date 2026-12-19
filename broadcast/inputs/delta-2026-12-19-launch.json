@@ -1,0 +1,18 @@
+{
+  "input_id": "delta-2026-12-19-launch",
+  "epoch": "season_0_launch_snapshot",
+  "cutoff_utc": "2026-12-19T14:42:04Z",
+  "cutoff_local": "2026-12-19T09:42:04-05:00",
+  "timezone": "America/New_York",
+  "attribution": ["Leo Guinan / MetaSPN Season 0"],
+  "events": [
+    "evt-watch-walter-001",
+    "evt-watch-dec-drops-001",
+    "evt-20261219-launch-001",
+    "evt-20261219-signoff-001"
+  ],
+  "completeness_gaps": [
+    "MIS-001: Walter's original source URL, exact wording, and mathematical scope not yet verified; held as watch entry only.",
+    "MIS-002: Independent December-drop participants' materials not yet confirmed released or cleared."
+  ]
+}
