@@ -25,7 +25,7 @@ This is a public goal and an observational experiment. It is not a promise of an
 
 | # | Test | Source |
 | :--- | :--- | :--- |
-| A1 | One unbroken 24-hour run: at least 86,400 s of program on the public stream, with total dead air or outage of at most 5 minutes, logged with timestamps | [proposed] thresholds |
+| A1 | A 24-hour run of at least 86,400 s of program on the public stream, logged with timestamps. Reported at one of two levels, never merged: **A1-perfect**, with zero dead air or outage; **A1-allowance**, with total dead air or outage of at most 5 minutes. The goal is met at A1-allowance. Which level was reached is stated | [proposed] thresholds |
 | A2 | **Programmable:** the day's program is fully defined by a run-sheet file. Changing only that file changes what airs. Shown with two run sheets that differ | [proposed] definition |
 | A3 | **Prep under one hour:** human wall-clock time to prepare the run, from start to approved run sheet, recorded the day before with start and stop timestamps. Leo's approval of the run sheet is inside that hour | [Leo] < 1 h · [proposed] how it is timed |
 | A4 | **Watched-researcher updates:** at least one segment built from that day's changes in each watched repository (commits, releases, merged PRs), each item linked to its source commit | [Leo] content · [proposed] form |
@@ -57,7 +57,41 @@ Human time per idea is already near its floor, so the **one-hour prep limit (A3)
 - **Machine cost** per hour of program: credits, agent time and dollars.
 - **Machine latency:** whether a day's run sheet can be rendered and queued between the prep and air time.
 
-**[proposed]** Report alongside `L_t`: credits per program hour, agent hours per program hour, the share of each day that is newly generated versus reused, and Leo's measured prep minutes. Mostly cheap, data-driven segments plus reuse of approved episodes is the expected design. The point is to measure that, not assume it.
+**[proposed]** Report alongside `L_t`:
+- credits per program hour;
+- agent hours per program hour;
+- the share of each day that is newly generated versus reused;
+- Leo's measured prep minutes;
+- **airtime leverage**: program hours per hour of human prep. The target is at least 24×.
+
+Airtime leverage is not evidence of quality or intelligence. It is always reported next to:
+- original versus reused content;
+- verification work;
+- compute spent;
+- audience measures, where the platform provides them.
+
+### Framing and design (from an independent review Leo shared, 2026-12-19 about 15:59 EST)
+
+With human input at about one minute per idea, the experiment is not mainly about saving Leo's production time. **[proposed framing]** It tests whether accumulated intelligence can sustain an independently observing broadcast station, *whose daily human maintenance and cost fall as its accumulated history grows*.
+
+**[proposed] Three production tiers:**
+
+| Tier | Content | Production model |
+| :--- | :--- | :--- |
+| Live observation | Research updates, open problems, convergence charts | Cheap automated segments |
+| Discovery | New Future Radio episodes from Leo's ideas | High-capability solvers |
+| Accumulated intelligence | Earlier approved episodes and research artifacts | Reusable programming |
+
+**Station hypothesis** (the `clm-cc-005` migration, applied to the station itself): recurring work moves from the discovery tier into the observation and reuse tiers, so cost per program hour falls as history accumulates. It is measured as the daily share of airtime and cost by tier. It is not assumed.
+
+**[proposed] Freshness rule.** Each day, every watched source gets exactly one status:
+- **new developments**, with links;
+- **verified no change**, checked and nothing new;
+- **observation unavailable**, because the check failed.
+
+No-change and unavailable days are aired as what they are. **News is never manufactured to fill airtime.** Fill comes from the reuse tier and is labelled as reuse.
+
+**[proposed] Budget.** First build and measure the **minimum-cost viable station**: the observation and reuse tiers, with no paid generation. Higher daily budgets for the discovery tier then compete against that baseline. **No paid generation runs on the station until Leo approves a daily cap.**
 
 ## 4. Watch list
 
@@ -69,6 +103,8 @@ Human time per idea is already near its floor, so the **one-hour prep limit (A3)
 | P vs NP research watch | `open-goat/pequalnp-proofs` | `clm-tdo-001`, `clm-tdo-002` (dormant since 2026-12-04) |
 | MetaSPN Season Zero (this repository) | `MetaSPN/season_zero_kickoff` | merge `d4b03d1` |
 | **[open]** Further researchers Leo wants watched | — | — |
+
+The review recommends keeping these three as the initial sensor network. The watcher is configuration-driven, so adding a researcher means adding a line to `broadcast/watch/watchlist.json`, not writing new code.
 
 Andrew Sutherland's page for Levent Alpöge's further theorems is a web page, not a repository. It can be added as a page watch if Leo wants it.
 
@@ -90,7 +126,12 @@ Andrew Sutherland's page for Levent Alpöge's further theorems is a web page, no
 | M7 | Acceptance run: A1–A6 | Goal met | — |
 | | | **`L_0`** | **33** |
 
-Reporting: once a day while the goal is open, from 2026-12-20, give `L_t`, `v_move` and `v_learn`, discoveries that changed the path, and failures with their costs.
+Reporting: once a day while the goal is open, from 2026-12-20, give:
+- `L_t`, `v_move` and `v_learn`;
+- discoveries that changed the path;
+- failures, with their costs.
+
+**[proposed] Deadline tracking.** Remaining work (`L_t`, in work hours) and remaining calendar time are tracked separately. Calendar time is measured to the **latest start of the acceptance run**, 2026-12-30 23:59 EST. The 24-hour run itself is critical-path time that no amount of work can compress. Report the **slack** every day: calendar hours to the latest start, minus the hours to finish M1–M6 at the observed work rate.
 
 ## 6. What we are watching for: convergence, then differentiation (`clm-goal-002`, hypothesis)
 
@@ -98,12 +139,15 @@ Reporting: once a day while the goal is open, from 2026-12-20, give `L_t`, `v_mo
 
 **[proposed] Measurement**, using the ledger's own vocabulary so it is reproducible from this repository:
 - **Footprint** `F_i(t)`: the set of open questions, and question-linked claims, that watched system `i`'s updates map to in a rolling 7-day window.
-- **Convergence index** `K(t)`: the mean pairwise Jaccard overlap of the footprints `F_i(t)`, together with the share of new relationships between watched systems' claims typed `same_under_assumptions`, `partial_overlap` or `independent_rediscovery`.
+- **Two series, reported separately first:**
+  - **footprint overlap** `J(t)`: the mean pairwise Jaccard overlap of the footprints `F_i(t)`;
+  - **relationship mix** `Φ(t)`: the share of new relationships between watched systems' claims typed `same_under_assumptions`, `partial_overlap` or `independent_rediscovery`, against `specialization`.
+- **Combined index** `K(t)`: defined only once both series have been seen side by side for at least 14 days. The rule for combining them is then registered as a dated amendment, before any pattern in `K(t)` is claimed.
 - **Differentiation signals:**
   - `K(t)` falls while update volume holds or rises;
   - more relationships typed `specialization`;
   - updates map to questions outside Q-001 … Q-006, which are then registered as new questions.
-- **Pattern sought:** `K(t)` rises for at least 7 consecutive days, then falls for at least 7 days with activity at or above baseline.
+- **Pattern sought:** `J(t)` (and, once registered, `K(t)`) rises for at least 7 consecutive days, then falls for at least 7 days with activity at or above baseline.
 
 **Pre-specified limits:**
 - This is an observation, not a causal test. A pattern in `K(t)` does not show why it happened.
@@ -119,6 +163,6 @@ Reporting: once a day while the goal is open, from 2026-12-20, give `L_t`, `v_mo
 
 To be supplied by Leo:
 1. ~~Current hours spent producing Future Radio~~ (supplied: about one minute of human time per episode).
-2. Budget: hours, plus dollars and credits per day.
+2. Budget: the daily cap for paid generation. The minimum-cost station needs none.
 3. Watch-list confirmation and any additions.
 4. Acceptance or changes for each **[proposed]** item: thresholds, run-sheet definition, estimator, convergence measure.
