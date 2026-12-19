@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1",
+  "source_id": "season-zero-kickoff",
+  "label": "MetaSPN Season Zero (this repository)",
+  "url": "https://github.com/MetaSPN/season_zero_kickoff",
+  "observed_at_utc": "2026-12-19T21:01:54Z",
+  "status": "baseline",
+  "default_branch": "refs/heads/main",
+  "head": {
+    "before": null,
+    "after": "d4b03d1a506d09469ddc792378d5f66de48170cc"
+  },
+  "ref_count": 5,
+  "refs": [
+    {
+      "ref": "refs/heads/cycle-ii/causal-compression-temporal-velocity",
+      "sha": "a9739f3625e4e12dc54255f3cedf4695ac2505ee"
+    },
+    {
+      "ref": "refs/heads/goal/prereg-001-continuous-broadcast",
+      "sha": "8941fd89db99c2e484f0793e74f93f1ebaa5a36a"
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "d4b03d1a506d09469ddc792378d5f66de48170cc"
+    },
+    {
+      "ref": "refs/tags/v0.1.0-season-0-genesis",
+      "sha": "f685a72a80c2bd3e14d90b1ca6fa0d1b407601ad"
+    },
+    {
+      "ref": "refs/tags/v0.1.1-season-0-published",
+      "sha": "99bd35bca38188cfb35e47eb6ae2e25d77c6b185"
+    }
+  ],
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "watch_date": "2026-12-19",
+  "payload_sha256": "afcf863f0263dce7f3bb5c8ad93b40790a4f300260baaaf512837f3a1f19e422"
+}
