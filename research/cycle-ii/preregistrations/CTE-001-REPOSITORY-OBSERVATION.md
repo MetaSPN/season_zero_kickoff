@@ -50,11 +50,29 @@ The calibration fixture was used to check the watcher **before** the freeze, so 
 | Repeated executions | Performance variance |
 | Adoption by a new operator (arm D) | Reproduction of the capability |
 
+In questions:
+- **Calibration:** can we reproduce what we already know?
+- **Generalization:** can we handle new instances without further learning?
+- **Economic comparison (arms A–C):** can we do it more cheaply than the alternative?
+- **Inheritance (arm D):** can someone else acquire and extend the capability cheaply?
+
+The harness itself (snapshot builder, generator, scorer, receipts) is part of what gets inherited. Later capabilities inherit the evaluation method along with the results.
+
 **The unseen fixture is drawn from the predeclared change categories** in `research/cycle-ii/cte-001/build_snapshot.py` (`CHANGE_CATEGORIES`), using a **reserved seed that cannot be known until after the freeze**:
 
 `seed_G1 = sha256("CTE-001-G1:" + <commit sha tagged cte-001/watcher-v1> + ":" + <payload_sha256 of the run receipt that passed M1>)`, as lowercase hex.
 
 Both inputs are fixed by events on or after 2026-12-20, and anyone can verify them. Nothing has to be kept secret.
+
+**This seed is verifiable but not manipulation-resistant.** The operator influences both inputs: which commit gets tagged, and which run produces the receipt. For this experiment, the protocol therefore commits to the following:
+1. **The first qualifying receipt is used.** That is the receipt of the earliest run with watch date 2026-12-20 that completes M1's acceptance test (every watched source observed on 2026-12-19 and 2026-12-20, none unavailable), together with the commit whose `watcher.py` produced it.
+2. **The seed is never regenerated** because a fixture looks unfavourable, too hard or too easy.
+3. **Every run is preserved, failed or not, with its receipt.** The receipt chain (`parent_receipt_sha256`) makes any extra or discarded run visible, so seed-grinding would be detectable.
+4. **The G1 result is reported whatever it is,** including if the frozen watcher fails.
+
+For higher-stakes experiments, the seed should come from an independent public randomness beacon published after the freeze, so that no participant can influence it.
+
+**What G1 can and cannot show.** G1 tests generalization *within the declared generator*: new instances of the ten predeclared change categories. It does not test arbitrary real-world repository behaviour. That boundary is deliberate and is stated with every result.
 
 **Versions fixed now, before the seed exists.** The generator and scorer may not change before G1 is scored:
 - generator `build_snapshot.py`, sha256 `fc6fcf7759138c06fb81a6c34b24569d91ac26bfb90af0dfa706afba318720ff`;

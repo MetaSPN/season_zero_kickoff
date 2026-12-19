@@ -85,3 +85,13 @@ The comparison protocol was registered **before any comparison run**: [CTE-001](
 - **Generator checks on test seeds** fixed two generator bugs: annotated tags used as branch bases, and empty plans.
 - **Protocol §3b:** computational compression (arms A–C) and causal compression (arm D) are named separately.
 - **Unchanged:** `L_t` stays at 33 h.
+
+### 2026-12-19, about 18:25 EST: seed commitments
+
+The G1 seed is verifiable but operator-influenced. The protocol now commits to four rules:
+1. Use the first qualifying receipt.
+2. Never regenerate the seed.
+3. Preserve every run and receipt, so the hash chain exposes any grinding.
+4. Report G1 whatever the result.
+
+A public randomness beacon is noted for higher-stakes experiments. G1's scope is stated: generalization within the declared generator, not arbitrary real-world behaviour.
