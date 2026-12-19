@@ -6,7 +6,7 @@ import json
 import sys
 from pathlib import Path
 
-from .watcher import run
+from .watcher import WatchLocked, run
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -20,7 +20,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--human-minutes", type=float, default=None, help="Human intervention time for this run, for the CTE-001 receipt")
     a = ap.parse_args(argv)
     wl = a.watchlist or a.root / "broadcast" / "watch" / "watchlist.json"
-    summary = run(a.root, wl, watch_date=a.date, cache=a.cache, human_minutes=a.human_minutes)
+    try:
+        summary = run(a.root, wl, watch_date=a.date, cache=a.cache, human_minutes=a.human_minutes)
+    except WatchLocked as exc:
+        print(json.dumps({"error": str(exc)}))
+        return 3
     print(json.dumps(summary, indent=2))
     return 0 if summary["completeness"]["unavailable"] == 0 else 2
 

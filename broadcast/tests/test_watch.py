@@ -122,6 +122,33 @@ class WatcherTests(unittest.TestCase):
             self.assertIn(k, r1["cost"])
         self.assertEqual(r2["per_source"][0]["cache"], "warm")
 
+    def test_lock_blocks_concurrent_run(self) -> None:
+        import fcntl
+        state = self.root / "broadcast/watch/state"
+        state.mkdir(parents=True, exist_ok=True)
+        with open(state / ".lock", "w") as fh:
+            fcntl.flock(fh, fcntl.LOCK_EX)
+            with self.assertRaises(watcher.WatchLocked):
+                run(self.root, self.wl, "2026-12-19", self.cache, "2026-12-19T20:00:00Z")
+        self.assertFalse((self.root / "broadcast/watch/observations").exists())
+
+    def test_capped_range_is_uncertain_not_instrumentation(self) -> None:
+        run(self.root, self.wl, "2026-12-19", self.cache, "2026-12-19T20:00:00Z")
+        sh(["git", "checkout", "-q", "-b", "bot"], self.remote)
+        self.commit("obs/1.json", "watch output 1")
+        self.commit("obs/2.json", "watch output 2")
+        sh(["git", "checkout", "-q", "main"], self.remote)
+        with mock.patch.object(watcher, "MAX_COMMITS", 1):
+            run(self.root, self.wl, "2026-12-20", self.cache, "2026-12-20T20:00:00Z")
+        o = self.obs(self.runs("2026-12-20")[0], "r")
+        added = {x["ref"]: x for x in o["refs_added"]}["refs/heads/bot"]
+        self.assertTrue(added["truncated"])
+        self.assertEqual(added["class"], "uncertain")
+        self.assertTrue(o["classification_uncertain"])
+        self.assertEqual(o["status"], "new_developments")
+        # uncapped, the same commits classify as instrumentation only
+        self.assertEqual(added["class_counts"]["instrumentation"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()

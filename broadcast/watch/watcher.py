@@ -17,6 +17,7 @@ Freshness statuses (PREREG-001 freshness rule), from git observations only:
 from __future__ import annotations
 
 import datetime as _dt
+import fcntl
 import hashlib
 import json
 import os
@@ -52,6 +53,19 @@ OBSERVATION_BOUNDARY = {
 
 class GitError(RuntimeError):
     pass
+
+
+class WatchLocked(RuntimeError):
+    """Another watcher run holds the state lock."""
+
+
+def _atomic_write(path: Path, text: str) -> None:
+    tmp = path.with_name(f".{path.name}.tmp-{os.getpid()}")
+    with open(tmp, "w", encoding="utf-8") as fh:
+        fh.write(text)
+        fh.flush()
+        os.fsync(fh.fileno())
+    os.replace(tmp, path)
 
 
 def _git(args: list[str], cwd: Path | None = None, timeout: int = 300) -> str:
@@ -141,12 +155,21 @@ def _commit(mirror: Path, sha: str, prefixes: list[str]) -> dict[str, Any]:
 def _range_classes(mirror: Path, include: str, exclude: list[str], prefixes: list[str]) -> dict[str, Any]:
     """Classify the commits reachable from `include` but not from `exclude` (capped)."""
     known = [e for e in exclude if _ok(["cat-file", "-e", f"{e}^{{commit}}"], mirror)]
-    shas = _git(["rev-list", "--max-count", str(MAX_COMMITS), include] + [f"^{e}" for e in known], cwd=mirror).split()
+    shas = _git(["rev-list", "--max-count", str(MAX_COMMITS + 1), include] + [f"^{e}" for e in known], cwd=mirror).split()
+    truncated = len(shas) > MAX_COMMITS
+    shas = shas[:MAX_COMMITS]
     counts = {"research": 0, "instrumentation": 0, "mixed": 0}
     for s in shas:
         counts[_commit(mirror, s, prefixes)["class"]] += 1
-    cls = "instrumentation" if shas and counts["instrumentation"] == len(shas) else ("none" if not shas else "research")
-    return {"commits": len(shas), "truncated": len(shas) >= MAX_COMMITS, "class_counts": counts, "class": cls}
+    if not shas:
+        cls = "none"
+    elif truncated:
+        cls = "uncertain"  # unseen commits are never assumed to be instrumentation
+    elif counts["instrumentation"] == len(shas):
+        cls = "instrumentation"
+    else:
+        cls = "research"
+    return {"commits_classified": len(shas), "truncated": truncated, "class_counts": counts, "class": cls}
 
 
 def observe(source: dict[str, Any], prev: dict[str, Any] | None, cache: Path, now_utc: str) -> tuple[dict[str, Any], dict[str, Any] | None, dict[str, Any]]:
@@ -206,13 +229,15 @@ def observe(source: dict[str, Any], prev: dict[str, Any] | None, cache: Path, no
             new_commits = [_commit(mirror, s, prefixes) for s in shas[-MAX_COMMITS:]]
 
         default_changed = prev_default != default_ref
-        research = (default_changed or rewritten or bool(removed)
+        uncertain = truncated or any(x["class"] == "uncertain" for x in added + moved)
+        research = (default_changed or rewritten or bool(removed) or uncertain
                     or any(c["class"] != "instrumentation" for c in new_commits)
                     or any(x["class"] != "instrumentation" for x in added + moved))
         instrumentation = (any(c["class"] in ("instrumentation", "mixed") for c in new_commits)
                            or any(x["class_counts"]["instrumentation"] + x["class_counts"]["mixed"] > 0 for x in added + moved))
         obs = {**base, "status": "new_developments" if research else "verified_no_change",
                "research_change": research, "instrumentation_change": instrumentation,
+               "classification_uncertain": uncertain,
                "previous_observed_at_utc": prev.get("observed_at_utc"),
                "default_branch": default_ref, "default_branch_changed": default_changed,
                "head": {"before": head_before, "after": head_after}, "history_rewritten": rewritten,
@@ -260,7 +285,7 @@ def build_daily(watch_dir: Path, watch_date: str) -> dict[str, Any]:
                         "instrumentation_commits": sum(1 for c in commits if c.get("class") == "instrumentation")})
     daily = {"schema_version": SCHEMA_VERSION, "watch_date": watch_date, "derived_from_runs": [r.name for r in runs],
              "receipts": receipts, "sources": sources,
-             "rule": "daily status is the most informative status across that date's runs (new_developments > baseline > verified_no_change > unavailable); runs are never overwritten"}
+             "rule": "daily status is the most informative status across that date's runs (new_developments > baseline > verified_no_change > unavailable); runs are never overwritten; each run's receipt is in its own run directory (receipts list = those present when this view was derived)"}
     return _with_hash(daily)
 
 
@@ -277,6 +302,20 @@ def run(root: Path, watchlist_path: Path, watch_date: str | None = None, cache: 
     cache.mkdir(parents=True, exist_ok=True)
     state_dir = watch_dir / "state"
     state_dir.mkdir(parents=True, exist_ok=True)
+    lock_fh = open(state_dir / ".lock", "w")
+    try:
+        fcntl.flock(lock_fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError as exc:
+        lock_fh.close()
+        raise WatchLocked("another watcher run holds broadcast/watch/state/.lock") from exc
+    try:
+        return _run_locked(watch_dir, state_dir, wl, watch_date, cache, now_utc, human_minutes, t0, ru0, rc0)
+    finally:
+        fcntl.flock(lock_fh, fcntl.LOCK_UN)
+        lock_fh.close()
+
+
+def _run_locked(watch_dir, state_dir, wl, watch_date, cache, now_utc, human_minutes, t0, ru0, rc0) -> dict[str, Any]:
     run_id = now_utc.replace("-", "").replace(":", "")
     run_dir = watch_dir / "observations" / watch_date / run_id
     n = 1
@@ -300,10 +339,10 @@ def run(root: Path, watchlist_path: Path, watch_date: str | None = None, cache: 
         obs["watch_date"] = watch_date
         obs["run_id"] = run_dir.name
         _with_hash(obs)
-        (run_dir / f"{sid}.json").write_text(json.dumps(obs, indent=2, ensure_ascii=False) + "\n")
+        _atomic_write(run_dir / f"{sid}.json", json.dumps(obs, indent=2, ensure_ascii=False) + "\n")
         outputs[sid] = obs["payload_sha256"]
         if new_state is not None:
-            state_path.write_text(json.dumps(new_state, indent=2, ensure_ascii=False) + "\n")
+            _atomic_write(state_path, json.dumps(new_state, indent=2, ensure_ascii=False) + "\n")
         else:
             failures.append({"source_id": sid, "stage": obs.get("failed_stage"), "error": obs.get("error")})
         per_source.append({"source_id": sid, "status": obs["status"], "cache": meta.get("cache"),
@@ -311,6 +350,11 @@ def run(root: Path, watchlist_path: Path, watch_date: str | None = None, cache: 
                            "research_change": obs.get("research_change"), "instrumentation_change": obs.get("instrumentation_change"),
                            "new_commits": len(obs.get("new_commits", []))})
 
+    # derive the daily view before stopping the clock, so its cost is counted
+    daily_dir = watch_dir / "daily"
+    daily_dir.mkdir(parents=True, exist_ok=True)
+    daily = build_daily(watch_dir, watch_date)
+    _atomic_write(daily_dir / f"{watch_date}.json", json.dumps(daily, indent=2, ensure_ascii=False) + "\n")
     ru1, rc1 = resource.getrusage(resource.RUSAGE_SELF), resource.getrusage(resource.RUSAGE_CHILDREN)
     cpu = (ru1.ru_utime - ru0.ru_utime) + (ru1.ru_stime - ru0.ru_stime) + (rc1.ru_utime - rc0.ru_utime) + (rc1.ru_stime - rc0.ru_stime)
     storage = sum(s["mirror_bytes_after"] or 0 for s in per_source)
@@ -327,18 +371,14 @@ def run(root: Path, watchlist_path: Path, watch_date: str | None = None, cache: 
         "failures": failures, "per_source": per_source,
         "cost": {"usd": 0.0, "tokens": 0, "cpu_seconds": round(cpu, 3), "wall_clock_seconds": round(time.monotonic() - t0, 3),
                  "storage_bytes": storage, "measured_energy_joules": None, "human_minutes": human_minutes,
-                 "notes": "No paid services. Machine cost not priced. Network transfer approximated by mirror growth; energy unmetered (MIS-008)."},
+                 "notes": "No paid services. Machine cost not priced. Timed from start through observations, state and daily derivation; excludes only serializing this receipt and the chain head (milliseconds). Network transfer approximated by mirror growth; energy unmetered (MIS-008)."},
         "network_transfer_bytes_approx": transfer,
         "parent_receipt_sha256": parent,
         "hashference_compatibility": "unverified: content-addressed and hash-chained; no Hashference spec in this repository",
     }
     _with_hash(receipt)
-    (run_dir / "receipt.json").write_text(json.dumps(receipt, indent=2, ensure_ascii=False) + "\n")
-    head_path.write_text(json.dumps({"receipt_sha256": receipt["payload_sha256"], "run_id": run_dir.name, "watch_date": watch_date}, indent=2) + "\n")
-    daily_dir = watch_dir / "daily"
-    daily_dir.mkdir(parents=True, exist_ok=True)
-    daily = build_daily(watch_dir, watch_date)
-    (daily_dir / f"{watch_date}.json").write_text(json.dumps(daily, indent=2, ensure_ascii=False) + "\n")
+    _atomic_write(run_dir / "receipt.json", json.dumps(receipt, indent=2, ensure_ascii=False) + "\n")
+    _atomic_write(head_path, json.dumps({"receipt_sha256": receipt["payload_sha256"], "run_id": run_dir.name, "watch_date": watch_date}, indent=2) + "\n")
     return {"run_id": run_dir.name, "watch_date": watch_date, "receipt_sha256": receipt["payload_sha256"],
             "completeness": receipt["completeness"], "cost": receipt["cost"],
             "sources": [{"source_id": s["source_id"], "status": s["status"], "research_change": s["research_change"],

@@ -43,3 +43,19 @@ The warm cache cut wall time about 65-fold for this repo set. That is one pair o
 - This is a `v_learn` item, not a change in progress.
 
 `L_t` is still 33 h. M1's test still needs an observation on 2026-12-20.
+
+### 2026-12-19, later still (second review: concurrency, timing coverage, truncation, acquisition)
+
+**Fixed and tested** (16/16 tests pass):
+- a single-writer lock and atomic writes;
+- timing now covers the daily-view derivation;
+- capped commit ranges are classed `uncertain` and counted as research, never assumed to be instrumentation.
+
+**First acquisition receipt** (`broadcast/watch/acquisition/M1-repo-watcher.v1.json`, status **open**):
+- **Agent work windows:** about 14.7 minutes of wall-clock time, from message and commit timestamps. That is an upper bound that includes tool latency. The cold first run is booked as operating cost, not acquisition.
+- **Artifact:** 609 lines including the README; 16 tests.
+- **Corrections from review:** 7, plus 1 config gap found by a live run.
+- **Paid services:** $0.
+- **Not recorded:** agent tokens (not visible from inside the session), the two outside reviews' costs, and Leo's reading time.
+- **Not started:** integration on the stream host.
+- **Break-even:** not yet computable. It needs acquisition in dollars or tokens, and the cost of the process the watcher replaces (an agent checking three repositories by hand each day), which has not been measured.

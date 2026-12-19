@@ -1,0 +1,79 @@
+{
+  "schema_version": "0.2",
+  "receipt_type": "capability_acquisition",
+  "experiment": "CTE-001",
+  "capability": "repository observation (PREREG-001 M1 watcher)",
+  "status": "open",
+  "status_note": "Acquisition is still accumulating: integration (scheduled unattended runs on the stream host) has not started, and M1's acceptance test needs the 2026-12-20 observation.",
+  "phases": [
+    {
+      "phase": "design + implement + test + instrument (v0)",
+      "start": "2026-12-19T15:59:00-05:00",
+      "end": "2026-12-19T16:06:41-05:00",
+      "start_source": "timestamp of the review Leo shared recommending a configuration-driven watcher",
+      "end_source": "commit 4e5bae6",
+      "includes_operating_time_minutes": 4.2,
+      "includes_operating_note": "the first cold observation run (251.9 s) ran inside this window and is booked as operating cost in its receipt, not here",
+      "agent_wall_minutes": 7.7
+    },
+    {
+      "phase": "review + correct, cycle 1 (immutable runs, failure isolation, boundary, instrumentation, receipts)",
+      "start": "2026-12-19T16:21:00-05:00",
+      "end": "2026-12-19T16:26:06-05:00",
+      "start_source": "timestamp of the review Leo shared",
+      "end_source": "commit e274c57",
+      "agent_wall_minutes": 5.1
+    },
+    {
+      "phase": "review + correct, cycle 2 (lock, atomic writes, timing coverage, truncation uncertainty, this receipt)",
+      "start": "2026-12-19T16:31:00-05:00",
+      "end": "2026-12-19T16:32:54-05:00",
+      "start_source": "timestamp of the review Leo shared",
+      "end_source": "this receipt's creation time (commit follows)",
+      "agent_wall_minutes": 1.9
+    }
+  ],
+  "phases_not_yet_started": [
+    "integration: deploy to the stream host, schedule daily runs, alerting"
+  ],
+  "totals": {
+    "agent_wall_minutes": 14.7,
+    "agent_wall_minutes_note": "Elapsed wall-clock time of agent work windows, including tool latency; an upper bound on active agent time; overlapping operating time noted per phase.",
+    "agent_tokens": null,
+    "agent_tokens_note": "Not observable from inside the studio session; to be filled from account usage if available.",
+    "reviewer_cost": null,
+    "reviewer_cost_note": "Two independent AI-assisted reviews were run outside the studio; their time and compute are not recorded here.",
+    "human_minutes": null,
+    "human_minutes_note": "Leo's time reading and relaying reviews is not recorded; supply with --human-minutes style figures when known.",
+    "usd_paid_services": 0.0,
+    "paid_generation_credits": 0
+  },
+  "artifact": {
+    "lines_of_code": {
+      "broadcast/watch/watcher.py": 385,
+      "broadcast/watch/__main__.py": 33,
+      "broadcast/watch/__init__.py": 1,
+      "broadcast/tests/test_watch.py": 154
+    },
+    "tests": 16,
+    "commits": [
+      "4e5bae6",
+      "e274c57",
+      "(this commit)"
+    ],
+    "branch": "goal/m1-repo-watcher",
+    "pull_request": "https://github.com/MetaSPN/season_zero_kickoff/pull/4"
+  },
+  "corrections_found_in_review": 7,
+  "corrections_note": "Cycle 1: overwrite on rerun, unisolated failures, undeclared boundary, self-observation. Cycle 2: unlocked chain head, timer coverage, truncation assumed instrumentation. Plus one config gap found by a live run (test file not listed as instrumentation).",
+  "break_even": {
+    "method": "acquisition cost / (cost of the replaced process per day - operating cost per day)",
+    "status": "not computable yet",
+    "missing": [
+      "agent tokens or dollars for acquisition",
+      "cost of the replaced process (an agent manually checking three repositories each day) — not measured"
+    ]
+  },
+  "hashference_compatibility": "unverified: no formal Hashference interface specification in this repository",
+  "payload_sha256": "012fa494ea517d288a256cf6400994b41a72a824d1feee5a95bd8586fd3dfb32"
+}
