@@ -31,6 +31,7 @@ Our answer to **"So what?"** is an open, falsifiable action plan:
 | **Cycle I Working Paper** | [research/cycle-i/THE_ECONOMICS_OF_ACCUMULATED_INTELLIGENCE.md](research/cycle-i/THE_ECONOMICS_OF_ACCUMULATED_INTELLIGENCE.md) | Frozen (`SHA-256` verified) |
 | **Temporal Dynamics Monograph** | [research/monograph/monograph-temporal-dynamics.md](research/monograph/monograph-temporal-dynamics.md) | Frozen (`v4.0`/`v4.1`) |
 | **Cycle II Seed: Temporal Hardness & Asymmetry** | [research/cycle-ii/TEMPORAL_HARDNESS_AND_ASYMMETRY.md](research/cycle-ii/TEMPORAL_HARDNESS_AND_ASYMMETRY.md) | Proposal (`2026-12-19`; unreviewed) |
+| **Cycle II Layer 2: Causal Compression & Temporal Velocity** | [research/cycle-ii/CAUSAL_COMPRESSION_AND_TEMPORAL_VELOCITY.md](research/cycle-ii/CAUSAL_COMPRESSION_AND_TEMPORAL_VELOCITY.md) | Proposal (`2026-12-19`; unreviewed) |
 | **Negative Results Registry** | [NEGATIVE_RESULTS.md](NEGATIVE_RESULTS.md) | 34 preserved failures/boundaries |
 | **Corrections Log** | [CORRECTIONS.md](CORRECTIONS.md) | Append-only (`COR-001`–`COR-005`) |
 | **Missing & Unverified Gaps** | [MISSING.md](MISSING.md) | 9 explicit gaps (`MIS-001`–`MIS-009`) |
@@ -40,7 +41,7 @@ Our answer to **"So what?"** is an open, falsifiable action plan:
 | **Vision, Roadmap & Fundraising** | [vision/METASPN_SEASON_0.md](vision/METASPN_SEASON_0.md), [vision/BOTTEGA_Q1_ROADMAP.md](vision/BOTTEGA_Q1_ROADMAP.md), [vision/FUNDRAISING_READINESS.md](vision/FUNDRAISING_READINESS.md) | Provisional (awaiting approval) |
 | **Replicate / Mutate / Verify Guide** | [REPLICATION.md](REPLICATION.md) | Clean-room verified |
 | **Contribution & Verification Rules** | [CONTRIBUTING.md](CONTRIBUTING.md) | Ready for Season 0 |
-| **Release Checksums** | [SHA256SUMS](SHA256SUMS) | Generated at freeze |
+| **Release Checksums** | [SHA256SUMS](SHA256SUMS) | Generated at freeze; verify at tag `v0.1.1-season-0-published` (`COR-006`) |
 
 **Confirmed Public Links (`2026-12-19T15:55:07Z`):**
 - Public Git Repository: https://github.com/MetaSPN/season_zero_kickoff

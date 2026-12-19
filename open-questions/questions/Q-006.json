@@ -26,6 +26,16 @@
       "claim_id": "clm-cycle1-001",
       "route_status": "tentative",
       "rationale": "TSX-014/015 model energy budgets synthetically; zero physical Joules have been measured yet."
+    },
+    {
+      "claim_id": "clm-cc-001",
+      "route_status": "tentative",
+      "rationale": "Energy-accounted geometry; no energy measured (MIS-008)."
+    },
+    {
+      "claim_id": "clm-cc-004",
+      "route_status": "tentative",
+      "rationale": "Expected-energy coordination objective; no energy measured (MIS-008)."
     }
   ],
   "negative_evidence": [
@@ -34,7 +44,8 @@
   ],
   "partial_resolutions": [],
   "available_tools": [
-    "Multi-unit cost_receipt.schema.json"
+    "Multi-unit cost_receipt.schema.json",
+    "Cycle II layer-2 research note (research/cycle-ii/CAUSAL_COMPRESSION_AND_TEMPORAL_VELOCITY.md)"
   ],
   "next_falsifiable_task": "Attach calibrated local power telemetry to a Cycle I replication run and publish the first non-null measured_energy_joules receipt."
 }
