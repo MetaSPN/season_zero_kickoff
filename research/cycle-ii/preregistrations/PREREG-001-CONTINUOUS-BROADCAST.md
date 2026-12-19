@@ -46,8 +46,18 @@ This is a public goal and an observational experiment. It is not a promise of an
 | Episode production | The studio cartoon pipeline renders finished episodes. Today's *The Asymmetry* (6:49) took about 6,000 voice credits and several hours of agent time | Studio production sheet |
 | Repository watcher | **Does not exist** | — |
 | Run-sheet format and playout from a run sheet | **Do not exist** | — |
-| Leo's current hours per day or week producing Future Radio | **[open]** | — |
+| Leo's human time per episode | About **one minute**: long enough to type the idea. The rest of production is machine time | [Leo] 2026-12-19 15:43 EST |
+| Machine cost per episode | *The Asymmetry* (6:49): about 6,000 voice credits plus several hours of agent time, about 15 credits per second of program. At that rate a 24-hour day of new episodes would cost roughly 1.3 million credits | Studio production sheet; arithmetic |
 | Resource budget (Leo's hours; dollars and credits per day) | **[open]** | — |
+
+### What the experiment therefore measures
+
+Human time per idea is already near its floor, so the **one-hour prep limit (A3) is not the binding constraint**. The binding constraints are on the machine side:
+- **Fill:** 86,400 s of program a day, against about one minute of human input per idea.
+- **Machine cost** per hour of program: credits, agent time and dollars.
+- **Machine latency:** whether a day's run sheet can be rendered and queued between the prep and air time.
+
+**[proposed]** Report alongside `L_t`: credits per program hour, agent hours per program hour, the share of each day that is newly generated versus reused, and Leo's measured prep minutes. Mostly cheap, data-driven segments plus reuse of approved episodes is the expected design. The point is to measure that, not assume it.
 
 ## 4. Watch list
 
@@ -108,7 +118,7 @@ Reporting: once a day while the goal is open, from 2026-12-20, give `L_t`, `v_mo
 ## 8. Open items (`MIS-013`, partly resolved)
 
 To be supplied by Leo:
-1. Current hours spent producing Future Radio.
+1. ~~Current hours spent producing Future Radio~~ (supplied: about one minute of human time per episode).
 2. Budget: hours, plus dollars and credits per day.
 3. Watch-list confirmation and any additions.
 4. Acceptance or changes for each **[proposed]** item: thresholds, run-sheet definition, estimator, convergence measure.
