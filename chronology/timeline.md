@@ -25,7 +25,7 @@
 - **`UNVERIFIED / WATCH` (`evt-watch-walter-001`)** — External claim attributed to Walter ("math has been solved at a fundamental unit"). Original URL, exact wording, release date, and mathematical scope remain unverified; tracked as a watch entry only.
 - **`UNVERIFIED / WATCH` (`evt-watch-dec-drops-001`)** — Other December-drop participants' materials remain unconfirmed and uningested; zero third-party materials redistributed.
 
-- **`2026-12-19` (`evt-20261219-th-001` … `evt-20261219-th-007`)** — **Cycle II seed recorded:** Leo Guinan's temporal-hardness proposal and the solver/observer asymmetry framework ([research note](../research/cycle-ii/TEMPORAL_HARDNESS_AND_ASYMMETRY.md); `clm-th-001`…`clm-th-005`). The monotonicity step is internally verified as elementary; everything else is `proposal`/`hypothesis`, unreviewed. Linked to Q-003 (`tentative`) and to the earlier non-novelty audit (`rel-006`). Gaps `MIS-010`, `MIS-011`.
+- **`2026-12-19` (`evt-20261219-th-001` … `evt-20261219-th-007`)** — **Cycle II seed recorded:** Leo Guinan's temporal-hardness proposal and the solver/observer asymmetry framework ([research note](../research/cycle-ii/TEMPORAL_HARDNESS_AND_ASYMMETRY.md); `clm-th-001`…`clm-th-005`). The monotonicity step is internally verified as elementary; everything else is `proposal`/`hypothesis`, unreviewed. Linked to Q-003 (`tentative`) and to the earlier non-novelty audit (`rel-006`). Gaps `MIS-010`, `MIS-011`. Attribution to Steph Macurdy confirmed later the same day (`evt-20261219-th-008`).
 
 ---
 
