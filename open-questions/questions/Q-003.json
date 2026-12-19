@@ -41,6 +41,16 @@
       "claim_id": "clm-met-001",
       "route_status": "rejected",
       "rationale": "MET-001C bounded prediction arm ended with an accepted negative result."
+    },
+    {
+      "claim_id": "clm-th-002",
+      "route_status": "tentative",
+      "rationale": "Proposed learning-differential measurement D(i) for solver vs observer; Cycle II experiment design, not yet run."
+    },
+    {
+      "claim_id": "clm-th-004",
+      "route_status": "tentative",
+      "rationale": "Proposed net-return measure R_n for an observation under full-lifecycle accounting; hypothesis."
     }
   ],
   "negative_evidence": [
@@ -53,7 +63,8 @@
   ],
   "available_tools": [
     "Cycle I SHA-256 verified experiment suites",
-    "MetaSPN Season 0 pilot protocol"
+    "MetaSPN Season 0 pilot protocol",
+    "Cycle II research note: research/cycle-ii/TEMPORAL_HARDNESS_AND_ASYMMETRY.md"
   ],
   "next_falsifiable_task": "Run independent worst-case behavioral parameter sweeps on TSX-017 through TSX-021 and measure empirical reuse multipliers in the Season 0 pilot."
 }

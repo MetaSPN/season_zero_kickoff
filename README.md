@@ -30,6 +30,7 @@ Our answer to **"So what?"** is an open, falsifiable action plan:
 | **Cycle I Consolidation Ledger** | [research/cycle-i/CORPUS_CONSOLIDATION_CYCLE_I.md](research/cycle-i/CORPUS_CONSOLIDATION_CYCLE_I.md) | Frozen (`SHA-256` verified) |
 | **Cycle I Working Paper** | [research/cycle-i/THE_ECONOMICS_OF_ACCUMULATED_INTELLIGENCE.md](research/cycle-i/THE_ECONOMICS_OF_ACCUMULATED_INTELLIGENCE.md) | Frozen (`SHA-256` verified) |
 | **Temporal Dynamics Monograph** | [research/monograph/monograph-temporal-dynamics.md](research/monograph/monograph-temporal-dynamics.md) | Frozen (`v4.0`/`v4.1`) |
+| **Cycle II Seed: Temporal Hardness & Asymmetry** | [research/cycle-ii/TEMPORAL_HARDNESS_AND_ASYMMETRY.md](research/cycle-ii/TEMPORAL_HARDNESS_AND_ASYMMETRY.md) | Proposal (`2026-12-19`; unreviewed) |
 | **Negative Results Registry** | [NEGATIVE_RESULTS.md](NEGATIVE_RESULTS.md) | 34 preserved failures/boundaries |
 | **Corrections Log** | [CORRECTIONS.md](CORRECTIONS.md) | Append-only (`COR-001`–`COR-005`) |
 | **Missing & Unverified Gaps** | [MISSING.md](MISSING.md) | 9 explicit gaps (`MIS-001`–`MIS-009`) |
