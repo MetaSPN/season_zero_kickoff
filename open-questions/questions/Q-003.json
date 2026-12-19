@@ -86,6 +86,11 @@
       "claim_id": "clm-cc-007",
       "route_status": "tentative",
       "rationale": "Causal compression factor M; proposal."
+    },
+    {
+      "claim_id": "clm-goal-002",
+      "route_status": "tentative",
+      "rationale": "Convergence-then-differentiation watch across research systems; observational; tentative."
     }
   ],
   "negative_evidence": [
