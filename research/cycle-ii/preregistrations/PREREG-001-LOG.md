@@ -59,3 +59,13 @@ The warm cache cut wall time about 65-fold for this repo set. That is one pair o
 - **Not recorded:** agent tokens (not visible from inside the session), the two outside reviews' costs, and Leo's reading time.
 - **Not started:** integration on the stream host.
 - **Break-even:** not yet computable. It needs acquisition in dollars or tokens, and the cost of the process the watcher replaces (an agent checking three repositories by hand each day), which has not been measured.
+
+### 2026-12-19, 16:40 EST: CTE-001 registered
+
+The comparison protocol was registered **before any comparison run**: [CTE-001](CTE-001-REPOSITORY-OBSERVATION.md).
+- **Arms:** A, a general agent; B, an agent with git and the previous observation (the primary comparison); C, the frozen watcher.
+- **Test data:** a planted-change snapshot whose answer key is known by construction.
+- **Measures:** each resource in its own unit, with unknowns kept as unknown.
+- **Freeze:** the watcher is frozen as `cte-001/watcher-v1` when M1 passes.
+- **Next build step:** M2 begins after the freeze.
+- **Not yet authorized:** arms A and B, which use agent runs, wait for Leo's go-ahead.
