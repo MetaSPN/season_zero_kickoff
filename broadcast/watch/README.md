@@ -2,26 +2,35 @@
 
 ```bash
 python3 -m broadcast.watch run --root .            # today's watch date (America/New_York)
-python3 -m broadcast.watch run --root . --date 2026-12-20 --cache /var/cache/metaspn-watch
+python3 -m broadcast.watch run --root . --date 2026-12-20 --cache /var/cache/metaspn-watch --human-minutes 0
 ```
 
 - **Sources:** `watchlist.json`. To add a researcher, add an entry with `source_id`, `label` and a public git `url`. No code change is needed.
-- **Output:**
-  - `deltas/<date>/<source_id>.json`: one hashed delta per source;
-  - `deltas/<date>/summary.json`: the day's summary;
-  - `state/<source_id>.json`: the last successful observation.
-- **Status per source per day:**
-  - `baseline`: first observation;
-  - `new_developments`;
-  - `verified_no_change`;
-  - `observation_unavailable`: the previous state is kept.
+- **Output, immutable per run:** `observations/<date>/<run_id>/<source_id>.json` and `observations/<date>/<run_id>/receipt.json`.
+  - A rerun on the same date adds a new run directory and never overwrites an earlier one.
+  - `daily/<date>.json` is derived from every run of that date, using the most informative status.
+  - `state/<source_id>.json` advances only when an observation succeeds.
+  - `state/receipt_head.json` chains the receipts.
+- **Status per source per run:** `baseline`, `new_developments`, `verified_no_change`, or `observation_unavailable`. Statuses come only from git. Nothing is inferred or filled in.
+- **Failure isolation:** a failure at any stage (fetch, refs, analysis) makes that one source `observation_unavailable`, with `failed_stage` recorded. The other sources still run, and that source's state is kept.
+- **Observation boundary:** stated in every observation. Observed: refs, plus first-parent default-branch commits with time, subject and changed paths. **Not observed:**
+  - GitHub releases beyond their tags;
+  - pull requests, reviews, issues and discussions;
+  - CI and other platform metadata;
+  - file contents;
+  - author identities.
+- **Instrumentation is separated from research:** a source can list `instrumentation_paths`.
+  - A commit touching only those paths is classed `instrumentation`, is reported, and is never counted as a research development.
+  - Mixed commits count as research.
 
-  Statuses come only from git. Nothing is inferred and nothing is filled in.
-- **What it records:**
-  - refs added, removed and moved, with fast-forward checks;
-  - new first-parent commits on the default branch, with subject, commit time and changed paths;
-  - whether history was rewritten.
+  For this repository, the watcher's own code, tests, outputs and the PREREG-001 log are instrumentation. This keeps the station from observing its own activity as convergence.
+- **CTE-001 receipt per run:**
+  - watcher version hash and watchlist hash;
+  - input state hashes and output observation hashes;
+  - completeness and failures;
+  - cold or warm cache per source;
+  - cost in the repository's `cost_receipt` fields: wall and CPU seconds (including git), storage bytes, approximate network transfer (mirror growth), USD 0, energy null, and `--human-minutes` when given;
+  - the parent receipt hash.
 
-  No author identities are recorded beyond what each repository's commit subjects contain.
-- **How it fetches:** plain `git` (`ls-remote`, then a bare mirror fetched with `--filter=blob:none`). No API tokens. Mirrors live outside the repository (`~/.cache/metaspn-watch` by default). The `open-goat/pequalnp-proofs` mirror was about 1.4 GB on first fetch.
+  Hashference compatibility is unverified, because no spec is in this repository.
 - **Tests:** `python3 -m pytest broadcast/tests/test_watch.py` runs against local git remotes only.

@@ -17,3 +17,29 @@ Reported per the preregistration:
 - **Slack** at 2026-12-19 16:00 EST: about 272 calendar hours to the latest start, minus 33 work hours.
 - **Discovery that changed the path:** in the studio sandbox the GitHub API was blocked by a network proxy, but public git was not. The watcher therefore uses git only, with no tokens and no API rate limits.
 - **Cost:** no paid generation. About 4 minutes of machine time for the first fetch.
+
+### 2026-12-19, later (review fixes and the first CTE-001 measurements)
+
+An independent review of PR #4, shared by Leo, found four problems. All four are fixed and tested (14/14 tests pass):
+1. **Same-day reruns overwrote that day's delta and could erase a recorded change.** Observations are now immutable per run, and the daily view is derived from all runs of the date.
+2. **A failure after the fetch could crash the whole watcher.** Failures are now isolated per source at every stage.
+3. **The observation boundary was not declared.** It is now stated in every observation: git refs and commits only; no releases beyond their tags, no pull requests, issues or CI.
+4. **The watcher's own commits counted as research.** They are now classed as instrumentation by path and never counted as research. Without this, the station could observe itself into apparent convergence.
+
+The day-0 files were moved into the new layout unchanged. Their receipt is **backfilled** from that run's shell timing and marked as such.
+
+**CTE-001, the first capability-economics data** (repository observation compiled into a deterministic solver):
+
+| Run | Cache | Wall s | CPU s | Storage | USD | Human min |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| `20261219T210154Z` (v0, backfilled) | cold | 251.9 | 470.1 | about 1.50 GB | 0 | not recorded |
+| `20261219T212520Z` | warm | 3.9 | 0.8 | about 1.50 GB | 0 | not recorded |
+
+The warm cache cut wall time about 65-fold for this repo set. That is one pair of runs, not a measured distribution.
+
+**Instrumentation gap found by the second run:**
+- Run `20261219T212520Z` classed the watcher's own commit on `goal/m1-repo-watcher` as **mixed**, so it counted as a research development for `season-zero-kickoff`. The cause: `broadcast/tests/test_watch.py` was not listed in the instrumentation paths.
+- That run is kept as recorded. The config now lists the test file, and the change shows in the next receipt's watchlist hash.
+- This is a `v_learn` item, not a change in progress.
+
+`L_t` is still 33 h. M1's test still needs an observation on 2026-12-20.

@@ -1,11 +1,12 @@
 {
-  "schema_version": "0.1",
+  "schema_version": "0.2",
   "source_id": "season-zero-kickoff",
   "url": "https://github.com/MetaSPN/season_zero_kickoff",
-  "observed_at_utc": "2026-12-19T21:01:54Z",
+  "observed_at_utc": "2026-12-19T21:25:20Z",
   "default_branch": "refs/heads/main",
   "refs": {
     "refs/heads/cycle-ii/causal-compression-temporal-velocity": "a9739f3625e4e12dc54255f3cedf4695ac2505ee",
+    "refs/heads/goal/m1-repo-watcher": "4e5bae68266fc0576ba19c9de7460f1bc0a6bfaf",
     "refs/heads/goal/prereg-001-continuous-broadcast": "8941fd89db99c2e484f0793e74f93f1ebaa5a36a",
     "refs/heads/main": "d4b03d1a506d09469ddc792378d5f66de48170cc",
     "refs/tags/v0.1.0-season-0-genesis": "f685a72a80c2bd3e14d90b1ca6fa0d1b407601ad",

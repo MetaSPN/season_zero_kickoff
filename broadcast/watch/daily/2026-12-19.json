@@ -1,0 +1,92 @@
+{
+  "schema_version": "0.2",
+  "watch_date": "2026-12-19",
+  "derived_from_runs": [
+    "20261219T210154Z",
+    "20261219T212520Z"
+  ],
+  "receipts": [
+    {
+      "run_id": "20261219T210154Z",
+      "receipt_sha256": "9e207445aa888cf2782da2167ebff26f35d10b5f485ae114e79727430e06ec17"
+    },
+    {
+      "run_id": "20261219T212520Z",
+      "receipt_sha256": "fa82fe1dc47ab58763d389e31439afd88f9e7b901a909bb864d8d82dca4b6028"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "emad-dot-product",
+      "label": "Emad Mostaque, A Dot Product Is All You Need",
+      "runs": [
+        {
+          "run_id": "20261219T210154Z",
+          "status": "baseline",
+          "observation_sha256": "947404e0b05568bdbbe974ab547931e9f635e1c83745c34a363a56d2cefa0171"
+        },
+        {
+          "run_id": "20261219T212520Z",
+          "status": "verified_no_change",
+          "observation_sha256": "34390b74e70381fb38577363b2a86f4be703e01c57972dda1faedc4f222bb6dc"
+        }
+      ],
+      "new_commits": [],
+      "ref_events": [],
+      "status": "baseline",
+      "research_commits": 0,
+      "instrumentation_commits": 0
+    },
+    {
+      "source_id": "pequalnp-proofs",
+      "label": "P vs NP research watch (open-goat)",
+      "runs": [
+        {
+          "run_id": "20261219T210154Z",
+          "status": "baseline",
+          "observation_sha256": "9d7fac6ef2024f02b2848e4758144f53cfca425406e16b6b89bfe9e9264690f9"
+        },
+        {
+          "run_id": "20261219T212520Z",
+          "status": "verified_no_change",
+          "observation_sha256": "dc37228b053cccfc7c27ec60dd740e836751b9242b2112f57892fbf8045368c2"
+        }
+      ],
+      "new_commits": [],
+      "ref_events": [],
+      "status": "baseline",
+      "research_commits": 0,
+      "instrumentation_commits": 0
+    },
+    {
+      "source_id": "season-zero-kickoff",
+      "label": "MetaSPN Season Zero (this repository)",
+      "runs": [
+        {
+          "run_id": "20261219T210154Z",
+          "status": "baseline",
+          "observation_sha256": "afcf863f0263dce7f3bb5c8ad93b40790a4f300260baaaf512837f3a1f19e422"
+        },
+        {
+          "run_id": "20261219T212520Z",
+          "status": "new_developments",
+          "observation_sha256": "7ccbde6da056fe340d6e97748b3978968be088aaa327aa4711480d3e9fd54a55"
+        }
+      ],
+      "new_commits": [],
+      "ref_events": [
+        {
+          "run_id": "20261219T212520Z",
+          "kind": "added",
+          "ref": "refs/heads/goal/m1-repo-watcher",
+          "class": "research"
+        }
+      ],
+      "status": "new_developments",
+      "research_commits": 0,
+      "instrumentation_commits": 0
+    }
+  ],
+  "rule": "daily status is the most informative status across that date's runs (new_developments > baseline > verified_no_change > unavailable); runs are never overwritten",
+  "payload_sha256": "ffe8da345c4e0a30f1c2755f560d4599f4bb2ac501e8d7011a5d9a7ff7ef32fb"
+}

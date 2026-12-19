@@ -23,7 +23,14 @@
       "label": "MetaSPN Season Zero (this repository)",
       "kind": "git",
       "url": "https://github.com/MetaSPN/season_zero_kickoff",
-      "baseline_note": "merge d4b03d1 (2026-12-19)"
+      "baseline_note": "merge d4b03d1 (2026-12-19)",
+      "instrumentation_paths": [
+        "broadcast/watch/",
+        "broadcast/tests/test_watch.py",
+        "research/cycle-ii/preregistrations/PREREG-001-LOG.md"
+      ],
+      "instrumentation_note": "Commits touching only these paths are the observing system's own activity. They are reported but never counted as research developments, so the station cannot observe itself into apparent convergence."
     }
-  ]
+  ],
+  "observation_boundary_note": "Git refs and default-branch commits only. Not observed: GitHub releases beyond their tags, pull requests, issues, discussions, CI and other platform metadata. See OBSERVATION_BOUNDARY in watcher.py; every observation carries it."
 }
