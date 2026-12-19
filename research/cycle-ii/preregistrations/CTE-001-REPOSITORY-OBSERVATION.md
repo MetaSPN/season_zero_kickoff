@@ -18,6 +18,11 @@ When a recurring task is compiled from a general solver into a dedicated artifac
 | **A · General solver** | An agent checks the repositories from the task description alone. It has a shell and git, but no watcher and no prior tooling. |
 | **B · Tool-assisted solver** | An agent with git, the same task description, **and** the previous observation (`state/*.json` and the last observation files). |
 | **C · Compiled solver** | The frozen watcher (§4), run unattended. |
+| **D · Transferred (follow-on)** | A new operator inherits C from its README and acquisition history (§6). |
+
+**What each arm isolates:** A is the cost of independent problem solving; B adds the value of accumulated observations; C adds the value of a specialized reusable capability; D is the cost of teaching a new participant to inherit it.
+
+**A's handicap is informational, not a weaker solver.** Arm A is denied the previous observation by design, so the A–B difference measures the value of memory, not solver quality.
 
 Every arm receives identical inputs:
 - the same previous observation;
@@ -59,6 +64,11 @@ Each measure is kept in its own unit. There is no dollar conversion at this stag
 
 **Repetitions:** arms A and B, 5 runs each (agents vary between runs). Arm C, 5 runs: 1 cold and 4 warm (it is deterministic, so this mainly measures timing variance).
 
+**Reporting rules:**
+- Cold-cache and warm-cache results are **always reported separately**, never averaged together.
+- Five runs give **preliminary evidence of variance**. They are not reliable estimates of tail performance. No percentile beyond min, median and max is reported.
+- **Every arm, including C, is graded against the independent answer key (§3).** Reproducing the watcher's own earlier outputs counts for nothing.
+
 ## 6. Three accounting layers
 
 | Layer | Records | Status |
@@ -76,6 +86,19 @@ Each measure is kept in its own unit. There is no dollar conversion at this stag
 - **Accuracy:** an arm that saves resources but scores lower on accuracy is reported as a trade-off, not a win.
 - **Scope:** results describe this capability, this snapshot and these agents. They do not generalize to "compilation" in general.
 
-## 8. Not yet authorized
+## 8. Scaling the protocol
+
+After this capability, the same protocol can be repeated at each step of Future Radio production, without redesigning the measurement:
+- research observation;
+- synthesis;
+- scripting;
+- voice;
+- animation;
+- verification;
+- broadcasting.
+
+Each transfer is a separate experiment, preregistered on its own. If another operator launches a station, arm D measures how much of this development time they avoid.
+
+## 9. Not yet authorized
 
 Arms A and B use agent runs, which cost tokens and time. They will not be run until Leo gives the go-ahead. Arm C and the snapshot build need no paid services.

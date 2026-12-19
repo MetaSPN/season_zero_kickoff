@@ -69,3 +69,11 @@ The comparison protocol was registered **before any comparison run**: [CTE-001](
 - **Freeze:** the watcher is frozen as `cte-001/watcher-v1` when M1 passes.
 - **Next build step:** M2 begins after the freeze.
 - **Not yet authorized:** arms A and B, which use agent runs, wait for Leo's go-ahead.
+
+### 2026-12-19, 17:40 EST: CTE-001 harness built and validated (no paid services)
+
+- **Snapshot and independent answer key:** `research/cycle-ii/cte-001/`. Build time 22 s.
+- **Harness check:** the unfrozen watcher scored perfectly against the key (4/4 statuses, 10/10 items, 20/20 attributes). This validates the harness only. It is **not** a counted arm-C result.
+- **Cold run in the harness:** 578 s. Serving the 1.4 GB partial pequalnp copy from a local remote is slow.
+- **Protocol additions:** reporting rules (cold and warm reported separately; five runs show preliminary variance, not tails; every arm graded on the independent key), arm D in the arm table, and the scaling plan.
+- **Unchanged:** `L_t` stays at 33 h.
