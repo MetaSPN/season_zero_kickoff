@@ -29,6 +29,8 @@
 
 - **`2026-12-19` (`evt-20261219-cc-001` … `evt-20261219-cc-013`)** — **Cycle II layer 2 recorded:** causal compression and temporal velocity ([research note](../research/cycle-ii/CAUSAL_COMPRESSION_AND_TEMPORAL_VELOCITY.md); `clm-cc-001`…`clm-cc-009`, all proposal/hypothesis, unreviewed). Builds on the merged layer 1 (`d4b03d1`) without changing it. Bounded by Cycle I negatives `NEG-002`, `NEG-003`, `NEG-017`, `NEG-021`, `NEG-022` (`rel-008`, `rel-012`). Gaps `MIS-012`, `MIS-013`. Release checksums regenerated after layer 1 left them stale (`COR-006`).
 
+- **`2026-12-19` (`evt-20261219-goal-001` … `003`)** — **MetaSPN goal 1 preregistered** ([PREREG-001](../research/cycle-ii/preregistrations/PREREG-001-CONTINUOUS-BROADCAST.md)): a programmable 24-hour continuous broadcast before January 1 with under one hour of prep, carrying watched-researcher and open-problem updates; aim: watch convergence, then differentiation (`clm-goal-001`, `clm-goal-002`, `frc-006`). Thresholds, watch list and estimator are proposed, pending Leo Guinan's acceptance.
+
 ---
 
 ## Epoch C — Future Append-Only Updates (`> 2026-12-19`)

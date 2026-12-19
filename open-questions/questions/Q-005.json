@@ -46,6 +46,11 @@
       "claim_id": "clm-cc-009",
       "route_status": "tentative",
       "rationale": "Public goals as preregistered experiments; proposal; no goal preregistered (MIS-013)."
+    },
+    {
+      "claim_id": "clm-goal-001",
+      "route_status": "tentative",
+      "rationale": "PREREG-001: first preregistered public goal; tests whether accumulated tooling cuts daily human prep for a continuous broadcast to under one hour; tentative."
     }
   ],
   "negative_evidence": [
