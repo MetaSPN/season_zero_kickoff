@@ -50,20 +50,24 @@ The guiding principle carried over from Leo Guinan's earlier work is: *energy in
 ## 2. Timespace geometry (`clm-cc-001`, proposal)
 
 **Model.** A directed graph:
-- **nodes** are distinguishable states;
-- **edges** are possible transformations;
-- **edge weights** `w_O(e)` are the resources observer `O` needs to perform a transformation, given its memory `M_O`.
+- **nodes** are joint states `s = (W, M_O)`: the external state of the world `W` together with observer `O`'s accumulated memory `M_O`;
+- **edges** are possible transformations. A transformation can change the world, the memory, or both;
+- **edge weights** `w(e)` are the resources needed to perform the transformation from that joint state.
 
-Memory changes the weights an observer faces. Intelligence is the discovery of cheaper paths. Security removes paths for particular observers.
+Memory sits in the node, not only in the weights, because it can change *during* a journey as well as before it. Memory changes the weights an observer faces from then on. Intelligence is the discovery of cheaper paths. Security removes paths for particular observers.
 
 **Definitions.**
 - *Effective distance:* `d_O(s, s*) = min over paths p from s to s* of Σ_{e∈p} w_O(e)`.
 - *Reachable set within budget B:* `R_O(s, B) = { s' : d_O(s, s') ≤ B }`.
 - *Temporal sovereignty*, as proposed: an observer's ability to expand `R_O(s, B)` by accumulating, preserving and applying information, with `B` held fixed.
 
+The goal is usually a set of joint states `S* = { (W*, M) : any M }`. It is defined by the world, not by what the observer happens to remember on arrival.
+
 Two observers can share a physical place and moment and still face very different `d_O` to the same goal, because their memories differ.
 
-**Hypothesis.** Intelligence changes the effective geometry of timespace (the weights `w_O`) without violating conservation in spacetime. No energy is created. What changes is how much is needed to reach a given state.
+**Why memory belongs in the state.** Once memory is part of the node, a path that is longer in world terms can be the cheapest path overall. An early detour that only adds to `M_O` can lower the weights of everything after it. Learning becomes a move on the map rather than something that happens off it, so exploration and option value can be costed on the same graph. This is the same move as treating an information or belief state as the state, as in POMDPs, dual control and value-of-information analysis. That prior work belongs in the `MIS-012` review.
+
+**Hypothesis.** Intelligence changes the effective geometry of timespace (the weights faced from a given `(W, M_O)`) without violating conservation in spacetime. No energy is created. What changes is how much is needed to reach a given state.
 
 **Worked illustration (arithmetic, not a measurement).** Spend 100 J discovering a shortcut that saves 10 J per execution. Over 1,000 executions the avoided computation is 10,000 J, so the net saving is 9,900 J. This is layer 1's `R_n = Σ ΔC_i − E` with `n = 1,000`, `ΔC_i = 10 J` and `E = 100 J`. Like `R_n`, it leaves out storage, upkeep and error costs, which Cycle I showed can reverse the sign (§6).
 
@@ -170,6 +174,14 @@ When producing artifacts approaches zero marginal cost, *direction* becomes the 
 | Labor productivity | Temporal velocity |
 | Cost of production | Cost of reaching a desired future |
 
+**Separate progress from re-estimation.** `v` can rise because the observer moved closer, or because it discovered that the goal was closer than estimated. Both are valuable, but they are different things, and a credible scoreboard reports them separately. Write the estimate as a function `L̂_t(W)` of the current state, with the estimator as it stood at `t`. Then, exactly:
+
+`L̂_t(W_t) − L̂_{t+Δt}(W_{t+Δt}) = [ L̂_t(W_t) − L̂_t(W_{t+Δt}) ] + [ L̂_t(W_{t+Δt}) − L̂_{t+Δt}(W_{t+Δt}) ]`
+
+- The first bracket is **progress** (`v_move · Δt`): how far the observer moved, scored with the estimator it already had.
+- The second bracket is **re-estimation** (`v_learn · Δt`): how much the estimate itself changed at the new position, through discovery, better information or correction.
+- `v = v_move + v_learn`. Each part can be negative: a move can go backwards, and learning can reveal the goal to be further away.
+
 **Conditions for this to be a measurement rather than a story:**
 - `L_t` is an *estimate*, so `v` is only as good as the estimator. The estimator has to be declared before the measurement starts, and any revision has to be logged.
 - A changed goal changes `L`. Goal revisions are events, not progress.
@@ -206,7 +218,14 @@ Recoverable causal provenance (Gitwood, hashference) is what would make a fold a
 
 Each level moves further upstream in producing capability. The proposed measure of mastery is **how much capability keeps growing in others without the teacher's continued presence**. The source's model is the Renaissance *bottega*, run at internet speed. Its summary: a wizard leaves behind spells; a teacher leaves behind wizards.
 
-This links to Q-005 (verified capability growth and voluntary time reclamation). No measurement is defined yet.
+This links to Q-005 (verified capability growth and voluntary time reclamation).
+
+**Experimental definition (E6, §11).** A capability has *reproduced* when a recipient, without access to the original teacher or solver, makes a new artifact that passes a held-out acceptance test the teacher's artifacts were never run on. Reproduction is *persistent* when the recipient's own students do the same, again without access to earlier generations. Measured per generation `g`:
+- the reproduction rate `ρ_g`: the share of recipients who pass;
+- the transfer cost `κ_g`: teaching time and compute, charged to the generation that pays it;
+- the artifact quality `q_g` on the held-out test.
+
+A teacher's net contribution is capability that keeps appearing at `g ≥ 2`, net of all transfer costs.
 
 ## 10. Public goals as preregistered experiments (`clm-cc-009`, proposal)
 
@@ -227,11 +246,12 @@ What looks like an overnight arrival from the outside is the result of years of 
 
 | # | Experiment | Measures | Falsified (for that setting) if |
 | :--- | :--- | :--- | :--- |
-| E1 | Toy state graph; observers with and without a memory of prior paths | `d_O`, `R_O(B)` | Memory leaves effective distance unchanged once its own upkeep is charged |
+| E1 | Toy joint-state graph; observers with and without a memory of prior paths; include learning-only detours | `d_O`, `R_O(B)`; how often the cheapest path takes a detour that only adds memory | Memory leaves effective distance unchanged once its own upkeep is charged, or learning-only detours never pay |
 | E2 | Simulated accountable-work protocol with authorized folds, lucky honest work, and bypasses | Flag precision and recall | Honest variance in proof-of-work luck cannot be told apart from bypasses at a usable false-flag rate |
 | E3 | k independent sensors vs k sensors sharing one solver | Total `E_computation + E_coordination + E[E_error]` | Correlated sensors do no worse than independent ones |
 | E4 | Large solver compiles an artifact with an escalation path; vary lifetime and novelty | Net savings vs `L*` (`NEG-003`) and novelty (`NEG-022`) | No lifetime or novelty level where the artifact plus escalation beats calling the large solver every time |
-| E5 | Leo Guinan's preregistered goals (`MIS-013`) | `v` over time, with estimator revisions logged | Not a falsification test. It is an observational record, and is reported as one |
+| E5 | Leo Guinan's preregistered goals (`MIS-013`) | `v = v_move + v_learn` over time, with estimator revisions logged | Not a falsification test. It is an observational record, and is reported as one |
+| E6 | Generational teaching chain: a teacher trains generation 1; each generation then teaches the next with no access to earlier generations, the teacher or the original solver | `ρ_g`, `κ_g`, `q_g` for `g = 1, 2, 3…` on held-out acceptance tests | Capability does not survive past `g = 1`, or survives only at a transfer cost above independent rediscovery |
 
 Every experiment reports its losing branches and charges for storage, upkeep and coordination, as in Cycle I. Energy is reported in tokens, seconds and dollars until a meter is attached (`MIS-008`, Q-006).
 
@@ -246,6 +266,7 @@ Every experiment reports its losing branches and charges for storage, upkeep and
 
 ## 13. Provenance, attribution and gaps
 
+- **Refinements at review (2026-12-19, about 15:22 EST):** three changes came from an independent AI-assisted review of PR #2 that Leo Guinan shared: joint states `(W, M_O)` in §2, the split of velocity into progress and re-estimation in §7, and the generational experiment E6 in §§9 and 11. The review also corrected the wording of `COR-006`.
 - **Source:** a conversation excerpt shared by Leo Guinan on 2026-12-19 at about 15:10 EST. It continues the conversation behind layer 1, starting after "Security determines for whom." Wording here is condensed and edited. The notation change (§7), the link from §2's illustration to `R_n`, the Cycle I boundaries (§§3, 5, 6) and the prior work were added at integration.
 - **Prior work checked 2026-12-19 against each source's own page:** Landauer (1961), Dwork and Naor (CRYPTO '92), Hinton, Vinyals and Dean (arXiv:1503.02531), Gershman and Goodman (CogSci 2014). Buciluă et al. (KDD 2006) is cited as Hinton et al. cite it. The conversation also cited sources on Bitcoin's proof of work and on energy conservation in general relativity; those were not re-checked.
 - **Attribution:** layer 1 credits Steph Macurdy (@Steph_Curdy) with the bridge between the computational and economic research. That credit carries forward. No new collaborator is named in this excerpt.

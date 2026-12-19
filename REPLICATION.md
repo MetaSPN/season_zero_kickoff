@@ -9,13 +9,14 @@
 From inside `RELEASE_CANDIDATE/`:
 
 ```bash
-# SHA256SUMS is the v0.1.1 freeze manifest. Verify it at the tag it was frozen with:
-git checkout v0.1.1-season-0-published
-shasum -a 256 -c SHA256SUMS
-git checkout -   # return to your branch
+# SHA256SUMS is the v0.1.1 freeze manifest. Verify it in a temporary worktree
+# at the tag it was frozen with, without touching your current checkout:
+git worktree add --detach ../szk-v0.1.1 v0.1.1-season-0-published
+(cd ../szk-v0.1.1 && shasum -a 256 -c SHA256SUMS)
+git worktree remove ../szk-v0.1.1
 ```
 
-> **Note (COR-006):** files changed after the freeze, such as the append-only ledgers and Cycle II notes, are not covered by `SHA256SUMS` and will not match it on `main`. Their history is tracked in `chronology/` and `CORRECTIONS.md`.
+> **Note (COR-006):** `SHA256SUMS` records the files as they were at the v0.1.1 freeze. Some of those files have since been appended to or edited on `main` (the ledgers, `README.md`, `MISSING.md`, `chronology/timeline.md`, Q-003), so their current contents will not match the frozen hashes. The frozen versions still verify at the tag. Changes after the freeze are recorded in `chronology/` and `CORRECTIONS.md`.
 
 > **Note:** Checksum verification confirms exact byte integrity; it does **not** constitute an independent rerun of synthetic experiments or proof of mathematical claims.
 
