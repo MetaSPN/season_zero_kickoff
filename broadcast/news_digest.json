@@ -94,8 +94,8 @@
       ]
     }
   ],
-  "cutoff_utc": "2026-12-19T14:42:04Z",
-  "digest_id": "digest-2026-12-19-season-0-genesis",
+  "cutoff_utc": "2026-12-19T15:55:07Z",
+  "digest_id": "digest-2026-12-19-season-0-published",
   "manifest": {
     "attribution": [
       "Leo Guinan / MetaSPN Season 0",
@@ -118,7 +118,7 @@
         "evt-20261206-monograph-001"
       ]
     },
-    "digest_sha256": "bb9a86bdf66c546f044e3627b96bb63dd1d6b6af652cb06739aa1bec5e285051",
+    "digest_sha256": "e4fd7667a3bc92f25ac1c8604a070f47b35f935f6783ec0cbcaa80d53226a2e8",
     "digest_version": "0.1",
     "duplicates_suppressed": 0,
     "events_gated_out": 0,
@@ -134,6 +134,7 @@
       "evt-20261218-cycle1-neg-001": "ed39966f5a30f8eea7ca62a79844e24ed7fedbfab73110410c6e70d767251c4e",
       "evt-20261218-tdo-dormant": "c9058432aab9302b5c8a7b11586af87e6cedfb9ef090e32fe5ff53f2d2549d95",
       "evt-20261219-launch-001": "9ae70099b565ff4aed1f2956fda47526120a2695b834fe6991c8389ffb9b8bb5",
+      "evt-20261219-public-disclosure-001": "a52590805896ae854d2fa61b6e7041460fa564e037d83dd6d4c22108a3a2919f",
       "evt-20261219-signoff-001": "855341b49eeb72e6b3797ef708aa8e512d855b0fbed2c98b162e39339d9ec3bc",
       "evt-cor-001": "22d59d9e782704328c666db423e6c298350ca847ffbbc9d3d5d381ee8606de2c",
       "evt-cor-002": "235de879d43d7868d9241f0ee7b0e146371b4ccb17e640e2acd540a4bd42e73d",
@@ -153,6 +154,11 @@
         "file": "delta-2026-12-19-launch.json",
         "input_id": "delta-2026-12-19-launch",
         "sha256": "e85c608ddc8dd663a3eb62b8ba2325f8e60949e2929e8fe3d7ad59791a276352"
+      },
+      {
+        "file": "delta-2026-12-19-published.json",
+        "input_id": "delta-2026-12-19-published",
+        "sha256": "d65cb6dbfd271b2673a1f56234f3893b7a268323233c693585781a78c202d08f"
       }
     ]
   },
@@ -556,6 +562,44 @@
     },
     {
       "assumptions": [
+        "Public links confirmed by owner Leo Guinan on 2026-12-19T15:55:07Z (10:55:07 EST); historical freeze files remain unaltered"
+      ],
+      "claim_id": "clm-launch-s0-001",
+      "claim_type": "empirically_observed",
+      "editorial_gate": "cleared",
+      "editorial_gate_note": null,
+      "epistemic_layer": "fact_or_observed_result",
+      "event_id": "evt-20261219-public-disclosure-001",
+      "event_type": "outcome",
+      "evidence": [
+        {
+          "license": "CC-BY-4.0-proposed",
+          "locator": "https://github.com/MetaSPN/season_zero_kickoff",
+          "sha256": null
+        },
+        {
+          "license": "author-published",
+          "locator": "https://x.com/leo_guinan/status/2134290830743789810?a=3Ry-ODqbwXTYvDc71ow&s=20",
+          "sha256": null
+        }
+      ],
+      "falsifiable_by": "Independent clean-room replication or counterexample contradicting the stated scope.",
+      "occurred_at": "2026-12-19T15:55:07Z",
+      "question_ids": [
+        "Q-003",
+        "Q-005"
+      ],
+      "recorded_at": "2026-12-19T15:55:07Z",
+      "summary": "MetaSPN Season 0 genesis repository published publicly at https://github.com/MetaSPN/season_zero_kickoff and kickoff video posted at https://x.com/leo_guinan/status/2134290830743789810.",
+      "superseded_by": [],
+      "supersedes": [
+        "evt-20261219-signoff-001"
+      ],
+      "time_precision": "second",
+      "verification_status": "internally_verified"
+    },
+    {
+      "assumptions": [
         "External push/upload occurs separately once target public repository URL is connected"
       ],
       "claim_id": "clm-launch-s0-001",
@@ -580,7 +624,9 @@
       ],
       "recorded_at": "2026-12-19T14:42:04Z",
       "summary": "Owner Leo Guinan confirmed Lancaster, Ohio, area for the provisional Q1 2027 Bottega Bodega roadmap and signed off on publication of MetaSPN Season 0 (G5/G6 cleared; public_disclosed_at remains null until pushed to a live public destination).",
-      "superseded_by": [],
+      "superseded_by": [
+        "evt-20261219-public-disclosure-001"
+      ],
       "supersedes": [
         "evt-20261219-launch-001"
       ],

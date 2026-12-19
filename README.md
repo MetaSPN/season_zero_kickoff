@@ -2,7 +2,7 @@
 
 **Season 0 Research Drop (Genesis Release Candidate)**  
 **Owner:** Leo Guinan | **Proposed Opening Day:** `2026-12-19` (`America/New_York`) | **Proposed Season 1:** January 2027  
-**Status:** Owner Signed Off for Publication (`2026-12-19T14:42:04Z` / `09:42:04 EST`); placeholder external URLs will be populated once pushed to live public destinations.
+**Status:** **PUBLISHED (`2026-12-19T15:55:07Z` / `10:55:07 EST`)** — Live at [github.com/MetaSPN/season_zero_kickoff](https://github.com/MetaSPN/season_zero_kickoff).
 
 ---
 
@@ -41,10 +41,10 @@ Our answer to **"So what?"** is an open, falsifiable action plan:
 | **Contribution & Verification Rules** | [CONTRIBUTING.md](CONTRIBUTING.md) | Ready for Season 0 |
 | **Release Checksums** | [SHA256SUMS](SHA256SUMS) | Generated at freeze |
 
-**External Public Links (Not Yet Published):**
-- Public Git Repository: `[PLACEHOLDER — NOT YET PUBLISHED]`
-- Release Archive Mirror: `[PLACEHOLDER — NOT YET PUBLISHED]`
-- Future Radio Inaugural Feed: `[PLACEHOLDER — NOT YET PUBLISHED]`
+**Confirmed Public Links (`2026-12-19T15:55:07Z`):**
+- Public Git Repository: https://github.com/MetaSPN/season_zero_kickoff
+- Kickoff Video Announcement: https://x.com/leo_guinan/status/2134290830743789810?a=3Ry-ODqbwXTYvDc71ow&s=20
+- Release Archive Mirror: `[PLACEHOLDER — ATTACH ZIP TO GITHUB RELEASE]`
 
 ---
 

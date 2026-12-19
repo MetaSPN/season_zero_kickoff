@@ -1,0 +1,100 @@
+{
+  "schema_version": "0.1",
+  "show_id": "future-radio",
+  "episode_id": "fr-s0-ep01-first-broadcast",
+  "version": "0.1.0",
+  "parent_episode_id": "fr-s0-ep00-kickoff-inputs",
+  "segment_ids": [
+    "genesis.opening",
+    "genesis.fold",
+    "genesis.own_corpus",
+    "genesis.metasport",
+    "genesis.external_capsules",
+    "genesis.bottega",
+    "genesis.factory",
+    "genesis.declaration"
+  ],
+  "input_digest_sha256": "e4fd7667a3bc92f25ac1c8604a070f47b35f935f6783ec0cbcaa80d53226a2e8",
+  "text_assets": [
+    "episodes/fr-s0-ep01-first-broadcast/script.md",
+    "RELEASE_CANDIDATE/broadcast/news_digest.json",
+    "RELEASE_CANDIDATE/broadcast/news_digest.md",
+    "RELEASE_CANDIDATE/broadcast/future_radio_kickoff.template.md"
+  ],
+  "media_references": [
+    {
+      "label": "MetaSPN Season 0 Kickoff Video (X)",
+      "url": "https://x.com/leo_guinan/status/2134290830743789810?a=3Ry-ODqbwXTYvDc71ow&s=20",
+      "published_at_utc": "2026-12-19T15:55:07Z",
+      "rights": "author-published"
+    },
+    {
+      "label": "MetaSPN Season 0 Public Repository (GitHub)",
+      "url": "https://github.com/MetaSPN/season_zero_kickoff",
+      "published_at_utc": "2026-12-19T15:55:07Z",
+      "rights": "open-source-release"
+    }
+  ],
+  "voice_and_instrument_rights": {
+    "mode": "script_draft_only_no_audio_rendered",
+    "third_party_cloned_assets_permitted": false,
+    "cast_and_instrumentation": {
+      "LEONARDO": "winds (flute, clarinet)",
+      "BORGES": "strings (patient, sparse motifs)",
+      "AGNOLO": "percussion (practical rhythms, occasional cymbal)",
+      "EVAL": "examiner (precise, evidence-first)",
+      "THE_BOOKKEEPER": "pencil, paper, dry receipts",
+      "VISITOR": "original fictional community member",
+      "ANNOUNCER": "real-world launch facts separated from dramatization",
+      "THE_UNSPOKEN_ORCHESTRA": "original 4-note motif resolving across independent voices"
+    },
+    "world_rule": "Hosts never discuss the mechanism by which broadcasts span eras."
+  },
+  "attribution": [
+    "Leo Guinan / MetaSPN Season 0",
+    "Leo Guinan / Temporal Dynamics & Cycle I Corpus",
+    "Mutated from future-radio/fr-s0-ep00-kickoff-inputs (v0.1.0)"
+  ],
+  "source_evidence": [
+    "RELEASE_CANDIDATE/CORPUS_INDEX.md",
+    "RELEASE_CANDIDATE/CORRECTIONS.md",
+    "RELEASE_CANDIDATE/MISSING.md",
+    "RELEASE_CANDIDATE/NEGATIVE_RESULTS.md",
+    "RELEASE_CANDIDATE/SHA256SUMS",
+    "RELEASE_CANDIDATE/chronology/claims.jsonl",
+    "RELEASE_CANDIDATE/chronology/events.jsonl",
+    "RELEASE_CANDIDATE/open-questions/index.json",
+    "RELEASE_CANDIDATE/research/EVIDENCE_ENVELOPES.json",
+    "RELEASE_CANDIDATE/research/cycle-i/CORPUS_CONSOLIDATION_CYCLE_I.md",
+    "RELEASE_CANDIDATE/research/cycle-i/THE_ECONOMICS_OF_ACCUMULATED_INTELLIGENCE.md",
+    "RELEASE_CANDIDATE/research/monograph/monograph-temporal-dynamics.md",
+    "RELEASE_CANDIDATE/vision/BOTTEGA_Q1_ROADMAP.md",
+    "RELEASE_CANDIDATE/vision/FUNDRAISING_READINESS.md",
+    "RELEASE_CANDIDATE/vision/METASPN_SEASON_0.md",
+    "metaspn-season-0-release-candidate-2026-12-19.zip (sha256:450b56718258caf0ede35f62f11471442968fe93be71f7117e158bf221131349)"
+  ],
+  "change_notes": [
+    "Production draft 0.1 of Future Radio: The First Broadcast bound directly to verified primary digest acfd1d9e9293189cf852283fc12e975369f12cf8a0cf5f81b15c6052af487e26.",
+    "Staged outside RELEASE_CANDIDATE/ to preserve immutable genesis ZIP SHA-256 450b56718258caf0ede35f62f11471442968fe93be71f7117e158bf221131349.",
+    "Pending operator confirmation: Segment 06 specifies 'Lancaster, Ohio, area' whereas BOTTEGA_Q1_ROADMAP.md specifies 'Lancaster-area mall' without a state.",
+    "Pending G5 operator sign-off, license confirmation, and optional verified external research capsules before any audio rendering or public broadcast.",
+    "Owner signed off 2026-12-19T14:42:04Z; Lancaster, Ohio confirmed; signed release ZIP SHA-256 cf67d9950fb09e35312d1bc60988231413649f49cf69903c2a4e659e20e7e4e2.",
+    "Connected post-publication disclosure event evt-20261219-public-disclosure-001, GitHub repo URL, and kickoff video URL (2026-12-19T15:55:07Z)."
+  ],
+  "cost_ledger": {
+    "usd": 0.0,
+    "tokens": null,
+    "cpu_seconds": null,
+    "wall_clock_seconds": null,
+    "storage_bytes": null,
+    "measured_energy_joules": null,
+    "human_minutes": null,
+    "notes": "Script draft binding and primary-file verification only; zero audio rendered; physical energy unmeasured."
+  },
+  "output_paths": [
+    "episodes/fr-s0-ep01-first-broadcast/episode_package.json",
+    "episodes/fr-s0-ep01-first-broadcast/MASTERING_VERIFICATION.md"
+  ],
+  "validation_status": "passed",
+  "review_status": "approved_for_broadcast"
+}

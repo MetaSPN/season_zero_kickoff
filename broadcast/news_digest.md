@@ -1,9 +1,9 @@
-# MetaSPN Daily News Digest — `digest-2026-12-19-season-0-genesis`
+# MetaSPN Daily News Digest — `digest-2026-12-19-season-0-published`
 
-**Cutoff (UTC):** `2026-12-19T14:42:04Z`  
-**Digest SHA-256:** `bb9a86bdf66c546f044e3627b96bb63dd1d6b6af652cb06739aa1bec5e285051`  
+**Cutoff (UTC):** `2026-12-19T15:55:07Z`  
+**Digest SHA-256:** `e4fd7667a3bc92f25ac1c8604a070f47b35f935f6783ec0cbcaa80d53226a2e8`  
 **No Material Update:** `False`  
-**Stories:** `19` | **Corrections:** `5` | **Negative Results:** `5` | **Duplicates Suppressed:** `0`
+**Stories:** `20` | **Corrections:** `5` | **Negative Results:** `5` | **Duplicates Suppressed:** `0`
 
 ---
 
@@ -86,7 +86,14 @@
 - **What Would Falsify/Change This:** Independent clean-room replication or counterexample contradicting the stated scope.
 - **Evidence:** vision/METASPN_SEASON_0.md, vision/BOTTEGA_Q1_ROADMAP.md
 
-### `evt-20261219-signoff-001` — `empirically_observed` / `internally_verified`
+### `evt-20261219-public-disclosure-001` — `empirically_observed` / `internally_verified`
+- **Epistemic Layer:** `fact_or_observed_result` | **Gate:** `cleared`
+- **Questions Affected:** Q-003, Q-005
+- **Summary:** MetaSPN Season 0 genesis repository published publicly at https://github.com/MetaSPN/season_zero_kickoff and kickoff video posted at https://x.com/leo_guinan/status/2134290830743789810.
+- **What Would Falsify/Change This:** Independent clean-room replication or counterexample contradicting the stated scope.
+- **Evidence:** https://github.com/MetaSPN/season_zero_kickoff, https://x.com/leo_guinan/status/2134290830743789810?a=3Ry-ODqbwXTYvDc71ow&s=20
+
+### `evt-20261219-signoff-001` — `empirically_observed` / `internally_verified` *(SUPERSEDED BY: evt-20261219-public-disclosure-001)*
 - **Epistemic Layer:** `fact_or_observed_result` | **Gate:** `cleared`
 - **Questions Affected:** Q-003, Q-005
 - **Summary:** Owner Leo Guinan confirmed Lancaster, Ohio, area for the provisional Q1 2027 Bottega Bodega roadmap and signed off on publication of MetaSPN Season 0 (G5/G6 cleared; public_disclosed_at remains null until pushed to a live public destination).

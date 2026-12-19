@@ -17,7 +17,7 @@
     "wall_clock_seconds": null
   },
   "episode_id": "fr-s0-ep00-kickoff-inputs",
-  "input_digest_sha256": "bb9a86bdf66c546f044e3627b96bb63dd1d6b6af652cb06739aa1bec5e285051",
+  "input_digest_sha256": "e4fd7667a3bc92f25ac1c8604a070f47b35f935f6783ec0cbcaa80d53226a2e8",
   "media_references": [],
   "output_paths": [
     "broadcast/news_digest.json",
@@ -42,6 +42,8 @@
     "CORRECTIONS.md",
     "MISSING.md",
     "NEGATIVE_RESULTS.md",
+    "https://github.com/MetaSPN/season_zero_kickoff",
+    "https://x.com/leo_guinan/status/2134290830743789810?a=3Ry-ODqbwXTYvDc71ow&s=20",
     "research/EVIDENCE_ENVELOPES.json",
     "research/cycle-i/CORPUS_CONSOLIDATION_CYCLE_I.md",
     "research/cycle-i/THE_ECONOMICS_OF_ACCUMULATED_INTELLIGENCE.md",

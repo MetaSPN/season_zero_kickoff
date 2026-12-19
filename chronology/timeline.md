@@ -21,7 +21,7 @@
 
 ## Epoch B — Launch Snapshot & External Watch Entries (`2026-12-19`, `America/New_York`)
 
-- **`2026-12-19` (`evt-20261219-launch-001`, `evt-20261219-signoff-001`)** — MetaSPN Season 0 genesis release candidate assembled and signed off for publication by Leo Guinan (`2026-12-19T14:42:04Z` / `09:42:04 EST`), confirming the provisional Q1 2027 **Lancaster, Ohio, area** Bottega Bodega roadmap (`public_disclosed_at` remains `null` until pushed to a live public destination).
+- **`2026-12-19` (`evt-20261219-launch-001`, `evt-20261219-signoff-001`, `evt-20261219-public-disclosure-001`)** — MetaSPN Season 0 genesis release signed off (`14:42:04Z`) and **published publicly (`15:55:07Z` / `10:55:07 EST`)** at https://github.com/MetaSPN/season_zero_kickoff with kickoff video at https://x.com/leo_guinan/status/2134290830743789810, confirming the provisional Q1 2027 **Lancaster, Ohio, area** Bottega Bodega roadmap.
 - **`UNVERIFIED / WATCH` (`evt-watch-walter-001`)** — External claim attributed to Walter ("math has been solved at a fundamental unit"). Original URL, exact wording, release date, and mathematical scope remain unverified; tracked as a watch entry only.
 - **`UNVERIFIED / WATCH` (`evt-watch-dec-drops-001`)** — Other December-drop participants' materials remain unconfirmed and uningested; zero third-party materials redistributed.
 
