@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261219-003",
+  "received_at": "2026-12-19T20:44:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "we've got a dumb livestream that has run for the last 3 weeks as a baseline measure. so we can compare each day to a level of doing nothing but running the same loop for 3 weeks. [screenshot: 'Future Radio Warmup', Live Now, started 11/24/26 9:11 PM, counter 599:31:22]",
+  "tasks": [
+    {
+      "task": "Archive Leo's screenshot (uploads/d985b630-image.png) with its sha256 as evidence, and record the warmup loop as PREREG-001's do-nothing control: started 2026-11-24 21:11 ET; counter 599:31:22 at about 2026-12-19 20:43 ET (consistent with continuous elapsed time; an elapsed counter is not verified uptime)",
+      "status": "queued"
+    },
+    {
+      "task": "Revise PREREG-001's starting position: continuity is already demonstrated in loop form, so the goal's new content is programmability, fresh observation and approved programming. Re-estimate M5 (playout) as a v_learn item, not progress",
+      "status": "queued"
+    },
+    {
+      "task": "Preregister the daily comparison before the first programmed day: loop baseline vs each programmed day on audience (views, unique viewers, average concurrent, watch time, where the platform reports them), cost (host dollars/day, credits, machine time), human minutes, and freshness; same platform, same hours",
+      "status": "queued"
+    },
+    {
+      "task": "Get the loop's per-day metrics for 2026-11-24 to the switchover from the platform's analytics (needs Leo: export or access), plus any outage or restart log",
+      "status": "queued"
+    }
+  ],
+  "status": "queued",
+  "history": [
+    {
+      "at": "2026-12-19T20:44:31-05:00",
+      "status": "queued",
+      "note": "received"
+    }
+  ]
+}
