@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261219-004",
+  "received_at": "2026-12-19T20:55:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "we also have all of the episodes we published today. so those can start as the seed. thread here with the ones released so far. https://x.com/leo_guinan/status/2134290830743789810",
+  "tasks": [
+    {
+      "task": "Record the released episodes as the approved seed of the reuse tier (released by Leo = approved for air): The First Broadcast (post 2134290830743789810, 2026-12-19 09:12 ET, 20:01); Extension 01 The Further Theorems (2134297097847631896, 09:37 ET, 6:38); Extension 03 Temporal Hardness (2134328478895861795, 11:42 ET, 5:45); Episode 02 The Asymmetry (2134377371818135898, 14:56 ET, 6:48 on X). Write the catalog with studio file paths, MP4 sha256, durations, post URLs and times, and views at each freeze (for per-episode audience over time)",
+      "status": "queued"
+    },
+    {
+      "task": "Resolve which cut of Episode 02 was posted: v1 (unnamed collaborator) or v2 (names Steph Macurdy). Both display 6:48 on X; v2 was exported at 14:19 ET, before the 14:56 post. Needs Leo",
+      "status": "queued"
+    },
+    {
+      "task": "Mark not-yet-released episodes as awaiting approval: Extension 02 One Dot Product (baseline). Leave Extension 04 (queued in R-20261219-001) awaiting approval once made",
+      "status": "queued"
+    },
+    {
+      "task": "Use the seed in the 2026-12-21 runbook: the reuse tier is about 45.5 min of approved programming (20:01 + 6:38 + 5:45 + 6:48 + ~6:49 if both Ep02 cuts count as one); list the remaining gap to 24 h honestly",
+      "status": "queued"
+    }
+  ],
+  "status": "queued",
+  "history": [
+    {
+      "at": "2026-12-19T20:56:21-05:00",
+      "status": "queued",
+      "note": "received"
+    }
+  ]
+}
