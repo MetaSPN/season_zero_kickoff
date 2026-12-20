@@ -26,7 +26,7 @@
       "note": "Partly met: lifetime totals and the first 49 h arrived; per-day figures for days 3-25 and any restart/outage log are not in the platform export. Options: (a) daily snapshots of the lifetime totals from now on, differencing day to day; (b) another export or API. The comparison can still use loop lifetime averages: about 4.2 views/day and 1.8 watch-minutes/day over 24.98 days."
     }
   ],
-  "status": "queued",
+  "status": "blocked",
   "history": [
     {
       "at": "2026-12-19T20:44:31-05:00",
@@ -68,6 +68,12 @@
       "status": "done",
       "task_index": 2,
       "note": "Registered: research/cycle-ii/preregistrations/PREREG-001-AUDIENCE-COMPARISON.md, before any programmed day."
+    },
+    {
+      "at": "2026-12-20T16:32:26-05:00",
+      "status": "blocked",
+      "task_index": null,
+      "note": "Tasks 0-2 done; task 3 (per-day loop data) blocked on platform export; daily snapshots start now"
     }
   ]
 }

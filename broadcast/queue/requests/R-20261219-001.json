@@ -26,7 +26,7 @@
       "note": "Extension 04 'Twenty-Five Hundred Pages' exported v1 for Leo's approval: 4:54, 29 lines, -16.6 LUFS, gate 22/29 (rest number/spelling/homophone; one split re-cut), sha256 74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425. ElevenLabs flow BCO3bU7n9haR6d9AyGFa, 8 batches, 3,872 credits. Not released."
     }
   ],
-  "status": "queued",
+  "status": "done",
   "history": [
     {
       "at": "2026-12-19T20:38:45-05:00",
@@ -56,6 +56,12 @@
       "status": "done",
       "task_index": 3,
       "note": "Extension 04 'Twenty-Five Hundred Pages' exported v1 for Leo's approval: 4:54, 29 lines, -16.6 LUFS, gate 22/29 (rest number/spelling/homophone; one split re-cut), sha256 74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425. ElevenLabs flow BCO3bU7n9haR6d9AyGFa, 8 batches, 3,872 credits. Not released."
+    },
+    {
+      "at": "2026-12-20T16:32:26-05:00",
+      "status": "done",
+      "task_index": null,
+      "note": "All tasks done at the 2026-12-20 freeze"
     }
   ]
 }

@@ -26,7 +26,7 @@
       "note": "Extension 05 'Three Constants' exported v1 for Leo's approval: 5:28, 31 lines, -16.5 LUFS, gate 25/31 (number/spelling only), sha256 0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301. ElevenLabs flow IA5eAFHa0IrDvs7F07ft, 7 batches, 4,446 credits. Not released."
     }
   ],
-  "status": "queued",
+  "status": "done",
   "history": [
     {
       "at": "2026-12-20T11:00:58-05:00",
@@ -60,6 +60,12 @@
       "status": "done",
       "task_index": 3,
       "note": "Extension 05 'Three Constants' exported v1 for Leo's approval: 5:28, 31 lines, -16.5 LUFS, gate 25/31 (number/spelling only), sha256 0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301. ElevenLabs flow IA5eAFHa0IrDvs7F07ft, 7 batches, 4,446 credits. Not released."
+    },
+    {
+      "at": "2026-12-20T16:32:26-05:00",
+      "status": "done",
+      "task_index": null,
+      "note": "All tasks done at the 2026-12-20 freeze; Ext05 awaiting approval"
     }
   ]
 }
