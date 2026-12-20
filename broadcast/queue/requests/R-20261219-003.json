@@ -16,7 +16,8 @@
     },
     {
       "task": "Preregister the daily comparison before the first programmed day: loop baseline vs each programmed day on audience (views, unique viewers, average concurrent, watch time, where the platform reports them), cost (host dollars/day, credits, machine time), human minutes, and freshness; same platform, same hours",
-      "status": "queued"
+      "status": "in_progress",
+      "note": "Second comparison set received 20:49 EST: Leo's 10 earlier streams (archived as evidence/past-streams-2026-12-19.csv). Normalize per stream-hour before comparing: minutes watched/hr, views/hr, minutes per viewer. The loop runs 0.08 watch-min/hr and 0.17 views/hr; earlier attended streams ran about 1.5-47 watch-min/hr and 1.4-125 views/hr; the Nov 22 'Now with STYLE' test is an outlier (1.5K min, 75 min per viewer; possibly Leo or a few long viewers). Finalize the preregistered comparison at the freeze."
     },
     {
       "task": "Get the loop's per-day metrics for 2026-11-24 to the switchover from the platform's analytics (needs Leo: export or access), plus any outage or restart log",
@@ -42,6 +43,12 @@
       "status": "blocked",
       "task_index": 3,
       "note": "Partly met: lifetime totals and the first 49 h arrived; per-day figures for days 3-25 and any restart/outage log are not in the platform export. Options: (a) daily snapshots of the lifetime totals from now on, differencing day to day; (b) another export or API. The comparison can still use loop lifetime averages: about 4.2 views/day and 1.8 watch-minutes/day over 24.98 days."
+    },
+    {
+      "at": "2026-12-19T20:49:38-05:00",
+      "status": "in_progress",
+      "task_index": 2,
+      "note": "Second comparison set received 20:49 EST: Leo's 10 earlier streams (archived as evidence/past-streams-2026-12-19.csv). Normalize per stream-hour before comparing: minutes watched/hr, views/hr, minutes per viewer. The loop runs 0.08 watch-min/hr and 0.17 views/hr; earlier attended streams ran about 1.5-47 watch-min/hr and 1.4-125 views/hr; the Nov 22 'Now with STYLE' test is an outlier (1.5K min, 75 min per viewer; possibly Leo or a few long viewers). Finalize the preregistered comparison at the freeze."
     }
   ]
 }
