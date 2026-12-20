@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261219-001",
+  "received_at": "2026-12-19T20:22:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "got another drop. let's analyze it. https://x.com/danintheory/status/2134458685774876774 (follow-up 20:23: https://github.com/openai/math/blob/main/history.md#december-19-2026)",
+  "tasks": [
+    {
+      "task": "Analyze the drop (claims, Lean scope, what is and is not established)",
+      "status": "done",
+      "note": "Delivered in the studio chat at 20:35 EST: 4 papers (2,569 pp); Lean targets for BSD rank, Sha finiteness, function-field BSD, Tate (dim <= 2); symmetric-power RH and general Tate not formalized; modularity proved in the same commit but not mentioned in history.md; no CI, catalogue review status 'unchecked'; studio did not build the Lean."
+    },
+    {
+      "task": "Freeze a baseline record of openai/math at 25d68c0: paper and comparator hashes, Lean scope, dependencies",
+      "status": "queued"
+    },
+    {
+      "task": "Add openai/math to the watch list, only after the CTE-001 watcher freeze (adding it earlier breaks M1's two-day test)",
+      "status": "queued"
+    },
+    {
+      "task": "Produce Season Zero Extension 04 on the drop (cartoon house style; claimed, not verified; real people as sources only)",
+      "status": "queued"
+    }
+  ],
+  "status": "queued",
+  "history": [
+    {
+      "at": "2026-12-19T20:38:45-05:00",
+      "status": "queued",
+      "note": "received"
+    },
+    {
+      "at": "2026-12-19T20:38:45-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "Delivered in the studio chat at 20:35 EST: 4 papers (2,569 pp); Lean targets for BSD rank, Sha finiteness, function-field BSD, Tate (dim <= 2); symmetric-power RH and general Tate not formalized; modularity proved in the same commit but not mentioned in history.md; no CI, catalogue review status 'unchecked'; studio did not build the Lean."
+    }
+  ]
+}

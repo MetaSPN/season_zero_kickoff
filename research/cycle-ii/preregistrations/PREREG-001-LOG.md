@@ -95,3 +95,9 @@ The G1 seed is verifiable but operator-influenced. The protocol now commits to f
 4. Report G1 whatever the result.
 
 A public randomness beacon is noted for higher-stakes experiments. G1's scope is stated: generalization within the declared generator, not arbitrary real-world behaviour.
+
+### 2026-12-19, 20:45 EST: request queue and daily freeze
+
+At Leo's direction (20:37 EST), his requests are now **queued** and run together at the daily **production freeze**. The freeze ends in a **daily runbook** that Leo approves (`broadcast/queue/README.md`, `broadcast/runbook/TEMPLATE.md`).
+- **Queued:** `R-20261219-001` (the openai/math drop; analysis done; baseline, watch-list addition after the freeze, and Extension 04 queued) and `R-20261219-002` (the queue itself; the first runbook is due at the 2026-12-20 freeze).
+- This adds a run-sheet precursor to M3 and the prep workflow M6. `L_t` is unchanged until those milestones' tests pass.

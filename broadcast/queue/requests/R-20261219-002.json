@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261219-002",
+  "received_at": "2026-12-19T20:37:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "ok this is what should start to happen. requests should come in from me and queue up for the production freeze to run all updates at once and put together a complete daily runbook.",
+  "tasks": [
+    {
+      "task": "Set up the request queue and the freeze procedure",
+      "status": "done",
+      "note": "broadcast/queue/ (CLI, README with the freeze procedure), broadcast/runbook/TEMPLATE.md; 1 test"
+    },
+    {
+      "task": "At each daily freeze: process all queued requests in one batch and write the daily runbook for Leo's approval",
+      "status": "queued"
+    }
+  ],
+  "status": "queued",
+  "history": [
+    {
+      "at": "2026-12-19T20:38:45-05:00",
+      "status": "queued",
+      "note": "received"
+    },
+    {
+      "at": "2026-12-19T20:38:45-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "broadcast/queue/ (CLI, README with the freeze procedure), broadcast/runbook/TEMPLATE.md; 1 test"
+    }
+  ]
+}
