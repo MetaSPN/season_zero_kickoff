@@ -12,12 +12,13 @@
     },
     {
       "task": "Revise PREREG-001's starting position: continuity is already demonstrated in loop form, so the goal's new content is programmability, fresh observation and approved programming. Re-estimate M5 (playout) as a v_learn item, not progress",
-      "status": "queued"
+      "status": "done",
+      "note": "PREREG-001 §3 now records continuity as demonstrated in loop form; M5 re-estimated 6 -> 4 h, logged as v_learn (-2 h), not progress."
     },
     {
       "task": "Preregister the daily comparison before the first programmed day: loop baseline vs each programmed day on audience (views, unique viewers, average concurrent, watch time, where the platform reports them), cost (host dollars/day, credits, machine time), human minutes, and freshness; same platform, same hours",
-      "status": "in_progress",
-      "note": "Leo (20:50 EST): the Nov 22 'Now with STYLE' outlier is mostly his own viewing of the test; nothing else about it felt real. Exclude it from audience baselines as self-viewing, keeping the row. Attended range without it: about 1.5-47 watch-min/hr and 1.4-125 views/hr. Rule for programmed days: report owner viewing separately where it can be identified."
+      "status": "done",
+      "note": "Registered: research/cycle-ii/preregistrations/PREREG-001-AUDIENCE-COMPARISON.md, before any programmed day."
     },
     {
       "task": "Get the loop's per-day metrics for 2026-11-24 to the switchover from the platform's analytics (needs Leo: export or access), plus any outage or restart log",
@@ -55,6 +56,18 @@
       "status": "in_progress",
       "task_index": 2,
       "note": "Leo (20:50 EST): the Nov 22 'Now with STYLE' outlier is mostly his own viewing of the test; nothing else about it felt real. Exclude it from audience baselines as self-viewing, keeping the row. Attended range without it: about 1.5-47 watch-min/hr and 1.4-125 views/hr. Rule for programmed days: report owner viewing separately where it can be identified."
+    },
+    {
+      "at": "2026-12-20T16:10:42-05:00",
+      "status": "done",
+      "task_index": 1,
+      "note": "PREREG-001 §3 now records continuity as demonstrated in loop form; M5 re-estimated 6 -> 4 h, logged as v_learn (-2 h), not progress."
+    },
+    {
+      "at": "2026-12-20T16:10:42-05:00",
+      "status": "done",
+      "task_index": 2,
+      "note": "Registered: research/cycle-ii/preregistrations/PREREG-001-AUDIENCE-COMPARISON.md, before any programmed day."
     }
   ]
 }

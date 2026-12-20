@@ -30,6 +30,20 @@
         "research/cycle-ii/preregistrations/PREREG-001-LOG.md"
       ],
       "instrumentation_note": "Commits touching only these paths are the observing system's own activity. They are reported but never counted as research developments, so the station cannot observe itself into apparent convergence."
+    },
+    {
+      "source_id": "openai-math",
+      "label": "OpenAI, math (machine-generated proofs and Lean)",
+      "kind": "git",
+      "url": "https://github.com/openai/math",
+      "baseline_note": "research/watch-baselines/openai-math-2026-12-19.json (main 25d68c0; Dec 19 drop da599f2). Added after the cte-001/watcher-v1 freeze (R-20261219-001)"
+    },
+    {
+      "source_id": "three-constants",
+      "label": "Walter Henrique Alves da Silva, three-constants",
+      "kind": "git",
+      "url": "https://github.com/faltz009/three-constants",
+      "baseline_note": "research/watch-baselines/three-constants-2026-12-20.json (main 85de78d). Added after the cte-001/watcher-v1 freeze with Leo's approval (R-20261220-001)"
     }
   ],
   "observation_boundary_note": "Git refs and default-branch commits only. Not observed: GitHub releases beyond their tags, pull requests, issues, discussions, CI and other platform metadata. See OBSERVATION_BOUNDARY in watcher.py; every observation carries it."

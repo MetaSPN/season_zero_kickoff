@@ -7,7 +7,8 @@
   "tasks": [
     {
       "task": "Record the released episodes as the approved seed of the reuse tier (released by Leo = approved for air): The First Broadcast (post 2134290830743789810, 2026-12-19 09:12 ET, 20:01); Extension 01 The Further Theorems (2134297097847631896, 09:37 ET, 6:38); Extension 03 Temporal Hardness (2134328478895861795, 11:42 ET, 5:45); Episode 02 The Asymmetry (2134377371818135898, 14:56 ET, 6:48 on X). Write the catalog with studio file paths, MP4 sha256, durations, post URLs and times, and views at each freeze (for per-episode audience over time)",
-      "status": "queued"
+      "status": "done",
+      "note": "broadcast/catalog/reuse-tier.json: 4 approved episodes, 2,353 s (39.2 min)."
     },
     {
       "task": "Resolve which cut of Episode 02 was posted: v1 (unnamed collaborator) or v2 (names Steph Macurdy). Both display 6:48 on X; v2 was exported at 14:19 ET, before the 14:56 post. Needs Leo",
@@ -16,7 +17,8 @@
     },
     {
       "task": "Mark not-yet-released episodes as awaiting approval: Extension 02 One Dot Product (baseline). Leave Extension 04 (queued in R-20261219-001) awaiting approval once made",
-      "status": "queued"
+      "status": "done",
+      "note": "Extension 02 listed under awaiting_approval in broadcast/catalog/reuse-tier.json."
     },
     {
       "task": "Use the seed in the 2026-12-21 runbook: the reuse tier is about 45.5 min of approved programming (20:01 + 6:38 + 5:45 + 6:48 + ~6:49 if both Ep02 cuts count as one); list the remaining gap to 24 h honestly",
@@ -42,6 +44,18 @@
       "status": "done",
       "task_index": 1,
       "note": "Leo (20:57 EST): v2 was posted, the cut that names Steph Macurdy. Catalog Episode 02 as out/asymmetry/future-radio-s0-ep02-the-asymmetry-v2.mp4 (sha256 f9429de4aea3dac8..., 408.8 s); v1 (3e31b21d..., 407.9 s) is superseded and not approved for air."
+    },
+    {
+      "at": "2026-12-20T16:10:42-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "broadcast/catalog/reuse-tier.json: 4 approved episodes, 2,353 s (39.2 min)."
+    },
+    {
+      "at": "2026-12-20T16:10:42-05:00",
+      "status": "done",
+      "task_index": 2,
+      "note": "Extension 02 listed under awaiting_approval in broadcast/catalog/reuse-tier.json."
     }
   ]
 }

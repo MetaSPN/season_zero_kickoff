@@ -105,6 +105,13 @@ The watcher is **frozen as the CTE-001 benchmark baseline once M1's acceptance t
 
 Later improvements are measured against this frozen version, not in place of it.
 
+**Freeze record (2026-12-20 production freeze).**
+- M1 acceptance passed on the first run with watch date 2026-12-20: run `20261220T210539Z`. All three watched sources were observed on 2026-12-19 and 2026-12-20, with none unavailable. The receipt `payload_sha256` is `ff40132f41269a2e1475c4d49a8e2b7605fc86bc926dd3cb1c604a5ad3141a92`.
+- Frozen commit: `01496f3e5c8693d14f0210c8293cb56416f507d3`, the goal/request-queue head that produced that run. `watcher_version_sha256` = `89df0e5fefcca4f9e600d587eb202335ca18dabab851d0425570d735ccf47a18`. It matches the receipt and `git show 01496f3:broadcast/watch/watcher.py`.
+- Tag: annotated `cte-001/watcher-v1` → `01496f3`, **created in the studio workspace but not yet on GitHub**. The session's proxy refuses tag pushes and GitHub API tag writes (HTTP 403). The seed depends only on the commit hash, so it is unaffected. Pending: Leo pushes the tag (`git tag -a cte-001/watcher-v1 01496f3 -m "CTE-001 frozen watcher" && git push origin cte-001/watcher-v1`).
+- `seed_G1` = `8b8f526bdcb39b33fa766b1957805bcdfd2e1d05190f412cf356c89a48be7622`, which is sha256 of `CTE-001-G1:01496f3e5c8693d14f0210c8293cb56416f507d3:ff40132f41269a2e1475c4d49a8e2b7605fc86bc926dd3cb1c604a5ad3141a92`. Computed once and never to be regenerated. G1 has not been built or scored.
+- After the freeze, the watch list grew from 3 to 5 sources (openai-math, three-constants). This changes `watchlist.json`, not `watcher.py`.
+
 ## 5. Measures
 
 Each measure is kept in its own unit. There is no dollar conversion at this stage. **An unmeasured resource is recorded as unknown (`null`), never as zero.**

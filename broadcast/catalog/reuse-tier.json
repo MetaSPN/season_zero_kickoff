@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.1",
+  "catalog_id": "reuse-tier",
+  "note": "Programming approved for air. Released by Leo = approved (R-20261219-004). Durations are from the delivered MP4s; sha256 is that file.",
+  "approved": [
+    {
+      "title": "The First Broadcast",
+      "post": "https://x.com/leo_guinan/status/2134290830743789810",
+      "released_et": "2026-12-19T09:12",
+      "duration_s": 1201,
+      "sha256_prefix": "db251481"
+    },
+    {
+      "title": "Extension 01: The Further Theorems",
+      "post": "https://x.com/leo_guinan/status/2134297097847631896",
+      "released_et": "2026-12-19T09:37",
+      "duration_s": 398,
+      "sha256_prefix": "00aaa947"
+    },
+    {
+      "title": "Extension 03: Temporal Hardness",
+      "post": "https://x.com/leo_guinan/status/2134328478895861795",
+      "released_et": "2026-12-19T11:42",
+      "duration_s": 345,
+      "sha256_prefix": "67ea7ef4"
+    },
+    {
+      "title": "Episode 02: The Asymmetry (v2, names Steph Macurdy)",
+      "post": "https://x.com/leo_guinan/status/2134377371818135898",
+      "released_et": "2026-12-19T14:56",
+      "duration_s": 409,
+      "sha256_prefix": "f9429de4"
+    }
+  ],
+  "awaiting_approval": [
+    {
+      "title": "Extension 02: One Dot Product (baseline)",
+      "duration_s": 296,
+      "sha256_prefix": "1a16194d"
+    }
+  ],
+  "approved_total_s": 2353
+}

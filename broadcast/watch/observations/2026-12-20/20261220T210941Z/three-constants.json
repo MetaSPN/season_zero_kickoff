@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.2",
+  "source_id": "three-constants",
+  "label": "Walter Henrique Alves da Silva, three-constants",
+  "url": "https://github.com/faltz009/three-constants",
+  "observed_at_utc": "2026-12-20T21:09:41Z",
+  "observation_boundary": {
+    "observes": [
+      "branch and tag refs (added, removed, moved; fast-forward or not)",
+      "first-parent commits on the default branch: commit time, subject, changed paths",
+      "commits introduced by moved or added refs, for classification only",
+      "default-branch changes and history rewrites"
+    ],
+    "does_not_observe": [
+      "GitHub releases (only the git tags behind them)",
+      "pull requests, reviews, issues, discussions and comments",
+      "CI runs, deployments, stars, forks and other platform metadata",
+      "file contents (mirrors are fetched without blobs)",
+      "author identities beyond what commit subjects contain"
+    ]
+  },
+  "instrumentation_paths": [],
+  "status": "baseline",
+  "default_branch": "refs/heads/main",
+  "head": {
+    "before": null,
+    "after": "85de78d51bb5ecdffeaa2c08ee64f92d9fde43e4"
+  },
+  "ref_count": 1,
+  "refs": [
+    {
+      "ref": "refs/heads/main",
+      "sha": "85de78d51bb5ecdffeaa2c08ee64f92d9fde43e4"
+    }
+  ],
+  "research_change": false,
+  "instrumentation_change": false,
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "watch_date": "2026-12-20",
+  "run_id": "20261220T210941Z",
+  "payload_sha256": "b4009ab86e4dab15da952a16dada29462bbef1dd227788b8f7eacd7964f2cc43"
+}
