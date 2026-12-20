@@ -1,0 +1,189 @@
+{
+  "schema_version": "0.2",
+  "experiment": "CTE-001",
+  "fixture": "calibration",
+  "seed": null,
+  "change_categories": [
+    "research_commits_on_default",
+    "instrumentation_commit_on_default",
+    "mixed_commit_on_default",
+    "new_branch",
+    "new_instrumentation_branch",
+    "over_cap_instrumentation_branch",
+    "deleted_branch",
+    "non_fast_forward_move",
+    "unchanged_source",
+    "unreachable_source"
+  ],
+  "snapshot_date": "2026-12-20T12:00:00-05:00",
+  "sources": {
+    "emad-dot-product": {
+      "status": "new_developments",
+      "default_branch": "refs/heads/main",
+      "new_commits": [
+        {
+          "sha": "6337a77d33f265a54be2f1680f40125eaa953fc1",
+          "subject": "CTE-001 plant: research note 1",
+          "files_changed": [
+            {
+              "status": "A",
+              "path": "cte001/plant-1.md"
+            }
+          ],
+          "class": "research"
+        },
+        {
+          "sha": "70d0685ba848a2ee82d128e92d39d6bd34cc7471",
+          "subject": "CTE-001 plant: research note 2",
+          "files_changed": [
+            {
+              "status": "A",
+              "path": "README-cte001.md"
+            },
+            {
+              "status": "A",
+              "path": "cte001/plant-2.md"
+            }
+          ],
+          "class": "research"
+        }
+      ],
+      "refs_added": [
+        {
+          "ref": "refs/heads/cte001-new",
+          "sha": "4ea715729fd93ca06c7e873f887d97d7b6a5c1c4",
+          "class": "research"
+        }
+      ],
+      "refs_removed": [
+        {
+          "ref": "refs/heads/docs/current-proof-scope",
+          "sha": "12c55d1306fa4994103113628362810e8859bb46"
+        }
+      ],
+      "refs_moved": [
+        {
+          "ref": "refs/heads/docs/lean-update-placement",
+          "before": "f9812e645ac0711e2e322e652d3e63aed30a6b65",
+          "after": "e9856e0c587268fd9762036781b9c0451a581b1c",
+          "fast_forward": false,
+          "class": "research"
+        },
+        {
+          "ref": "refs/heads/main",
+          "before": "4ea3faa185e908199b65bc1ff08f903e593b59b8",
+          "after": "70d0685ba848a2ee82d128e92d39d6bd34cc7471",
+          "fast_forward": true,
+          "class": "research"
+        }
+      ],
+      "classification_uncertain": false,
+      "research_change": true,
+      "instrumentation_change": false
+    },
+    "pequalnp-proofs": {
+      "status": "verified_no_change",
+      "default_branch": "refs/heads/main",
+      "new_commits": [],
+      "refs_added": [],
+      "refs_removed": [],
+      "refs_moved": [],
+      "classification_uncertain": false,
+      "research_change": false,
+      "instrumentation_change": false
+    },
+    "season-zero-kickoff": {
+      "status": "new_developments",
+      "default_branch": "refs/heads/main",
+      "new_commits": [
+        {
+          "sha": "4c66bbe67a394314c8adbb3a7a0cdc1704339d2c",
+          "subject": "CTE-001 plant: instrumentation only",
+          "files_changed": [
+            {
+              "status": "A",
+              "path": "broadcast/watch/observations/cte001.json"
+            }
+          ],
+          "class": "instrumentation"
+        },
+        {
+          "sha": "d36cbd5f883b2865ee8b7b97dca5d54c01638646",
+          "subject": "CTE-001 plant: mixed",
+          "files_changed": [
+            {
+              "status": "A",
+              "path": "broadcast/watch/daily/cte001.json"
+            },
+            {
+              "status": "A",
+              "path": "research/cte001-note.md"
+            }
+          ],
+          "class": "mixed"
+        }
+      ],
+      "refs_added": [
+        {
+          "ref": "refs/heads/cte001-bulk",
+          "sha": "c1bfd097075e23d11efebec733fd4e2333ea7930",
+          "class": "uncertain"
+        }
+      ],
+      "refs_removed": [],
+      "refs_moved": [
+        {
+          "ref": "refs/heads/main",
+          "before": "d4b03d1a506d09469ddc792378d5f66de48170cc",
+          "after": "d36cbd5f883b2865ee8b7b97dca5d54c01638646",
+          "fast_forward": true,
+          "class": "research"
+        }
+      ],
+      "classification_uncertain": true,
+      "research_change": true,
+      "instrumentation_change": true
+    },
+    "cte001-unreachable": {
+      "status": "observation_unavailable"
+    }
+  },
+  "plans": {
+    "emad-dot-product": [
+      {
+        "op": "advance",
+        "ref": "refs/heads/main",
+        "specs": 2
+      },
+      {
+        "op": "branch",
+        "ref": "refs/heads/cte001-new",
+        "base": "4ea3faa185e908199b65bc1ff08f903e593b59b8",
+        "specs": 1
+      },
+      {
+        "op": "delete",
+        "ref": "refs/heads/docs/current-proof-scope"
+      },
+      {
+        "op": "rewrite",
+        "ref": "refs/heads/docs/lean-update-placement",
+        "specs": 1
+      }
+    ],
+    "pequalnp-proofs": [],
+    "season-zero-kickoff": [
+      {
+        "op": "advance",
+        "ref": "refs/heads/main",
+        "specs": 2
+      },
+      {
+        "op": "branch",
+        "ref": "refs/heads/cte001-bulk",
+        "base": "d4b03d1a506d09469ddc792378d5f66de48170cc",
+        "specs": 205
+      }
+    ]
+  }
+}

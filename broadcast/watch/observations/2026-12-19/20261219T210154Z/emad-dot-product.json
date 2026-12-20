@@ -1,0 +1,54 @@
+{
+  "schema_version": "0.1",
+  "source_id": "emad-dot-product",
+  "label": "Emad Mostaque, A Dot Product Is All You Need",
+  "url": "https://github.com/emad-ii/dot-product",
+  "observed_at_utc": "2026-12-19T21:01:54Z",
+  "status": "baseline",
+  "default_branch": "refs/heads/main",
+  "head": {
+    "before": null,
+    "after": "4ea3faa185e908199b65bc1ff08f903e593b59b8"
+  },
+  "ref_count": 8,
+  "refs": [
+    {
+      "ref": "refs/heads/docs/audit-common-analysis-errors",
+      "sha": "b4036f9891034479d0450c6993290d83a9db1602"
+    },
+    {
+      "ref": "refs/heads/docs/axiomatic-method-review-clarity",
+      "sha": "b98dec6e9cd2ff78c16d9bf24480f5dbf748cbd6"
+    },
+    {
+      "ref": "refs/heads/docs/clarify-quantum-determination",
+      "sha": "dc9015bdc3e5a0eab552b1645f5eb403aab49033"
+    },
+    {
+      "ref": "refs/heads/docs/current-proof-scope",
+      "sha": "12c55d1306fa4994103113628362810e8859bb46"
+    },
+    {
+      "ref": "refs/heads/docs/lean-axioms-and-scope-20261207",
+      "sha": "42012f816f447e94a42dee21fc001f80c439e783"
+    },
+    {
+      "ref": "refs/heads/docs/lean-update-placement",
+      "sha": "f9812e645ac0711e2e322e652d3e63aed30a6b65"
+    },
+    {
+      "ref": "refs/heads/formalization/paper1-complete",
+      "sha": "6ddc09616e49468a6eb1c261035d7e22281d2cc3"
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "4ea3faa185e908199b65bc1ff08f903e593b59b8"
+    }
+  ],
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "watch_date": "2026-12-19",
+  "payload_sha256": "947404e0b05568bdbbe974ab547931e9f635e1c83745c34a363a56d2cefa0171"
+}

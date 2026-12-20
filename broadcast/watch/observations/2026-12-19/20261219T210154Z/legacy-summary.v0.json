@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1",
+  "watch_date": "2026-12-19",
+  "run_at_utc": "2026-12-19T21:01:54Z",
+  "watchlist_id": "prereg-001-initial",
+  "watchlist_sha256": "a11f69da7d6aabd092bd06da7237eea34e49272021b80d7b644d8c0cf6264929",
+  "sources": [
+    {
+      "source_id": "emad-dot-product",
+      "status": "baseline",
+      "new_commits": 0,
+      "refs_added": 0,
+      "refs_removed": 0,
+      "refs_moved": 0,
+      "delta_sha256": "947404e0b05568bdbbe974ab547931e9f635e1c83745c34a363a56d2cefa0171"
+    },
+    {
+      "source_id": "pequalnp-proofs",
+      "status": "baseline",
+      "new_commits": 0,
+      "refs_added": 0,
+      "refs_removed": 0,
+      "refs_moved": 0,
+      "delta_sha256": "9d7fac6ef2024f02b2848e4758144f53cfca425406e16b6b89bfe9e9264690f9"
+    },
+    {
+      "source_id": "season-zero-kickoff",
+      "status": "baseline",
+      "new_commits": 0,
+      "refs_added": 0,
+      "refs_removed": 0,
+      "refs_moved": 0,
+      "delta_sha256": "afcf863f0263dce7f3bb5c8ad93b40790a4f300260baaaf512837f3a1f19e422"
+    }
+  ],
+  "freshness_rule": "statuses come only from git observations; no-change and unavailable days are reported as such",
+  "payload_sha256": "2882b0ad2bfec97248056a2611c189d72e150349b5962ff14d7670e35d9341de"
+}

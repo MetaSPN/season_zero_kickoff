@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1",
+  "watchlist_id": "prereg-001-initial",
+  "status": "proposed",
+  "note": "Initial sensor network for PREREG-001 (proposed; pending Leo Guinan's confirmation). Public repositories only. Add a researcher by adding an entry; no code change needed.",
+  "sources": [
+    {
+      "source_id": "emad-dot-product",
+      "label": "Emad Mostaque, A Dot Product Is All You Need",
+      "kind": "git",
+      "url": "https://github.com/emad-ii/dot-product",
+      "baseline_note": "Future Radio Extension 02 baseline: main 4ea3faa; pending branch dc9015b (2026-12-19)"
+    },
+    {
+      "source_id": "pequalnp-proofs",
+      "label": "P vs NP research watch (open-goat)",
+      "kind": "git",
+      "url": "https://github.com/open-goat/pequalnp-proofs",
+      "baseline_note": "clm-tdo-001, clm-tdo-002 (dormant since 2026-12-04)"
+    },
+    {
+      "source_id": "season-zero-kickoff",
+      "label": "MetaSPN Season Zero (this repository)",
+      "kind": "git",
+      "url": "https://github.com/MetaSPN/season_zero_kickoff",
+      "baseline_note": "merge d4b03d1 (2026-12-19)",
+      "instrumentation_paths": [
+        "broadcast/watch/",
+        "broadcast/tests/test_watch.py",
+        "research/cycle-ii/preregistrations/PREREG-001-LOG.md"
+      ],
+      "instrumentation_note": "Commits touching only these paths are the observing system's own activity. They are reported but never counted as research developments, so the station cannot observe itself into apparent convergence."
+    }
+  ],
+  "observation_boundary_note": "Git refs and default-branch commits only. Not observed: GitHub releases beyond their tags, pull requests, issues, discussions, CI and other platform metadata. See OBSERVATION_BOUNDARY in watcher.py; every observation carries it."
+}
