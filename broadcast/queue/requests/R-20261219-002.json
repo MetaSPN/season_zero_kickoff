@@ -12,7 +12,8 @@
     },
     {
       "task": "At each daily freeze: process all queued requests in one batch and write the daily runbook for Leo's approval",
-      "status": "queued"
+      "status": "done",
+      "note": "First freeze done 2026-12-20; runbook broadcast/runbook/2026-12-21.md. Recurring duty stands: every freeze processes all queued requests and writes the next runbook. Recurrence beyond this session needs the studio changes committed (runbook decision 6)."
     }
   ],
   "status": "queued",
@@ -27,6 +28,12 @@
       "status": "done",
       "task_index": 0,
       "note": "broadcast/queue/ (CLI, README with the freeze procedure), broadcast/runbook/TEMPLATE.md; 1 test"
+    },
+    {
+      "at": "2026-12-20T16:32:12-05:00",
+      "status": "done",
+      "task_index": 1,
+      "note": "First freeze done 2026-12-20; runbook broadcast/runbook/2026-12-21.md. Recurring duty stands: every freeze processes all queued requests and writes the next runbook. Recurrence beyond this session needs the studio changes committed (runbook decision 6)."
     }
   ]
 }

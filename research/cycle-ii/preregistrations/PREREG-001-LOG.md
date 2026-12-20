@@ -101,3 +101,44 @@ A public randomness beacon is noted for higher-stakes experiments. G1's scope is
 At Leo's direction (20:37 EST), his requests are now **queued** and run together at the daily **production freeze**. The freeze ends in a **daily runbook** that Leo approves (`broadcast/queue/README.md`, `broadcast/runbook/TEMPLATE.md`).
 - **Queued:** `R-20261219-001` (the openai/math drop; analysis done; baseline, watch-list addition after the freeze, and Extension 04 queued) and `R-20261219-002` (the queue itself; the first runbook is due at the 2026-12-20 freeze).
 - This adds a run-sheet precursor to M3 and the prep workflow M6. `L_t` is unchanged until those milestones' tests pass.
+
+### 2026-12-20, day 1 (first production freeze, 16:05 EST; unattended)
+
+**Distance.** `L_t` = 33 − 4 (M1 passed) − 2 (M5 re-estimate) = **27 h**.
+- `v_move` = **4 h**. M1 passed: two consecutive daily observations of every watched source, none unavailable. First qualifying run: `20261220T210539Z`.
+- `v_learn` = **−2 h**. M5 shrinks from 6 to 4 h because continuous output already runs as the warmup loop. This is re-estimation, not progress.
+
+**Calendar.** 247.6 h to the latest start (2026-12-30 23:59 EST), measured at 16:24 EST. **Slack ≈ 220 h** if the remaining 27 estimated work hours were done back to back. The binding constraint is not work hours. It is the open decisions in the runbook (cap, approvals, studio commit), which gate M4's programming and any recurring freeze.
+
+**Freeze.**
+- `cte-001/watcher-v1` → `01496f3e5c8693d14f0210c8293cb56416f507d3`.
+- `watcher_version_sha256` = `89df0e5fefcca4f9e600d587eb202335ca18dabab851d0425570d735ccf47a18`.
+- `seed_G1` = `8b8f526bdcb39b33fa766b1957805bcdfd2e1d05190f412cf356c89a48be7622`, computed once.
+- The tag exists in the studio workspace, but its push was refused (HTTP 403 from the session proxy). Pushing it is pending with Leo. The seed does not depend on the tag.
+
+**Per-source developments (2026-12-20).**
+
+| Source | Research | Instrumentation |
+| :-- | :-- | :-- |
+| emad-dot-product | none | none |
+| pequalnp-proofs | none | none |
+| season-zero-kickoff | yes: `goal/request-queue` branch added (10 research and 5 mixed commits); main unchanged | yes: `goal/m1-repo-watcher` moved by 6 instrumentation or mixed commits |
+| openai-math | baseline only (added after the freeze) | — |
+| three-constants | baseline only (added after the freeze) | — |
+
+All research activity observed on the original list today is the station's own. Convergence series J(t) and Φ(t) are not meaningful with one active source, so none are reported.
+
+**Watch list.** Grew from 3 to 5 sources after the freeze: openai-math (R-20261219-001) and three-constants (R-20261220-001, approved by Leo at 11:02 EST).
+
+**Queue.** Processed in one batch: R-20261219-001…004 and R-20261220-001. Two extension episodes were exported for approval. The audience comparison was preregistered (`PREREG-001-AUDIENCE-COMPARISON.md`). The reuse catalog totals 39.2 approved minutes. Runbook: `broadcast/runbook/2026-12-21.md`.
+
+**Failures.**
+1. The `cte-001/watcher-v1` tag push was refused twice: by git, with "unexpected disconnect", and by the GitHub API, with 403. This is a policy refusal, so it was not retried further.
+2. In Extension 04, one line's audio split misassigned a sentence (L009/L011). The gate caught it, and it was re-cut by silence at no credit cost.
+
+**Receipt costs.**
+- Watcher: 2 runs, 10.7 s wall, 3.9 s CPU, $0.
+- Generation: 8,318 voice credits for two episodes.
+- Leo: 0 minutes during the freeze.
+- Agent time: about 75 min.
+- Tokens: not observable (null).
