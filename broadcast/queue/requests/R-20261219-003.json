@@ -17,7 +17,7 @@
     {
       "task": "Preregister the daily comparison before the first programmed day: loop baseline vs each programmed day on audience (views, unique viewers, average concurrent, watch time, where the platform reports them), cost (host dollars/day, credits, machine time), human minutes, and freshness; same platform, same hours",
       "status": "in_progress",
-      "note": "Second comparison set received 20:49 EST: Leo's 10 earlier streams (archived as evidence/past-streams-2026-12-19.csv). Normalize per stream-hour before comparing: minutes watched/hr, views/hr, minutes per viewer. The loop runs 0.08 watch-min/hr and 0.17 views/hr; earlier attended streams ran about 1.5-47 watch-min/hr and 1.4-125 views/hr; the Nov 22 'Now with STYLE' test is an outlier (1.5K min, 75 min per viewer; possibly Leo or a few long viewers). Finalize the preregistered comparison at the freeze."
+      "note": "Leo (20:50 EST): the Nov 22 'Now with STYLE' outlier is mostly his own viewing of the test; nothing else about it felt real. Exclude it from audience baselines as self-viewing, keeping the row. Attended range without it: about 1.5-47 watch-min/hr and 1.4-125 views/hr. Rule for programmed days: report owner viewing separately where it can be identified."
     },
     {
       "task": "Get the loop's per-day metrics for 2026-11-24 to the switchover from the platform's analytics (needs Leo: export or access), plus any outage or restart log",
@@ -49,6 +49,12 @@
       "status": "in_progress",
       "task_index": 2,
       "note": "Second comparison set received 20:49 EST: Leo's 10 earlier streams (archived as evidence/past-streams-2026-12-19.csv). Normalize per stream-hour before comparing: minutes watched/hr, views/hr, minutes per viewer. The loop runs 0.08 watch-min/hr and 0.17 views/hr; earlier attended streams ran about 1.5-47 watch-min/hr and 1.4-125 views/hr; the Nov 22 'Now with STYLE' test is an outlier (1.5K min, 75 min per viewer; possibly Leo or a few long viewers). Finalize the preregistered comparison at the freeze."
+    },
+    {
+      "at": "2026-12-19T20:50:49-05:00",
+      "status": "in_progress",
+      "task_index": 2,
+      "note": "Leo (20:50 EST): the Nov 22 'Now with STYLE' outlier is mostly his own viewing of the test; nothing else about it felt real. Exclude it from audience baselines as self-viewing, keeping the row. Attended range without it: about 1.5-47 watch-min/hr and 1.4-125 views/hr. Rule for programmed days: report owner viewing separately where it can be identified."
     }
   ]
 }
