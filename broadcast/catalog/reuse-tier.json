@@ -50,6 +50,14 @@
       "sha256_prefix": "0033757a"
     }
   ],
-  "awaiting_approval": [],
+  "awaiting_approval": [
+    {
+      "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)",
+      "replaces": "Episode 02 v2 (approved, posted)",
+      "made": "2026-12-21 freeze, R-20261221-001",
+      "duration_s": 409,
+      "sha256_prefix": "0235e47f"
+    }
+  ],
   "approved_total_s": 3271
 }

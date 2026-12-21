@@ -2,7 +2,7 @@
   "schema_version": "0.2",
   "source_id": "openai-math",
   "url": "https://github.com/openai/math",
-  "observed_at_utc": "2026-12-20T21:09:41Z",
+  "observed_at_utc": "2026-12-21T21:05:52Z",
   "default_branch": "refs/heads/main",
   "refs": {
     "refs/heads/main": "25d68c071b4859f800ddbe07a3d51f37830104d2"

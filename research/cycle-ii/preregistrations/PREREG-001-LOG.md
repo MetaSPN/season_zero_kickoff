@@ -142,3 +142,45 @@ All research activity observed on the original list today is the station's own. 
 - Leo: 0 minutes during the freeze.
 - Agent time: about 75 min.
 - Tokens: not observable (null).
+
+### 2026-12-21, day 2 (production freeze, 16:05 EST; unattended, as the daily scheduled task)
+
+**Distance.** `L_t` = **27 h**, unchanged.
+- `v_move` = **0 h**. No milestone test passed today. M2–M6 are not started; no queued request asks for M2 code.
+- `v_learn` = **0 h**. No re-estimates.
+
+**Calendar.** 223.7 h to the latest start (2026-12-30 23:59 EST), measured at 16:16 EST. **Slack ≈ 197 h** if the remaining 27 estimated work hours were done back to back. The binding constraint is still not work hours. It is the open decisions (the daily cap, the go-ahead for CTE-001 arms A and B) and the absence of any queued request to build M2–M6.
+
+**Observation.** One run, `20261221T210552Z`, completeness 5/5, none unavailable. Receipt sha256 `26f187017920912367e6077e277bfcbd2492ace00164e2d272d3b3639c8f5ebf`. **Cold cache:** a fresh session, so all five mirrors were cloned from scratch. The watcher is unchanged at the frozen `01496f3`.
+
+**Per-source developments (2026-12-21).**
+
+| Source | Research | Instrumentation |
+| :-- | :-- | :-- |
+| emad-dot-product | none | none |
+| pequalnp-proofs | none | none |
+| season-zero-kickoff | yes: `goal/request-queue` fast-forwarded `01496f3` → `156967c`, 5 commits (2 research, 3 mixed); main unchanged at `d4b03d1` | yes: the 3 mixed commits |
+| openai-math | none (first delta after baseline: empty) | none |
+| three-constants | none (first delta after baseline: empty) | none |
+
+All research activity observed today is again the station's own. J(t) and Φ(t) are not reported (one active source; M2 mapping not built).
+
+**Freeze-day checks.**
+- CTE-001 §4: the freeze record stands. `cte-001/watcher-v1` is still absent from GitHub (`git ls-remote`, 16:16 EST). The tag push is still pending with Leo.
+- Audience comparison, rule 4: no daily snapshot of the loop's lifetime totals exists for 2026-12-20 or 2026-12-21, because the freeze has no access to the streaming platform. It has gone to Leo as a decision. Until snapshots exist, the control stays the labelled lifetime average.
+- No CTE-001 arm was run.
+
+**Queue.** R-20261221-001 done: Episode 02 v3 (L040 retake: the ledger is now merged, PR #1 `d4b03d1`) was exported and sent for approval, and studio commit `10430d0` landed on `gods-vs-monsters`. R-20261219-002 is recurring. R-20261219-003 is still blocked. Nothing is carried to the next freeze. Runbook: `broadcast/runbook/2026-12-22.md`. Approved airtime is 54.5 min (Ext02/04/05 approved by Leo at 08:53 EST).
+
+**Failures.**
+1. Cold-cache cost: the watcher took 529.7 s wall in a fresh session, against 4–6 s warm yesterday. This is expected from the protocol's cold/warm split, not a fault. But each scheduled freeze starts cold, so the daily cost is now about 9 min of machine time and 1.2 GB of transfer.
+2. The gate's transcriber (faster-whisper small.en) and `num2words` were missing from the fresh session and had to be installed. The model download was not throttled.
+3. The loop-snapshot rule has gone unmet for two days (see the freeze-day checks).
+
+**Receipt costs.**
+- Watcher: 1 run, 529.7 s wall, 612.8 s CPU, 1.219 GB storage, $0.
+- Generation: 139 voice credits (one line; ElevenLabs lists $0.0167).
+- Studio machine time: 46 s build, 391 s export.
+- Leo: 0 minutes during the freeze.
+- Agent time: about 30 min.
+- Tokens: not observable (null).
