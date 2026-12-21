@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1",
   "catalog_id": "reuse-tier",
-  "note": "Programming approved for air. Released by Leo = approved (R-20261219-004). Durations are from the delivered MP4s; sha256 is that file.",
+  "note": "Programming approved for air. Released by Leo = approved (R-20261219-004). Durations are from the delivered MP4s; sha256 is that file. Approved for air is not the same as released: Ext02/04/05 are approved for the station; posting them publicly is still Leo's step.",
   "approved": [
     {
       "title": "The First Broadcast",
@@ -30,14 +30,26 @@
       "released_et": "2026-12-19T14:56",
       "duration_s": 409,
       "sha256_prefix": "f9429de4"
-    }
-  ],
-  "awaiting_approval": [
+    },
     {
       "title": "Extension 02: One Dot Product (baseline)",
+      "approved_by": "Leo, 2026-12-21 08:53 ET ('All approved')",
       "duration_s": 296,
       "sha256_prefix": "1a16194d"
+    },
+    {
+      "title": "Extension 04: Twenty-Five Hundred Pages",
+      "approved_by": "Leo, 2026-12-21 08:53 ET ('All approved')",
+      "duration_s": 294,
+      "sha256_prefix": "74b0bffb"
+    },
+    {
+      "title": "Extension 05: Three Constants",
+      "approved_by": "Leo, 2026-12-21 08:53 ET ('All approved')",
+      "duration_s": 328,
+      "sha256_prefix": "0033757a"
     }
   ],
-  "approved_total_s": 2353
+  "awaiting_approval": [],
+  "approved_total_s": 3271
 }

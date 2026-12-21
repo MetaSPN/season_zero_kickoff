@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261221-001",
+  "received_at": "2026-12-21T08:53:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "All approved. You can do the retake. That source list is fine.",
+  "tasks": [
+    {
+      "task": "Record decisions from runbook 2026-12-21: Ext02/04/05 approved for air (decision 5); watch list of 5 confirmed (decision 2)",
+      "status": "done",
+      "note": "broadcast/catalog/reuse-tier.json: 7 approved, 54.5 min; watchlist.json 'confirmed' block added"
+    },
+    {
+      "task": "Retake Episode 02 The Asymmetry (decision 1): re-voice L040 (Bookkeeper, voice yE92kjHV7JLsMwRaRjeg) as 'The ledger. Five claims, now merged into the Season Zero repository. One checked, and elementary. Four proposals or hypotheses, unreviewed.' (PR #1 merged 2026-12-19 15:02 ET, d4b03d1); update the board footer (panels.js line 80) and credits line to 'merged (PR #1, d4b03d1)'; gate, export v3, log credits, send for approval. v2 stays the posted cut until Leo swaps it",
+      "status": "queued"
+    }
+  ],
+  "status": "queued",
+  "history": [
+    {
+      "at": "2026-12-21T08:54:15-05:00",
+      "status": "queued",
+      "note": "received"
+    },
+    {
+      "at": "2026-12-21T08:54:18-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "broadcast/catalog/reuse-tier.json: 7 approved, 54.5 min; watchlist.json 'confirmed' block added"
+    }
+  ]
+}

@@ -46,5 +46,17 @@
       "baseline_note": "research/watch-baselines/three-constants-2026-12-20.json (main 85de78d). Added after the cte-001/watcher-v1 freeze with Leo's approval (R-20261220-001)"
     }
   ],
-  "observation_boundary_note": "Git refs and default-branch commits only. Not observed: GitHub releases beyond their tags, pull requests, issues, discussions, CI and other platform metadata. See OBSERVATION_BOUNDARY in watcher.py; every observation carries it."
+  "observation_boundary_note": "Git refs and default-branch commits only. Not observed: GitHub releases beyond their tags, pull requests, issues, discussions, CI and other platform metadata. See OBSERVATION_BOUNDARY in watcher.py; every observation carries it.",
+  "confirmed": {
+    "by": "Leo",
+    "at": "2026-12-21T08:53:00-05:00",
+    "words": "That source list is fine.",
+    "sources": [
+      "emad-dot-product",
+      "pequalnp-proofs",
+      "season-zero-kickoff",
+      "openai-math",
+      "three-constants"
+    ]
+  }
 }
