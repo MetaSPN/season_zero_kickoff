@@ -10,6 +10,10 @@
 | Request | Leo's words | Tasks → outcome | Cost |
 |---|---|---|---|
 
+## 2a. Due by the next freeze
+
+Tasks carried to the next freeze (16:05 tomorrow), each with the reason it is not done yet. Write "None" if empty.
+
 ## 3. Proposed program
 Each item is **approved**, **awaiting approval** or **not airable**, with its source link.
 

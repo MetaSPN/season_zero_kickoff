@@ -14,6 +14,15 @@ python3 -m broadcast.queue set <request_id> --task-index 0 --status done --note 
 
 ## The freeze, in order
 
+**Schedule:** daily at **16:05 America/New_York**, as a scheduled task (Leo, 2026-12-21: "a daily 4:05 freeze that collects the work that has to be completed by the next freeze"). Each run starts from a fresh clone of this repository (branch `goal/request-queue`) and the studio (`leo-guinan/future-radio-studio`, branch `gods-vs-monsters`).
+
+**The window rule.** A freeze collects everything due before the *next* freeze:
+- every request queued since the last freeze, plus anything still `queued` or `in_progress`;
+- each task is either finished during this freeze or given a `due` time of the next freeze (16:05 tomorrow) with the reason it couldn't finish;
+- a task that misses its `due` time twice becomes `blocked` with the reason, and it goes to Leo as a decision rather than rolling forward again.
+
+The runbook lists these carried tasks under **Due by the next freeze**.
+
 1. **Observe.** Run `python3 -m broadcast.watch run --root .` (PREREG-001 M1).
 2. **Freeze-day checks.** Apply any freeze rules due that day; for example, CTE-001 §4 tags the watcher once M1 passes.
 3. **Process the queue.** Run every `queued` request in order of arrival, task by task. Each task is marked `done`, `blocked` (with the reason) or `declined` (with the reason), and its cost is recorded: credits, machine time, dollars. Paid generation follows the current rules: Leo's own episode requests are authorized by the request itself, and station programming waits for his daily cap.
