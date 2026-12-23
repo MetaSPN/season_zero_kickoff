@@ -1,0 +1,61 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261222-001",
+  "received_at": "2026-12-22T20:03:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "Priority request — PREREG-001 completion\n\nQueue the remaining M2–M6 implementation work required to achieve the programmable 24-hour broadcast before January 1, 2027.\n\nUse the existing registered milestone definitions and preserve the original acceptance criteria.\n\nPrioritize the shortest complete path from an approved run sheet to observed playback. Demonstrate that changing the run sheet changes the program without requiring code changes.\n\nProduce timestamped playback observations, preparation-time records, asset identities, editorial coverage records, recovery evidence and a final outcome report.\n\nAn accurately observed no-change day satisfies the repository-update obligation. An unsuccessful observation remains unknown.\n\nPreserve the distinction between existing approved programming, deliberate replay, newly produced programming and fallback operation.\n\nReport remaining dependencies requiring Leo's decisions at each freeze. Identify any additional paid resources or external commitments before incurring them.\n\nKeep TRC-PILOT-001 P1 outside the registered experiment until PREREG-001's result has been recorded.",
+  "tasks": [
+    {
+      "task": "Before anything else: list what the stream host needs from Leo (access to the VPS, the stream key, whether the acceptance run replaces the warmup loop or runs as a second broadcast) and send it to him the same day. Nothing after M3 can be shown on the public stream without it",
+      "status": "queued"
+    },
+    {
+      "task": "M3 (est. 4 h, due 2026-12-24 freeze): run-sheet JSON format and validator. Each segment has a start, a length, an asset with its full sha256, and exactly one kind: approved programming, deliberate replay, newly produced, or fallback. The validator refuses gaps, overlaps, unapproved digests and anything but 86,400 s. Test: a sheet validates and covers 24 h",
+      "status": "queued"
+    },
+    {
+      "task": "M5 (est. 4 h, due 2026-12-25 freeze): playout that follows a run sheet, with auto-restart, fallback and a timestamped log of what was sent (asset digest, start, stop) and of every outage. Test: a 2-hour soak on the stream host with a forced restart",
+      "status": "queued"
+    },
+    {
+      "task": "A2 demonstration (due with M5): play two different run sheets with the same code, and keep both logs",
+      "status": "queued"
+    },
+    {
+      "task": "Independent playback observation (due 2026-12-26 freeze): record from outside the host what the public stream shows, with timestamps, and match it to the run sheet. The host's own log is not evidence of what viewers received",
+      "status": "queued"
+    },
+    {
+      "task": "M2 (est. 6 h, due 2026-12-26 freeze): deltas become candidate ledger events in a review queue; nothing enters unreviewed. Test: one day's deltas mapped and validated",
+      "status": "queued"
+    },
+    {
+      "task": "M4 (est. 10 h, due 2026-12-28 freeze): renderers for watched-researcher updates, the open-problems board (Q-001 to Q-006), the convergence chart, and fill from approved episodes. Each watched source is reported as changed, unchanged or unknown. Unchanged needs a successful observation. Unknown is aired as unknown and does not satisfy the obligation. Anything paid is put to Leo first",
+      "status": "queued"
+    },
+    {
+      "task": "M6 (est. 3 h, due 2026-12-28 freeze): one-command prep, with Leo's start and stop times actually recorded. Test: one timed prep under 60 minutes",
+      "status": "queued"
+    },
+    {
+      "task": "M7 acceptance run A1–A6: aim to start on 2026-12-29, so that one more attempt is possible. The latest start is 2026-12-30 23:59 EST",
+      "status": "queued"
+    },
+    {
+      "task": "At every freeze: decisions still waiting for Leo, hours of work left, days left, and anything that would cost money or commit anybody, before it is incurred",
+      "status": "queued"
+    },
+    {
+      "task": "Final outcome report: met, not met or partial against A1–A6 as registered, whatever the result, with the evidence listed in the request",
+      "status": "queued"
+    }
+  ],
+  "status": "queued",
+  "history": [
+    {
+      "at": "2026-12-22T20:08:08-05:00",
+      "status": "queued",
+      "note": "received"
+    }
+  ]
+}
