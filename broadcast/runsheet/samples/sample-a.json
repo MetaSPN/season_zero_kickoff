@@ -1,0 +1,1645 @@
+{
+  "schema_version": "0.1",
+  "sheet_id": "RS-SAMPLE-A",
+  "broadcast_date": "2026-12-29",
+  "stream": {
+    "title": "Future Radio · sample run sheet A (not for air)"
+  },
+  "day_length_s": 86400,
+  "fallback": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a"
+  },
+  "approval": null,
+  "prep": null,
+  "segments": [
+    {
+      "start_s": 0,
+      "length_s": 1201,
+      "kind": "approved",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 1201,
+      "length_s": 398,
+      "kind": "approved",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 1599,
+      "length_s": 345,
+      "kind": "approved",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 1944,
+      "length_s": 296,
+      "kind": "approved",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 2240,
+      "length_s": 294,
+      "kind": "approved",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 2534,
+      "length_s": 328,
+      "kind": "approved",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 2862,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 4063,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 4461,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 4806,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 5102,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 5396,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 5724,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 6925,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 7323,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 7668,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 7964,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 8258,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 8586,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 9787,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 10185,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 10530,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 10826,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 11120,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 11448,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 12649,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 13047,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 13392,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 13688,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 13982,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 14310,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 15511,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 15909,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 16254,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 16550,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 16844,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 17172,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 18373,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 18771,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 19116,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 19412,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 19706,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 20034,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 21235,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 21633,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 21978,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 22274,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 22568,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 22896,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 24097,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 24495,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 24840,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 25136,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 25430,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 25758,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 26959,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 27357,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 27702,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 27998,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 28292,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 28620,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 29821,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 30219,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 30564,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 30860,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 31154,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 31482,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 32683,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 33081,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 33426,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 33722,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 34016,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 34344,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 35545,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 35943,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 36288,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 36584,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 36878,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 37206,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 38407,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 38805,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 39150,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 39446,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 39740,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 40068,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 41269,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 41667,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 42012,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 42308,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 42602,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 42930,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 44131,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 44529,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 44874,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 45170,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 45464,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 45792,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 46993,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 47391,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 47736,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 48032,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 48326,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 48654,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 49855,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 50253,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 50598,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 50894,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 51188,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 51516,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 52717,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 53115,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 53460,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 53756,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 54050,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 54378,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 55579,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 55977,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 56322,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 56618,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 56912,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 57240,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 58441,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 58839,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 59184,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 59480,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 59774,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 60102,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 61303,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 61701,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 62046,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 62342,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 62636,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 62964,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 64165,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 64563,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 64908,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 65204,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 65498,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 65826,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 67027,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 67425,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 67770,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 68066,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 68360,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 68688,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 69889,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 70287,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 70632,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 70928,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 71222,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 71550,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 72751,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 73149,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 73494,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 73790,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 74084,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 74412,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 75613,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 76011,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 76356,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 76652,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 76946,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 77274,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 78475,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 78873,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 79218,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 79514,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 79808,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 80136,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 81337,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 81735,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 82080,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 82376,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 82670,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 82998,
+      "length_s": 1201,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    },
+    {
+      "start_s": 84199,
+      "length_s": 398,
+      "kind": "replay",
+      "asset": {
+        "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+        "title": "Extension 01: The Further Theorems"
+      }
+    },
+    {
+      "start_s": 84597,
+      "length_s": 345,
+      "kind": "replay",
+      "asset": {
+        "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+        "title": "Extension 03: Temporal Hardness"
+      }
+    },
+    {
+      "start_s": 84942,
+      "length_s": 296,
+      "kind": "replay",
+      "asset": {
+        "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+        "title": "Extension 02: One Dot Product (baseline)"
+      }
+    },
+    {
+      "start_s": 85238,
+      "length_s": 294,
+      "kind": "replay",
+      "asset": {
+        "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+        "title": "Extension 04: Twenty-Five Hundred Pages"
+      }
+    },
+    {
+      "start_s": 85532,
+      "length_s": 328,
+      "kind": "replay",
+      "asset": {
+        "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+        "title": "Extension 05: Three Constants"
+      }
+    },
+    {
+      "start_s": 85860,
+      "length_s": 540,
+      "kind": "replay",
+      "asset": {
+        "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+        "title": "The First Broadcast"
+      }
+    }
+  ]
+}

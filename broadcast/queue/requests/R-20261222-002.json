@@ -7,43 +7,120 @@
   "tasks": [
     {
       "task": "Record the acceptance as an event, as PREREG-001 requires. Leo was asked whether he accepts the items PREREG-001 marks [proposed], and answered 'yes, I accept' (2026-12-22 20:44 ET). No daily cap for paid generation was named, so that stays open and nothing paid runs",
-      "status": "queued"
+      "status": "done",
+      "note": "Ledger event evt-20261222-goal-004; acceptance note added to PREREG-001. Daily cap still open; nothing paid ran."
     },
     {
       "task": "Record the decision on the control: the acceptance run replaces the warmup loop, which Leo ends himself. Add a dated amendment to the audience comparison: control L ends at the ceremony, and later programmed days are compared with its recorded history, not with a loop running beside them",
-      "status": "queued"
+      "status": "done",
+      "note": "Ledger event evt-20261222-goal-005; Amendment 1 in PREREG-001-AUDIENCE-COMPARISON.md (control L ends at the ceremony; rule 4 snapshots for 20-22 Dec recorded as not taken)."
     },
     {
       "task": "Programmes as separate streams (part of M5): each stream is its own broadcast with its own title and run sheet, and its programme loops until Leo swaps it. Every pass after the first is logged as deliberate replay. Log the stream, run-sheet digest and pass number",
-      "status": "queued"
+      "status": "in_progress",
+      "note": "Playout logs stream title, sheet digest and pass number; passes after the first are logged as replay. Needs the host for the per-stream setup.",
+      "due": "2026-12-25T16:05:00-05:00"
     },
     {
       "task": "Before the ceremony: feed the new programme into a second source on X and check it in private, so that the warmup loop keeps running until the new one is known to work. An ended broadcast cannot be restarted",
-      "status": "queued"
+      "status": "queued",
+      "note": "Needs M5 and the second X source (decision 2). Must be done before the 2026-12-29 go/no-go.",
+      "due": "2026-12-28T16:05:00-05:00"
     },
     {
       "task": "Before the ceremony: Leo saves the warmup loop's final totals (views, viewers, minutes watched, elapsed time) and its export. The daily snapshots of 20 to 22 December were not taken",
-      "status": "queued"
+      "status": "queued",
+      "note": "Leo's step, before the ceremony. Reminder carried in each runbook.",
+      "due": "2026-12-29T16:05:00-05:00"
     },
     {
       "task": "Ceremony, proposed for the evening of 2026-12-29: Leo ends 'Future Radio Warmup', starts the new stream under its new title, and kicks it off. Record all three times. The A1 clock starts when the new stream is publicly live, so the changeover is outside the 24 hours",
-      "status": "queued"
+      "status": "queued",
+      "note": "Proposed for the evening of 2026-12-29, subject to the go/no-go."
     },
     {
       "task": "First swap, no earlier than 24 hours after the kickoff: a second stream from a different run sheet, with no code change. This demonstrates A2 on the public stream. The A1 run must finish within one stream before it",
-      "status": "queued"
+      "status": "queued",
+      "note": "No earlier than 24 h after kickoff."
     },
     {
       "task": "Go or no-go at the 2026-12-29 freeze: a run sheet approved the day before with its preparation timed, the 2-hour soak passed, the new source checked and the outside observer working. If anything is missing, the warmup loop stays up and the ceremony moves. The latest start is 2026-12-30 23:59 EST",
-      "status": "queued"
+      "status": "queued",
+      "note": "Go/no-go at the 2026-12-29 freeze.",
+      "due": "2026-12-29T16:05:00-05:00"
     }
   ],
-  "status": "queued",
+  "status": "in_progress",
   "history": [
     {
       "at": "2026-12-22T20:45:32-05:00",
       "status": "queued",
       "note": "received"
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "in_progress",
+      "task_index": null,
+      "note": "picked up at the 2026-12-23 freeze"
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "Ledger event evt-20261222-goal-004; acceptance note added to PREREG-001. Daily cap still open; nothing paid ran."
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "done",
+      "task_index": 1,
+      "note": "Ledger event evt-20261222-goal-005; Amendment 1 in PREREG-001-AUDIENCE-COMPARISON.md (control L ends at the ceremony; rule 4 snapshots for 20-22 Dec recorded as not taken)."
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "queued",
+      "task_index": 2,
+      "note": "Part of M5 (stream, sheet digest and pass number in the playout log). The run-sheet side is in place: stream.title is required and every pass after the first must be 'replay'.",
+      "due": "2026-12-25T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:11:11-05:00",
+      "status": "queued",
+      "task_index": 3,
+      "note": "Needs M5 and the second X source (decision 2). Must be done before the 2026-12-29 go/no-go.",
+      "due": "2026-12-28T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:11:11-05:00",
+      "status": "queued",
+      "task_index": 4,
+      "note": "Leo's step, before the ceremony. Reminder carried in each runbook.",
+      "due": "2026-12-29T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:11:11-05:00",
+      "status": "queued",
+      "task_index": 5,
+      "note": "Proposed for the evening of 2026-12-29, subject to the go/no-go."
+    },
+    {
+      "at": "2026-12-23T16:11:11-05:00",
+      "status": "queued",
+      "task_index": 6,
+      "note": "No earlier than 24 h after kickoff."
+    },
+    {
+      "at": "2026-12-23T16:11:11-05:00",
+      "status": "queued",
+      "task_index": 7,
+      "note": "Go/no-go at the 2026-12-29 freeze.",
+      "due": "2026-12-29T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:16:17-05:00",
+      "status": "in_progress",
+      "task_index": 2,
+      "note": "Playout logs stream title, sheet digest and pass number; passes after the first are logged as replay. Needs the host for the per-stream setup.",
+      "due": "2026-12-25T16:05:00-05:00"
     }
   ]
 }

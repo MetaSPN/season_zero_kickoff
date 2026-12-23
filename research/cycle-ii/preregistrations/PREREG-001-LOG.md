@@ -225,3 +225,50 @@ All research activity observed today is again the station's own. J(t) and Φ(t) 
 - Leo: 0 minutes during the freeze.
 - Agent time: about 15 min.
 - Tokens: not observable (null).
+
+### 2026-12-23, day 4 (production freeze, 16:05 EST; unattended, as the daily scheduled task)
+
+**Distance.** `L_t` = **23 h** (was 27 h).
+- `v_move` = **4 h**: M3's test passed (a run sheet validates and covers 24 h: `broadcast/runsheet/samples/sample-a.json` and `sample-b.json`, `broadcast/tests/test_runsheet.py`).
+- `v_learn` = **0 h**. No re-estimates. M5's code was built ahead of its due date, but its test (the 2-hour soak on the stream host with a forced restart) has not run. It stays at 4 h in `L_t` until the soak passes.
+- Acceptance: Leo accepted the **[proposed]** items ("yes, I accept", 2026-12-22 20:44 ET; `evt-20261222-goal-004`). The thresholds and the estimator used in this log are now accepted, not proposed.
+
+**Calendar.** 175.7 h to the latest start (2026-12-30 23:59 EST), measured at 16:17 EST. **Slack ≈ 153 h** if the remaining 23 estimated work hours were done back to back. The observed work rate is the binding constraint: one freeze a day. About 19 h of build (M2, M4, M6) plus the M5 soak remain before the 2026-12-29 go/no-go, which is five freezes. This has gone to Leo as runbook decision 4. The acceptance run's own 24 h is critical-path time on top of that.
+
+**Observation.** One run, `20261223T210617Z`, completeness 5/5, none unavailable. Receipt sha256 `b34168136792f88adaa747a5298acf5bb6f0e8652bb636bb4da6b59d4b863275`. **Cold cache:** a fresh session, so all five mirrors were cloned from scratch. The watcher is unchanged at the frozen `01496f3`.
+
+**Per-source developments (2026-12-23).**
+
+| Source | Research | Instrumentation |
+| :-- | :-- | :-- |
+| emad-dot-product | none | none |
+| pequalnp-proofs | none | none |
+| season-zero-kickoff | yes: `goal/request-queue` fast-forwarded `798d82e` → `87b0feb`, 3 commits (2 research: Leo's requests R-20261222-001 and -002, queued; 1 mixed: the 2026-12-22 freeze); main unchanged at `d4b03d1` | yes: the mixed commit |
+| openai-math | none | none |
+| three-constants | none | none |
+
+All research activity observed today is again the station's own, including Leo's requests to it. J(t) and Φ(t) are not reported: one active source, and M2 mapping is not built. Today's freeze commit adds `broadcast/runsheet/` and `broadcast/playout/`, which are outside the watchlist's instrumentation paths. Tomorrow's watcher will therefore count that commit as research (mixed). The watchlist is part of the frozen CTE-001 inputs and was not changed.
+
+**Freeze-day checks.**
+- CTE-001 §4: the freeze record stands. `cte-001/watcher-v1` is still absent from GitHub (`git ls-remote`, 16:06 EST). The tag push is still pending with Leo.
+- Audience comparison: Amendment 1 recorded (`evt-20261222-goal-005`). Control L ends at the changeover ceremony. Rule 4's daily snapshots for 20–22 Dec were not taken, and the control is reported as an interval average, from the 2026-12-19 export to Leo's final totals.
+- No CTE-001 arm was run. No paid generation ran.
+
+**Queue.** Two requests were picked up.
+- R-20261222-001: the host-needs list was sent to Leo; M3 done; M5's first build landed (soak pending); the rest are queued with registered due dates.
+- R-20261222-002: acceptance and control decision recorded; the ceremony tasks are queued.
+
+R-20261219-002 is recurring; R-20261219-003 is still blocked. The queue tool now records a `due` time per task, plus `missed_due`. Runbook: `broadcast/runbook/2026-12-24.md`.
+
+**Failures.**
+1. The run-sheet validator found that Episode 02 v2, the posted and approved cut, has no full sha256 on record (only `f9429de4…f9a830`). It can't go on any run sheet until Leo approves v3 or supplies v2's digest. This is a record-keeping gap from 2026-12-19, found today.
+2. The approved assets' digests were copied from the production sheets and request notes. They were not re-hashed against the MP4 files, which are not in this session. The playout hashes the files on the host before sending, so a wrong digest there would stop the run rather than air the wrong file.
+3. The cold watcher run took 466.7 s wall (379.5 s yesterday, 529.7 s the day before). This is network variance on cold clones, not a fault.
+
+**Receipt costs.**
+- Watcher: 1 run, 466.7 s wall, 722.3 s CPU, 1.219 GB storage, $0.
+- Generation: 0 voice credits.
+- Build and test: suite 41 s; playout tests (ffmpeg) about 80 s.
+- Leo: 0 minutes during the freeze.
+- Agent time: about 25 min.
+- Tokens: not observable (null).

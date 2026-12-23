@@ -10,6 +10,8 @@ Each item below is tagged with where it came from:
 - **[proposed]** was drafted by the studio and is **not binding until Leo accepts or changes it**. Acceptance is recorded as an event.
 - **[open]** is still needed.
 
+**Acceptance (recorded 2026-12-23):** Leo accepted the **[proposed]** items as written: "yes, I accept" (2026-12-22 20:44 ET, R-20261222-002; ledger event `evt-20261222-goal-004`). The tags below are kept as they were, as a record of where each item came from. The **[open]** items stay open, including the daily cap for paid generation, so nothing paid runs.
+
 This is a public goal and an observational experiment. It is not a promise of an outcome.
 
 ---

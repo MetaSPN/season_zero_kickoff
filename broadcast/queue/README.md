@@ -21,7 +21,7 @@ python3 -m broadcast.queue set <request_id> --task-index 0 --status done --note 
 - each task is either finished during this freeze or given a `due` time of the next freeze (16:05 tomorrow) with the reason it couldn't finish;
 - a task that misses its `due` time twice becomes `blocked` with the reason, and it goes to Leo as a decision rather than rolling forward again.
 
-The runbook lists these carried tasks under **Due by the next freeze**.
+The runbook lists these carried tasks under **Due by the next freeze**. Record the due time on the task with `python3 -m broadcast.queue set <id> --task-index N --status queued --due <ISO> --note "<reason>"`. A changed due time is kept in `missed_due`, so the second miss is visible.
 
 1. **Observe.** Run `python3 -m broadcast.watch run --root .` (PREREG-001 M1).
 2. **Freeze-day checks.** Apply any freeze rules due that day; for example, CTE-001 §4 tags the watcher once M1 passes.

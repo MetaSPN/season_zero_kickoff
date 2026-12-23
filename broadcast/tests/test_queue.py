@@ -21,6 +21,20 @@ class QueueTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             set_status(root, r1["request_id"], "deleted")
 
+    def test_due_and_missed_due(self) -> None:
+        root = Path(tempfile.mkdtemp())
+        r = add(root, "x", ["build"], received_at="2026-12-22T20:00:00-05:00")
+        rid = r["request_id"]
+        set_status(root, rid, "queued", "not started", task_index=0, due="2026-12-24T16:05:00-05:00")
+        set_status(root, rid, "queued", "still not", task_index=0, due="2026-12-25T16:05:00-05:00")
+        t = json.loads((root / f"broadcast/queue/requests/{rid}.json").read_text())["tasks"][0]
+        self.assertEqual(t["due"], "2026-12-25T16:05:00-05:00")
+        self.assertEqual(t["missed_due"], ["2026-12-24T16:05:00-05:00"])
+        with self.assertRaises(ValueError):
+            set_status(root, rid, "queued", due="tomorrow", task_index=0)
+        with self.assertRaises(ValueError):
+            set_status(root, rid, "queued", due="2026-12-24T16:05:00-05:00")
+
 
 if __name__ == "__main__":
     unittest.main()

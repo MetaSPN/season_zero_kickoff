@@ -3,6 +3,7 @@
   python3 -m broadcast.queue add --text "<request, in Leo's words>" [--task "<interpreted task>" ...] [--received-at ISO]
   python3 -m broadcast.queue list [--status queued]
   python3 -m broadcast.queue set R-20261219-001 --status done --note "..."
+  python3 -m broadcast.queue set R-20261222-001 --task-index 2 --status queued --due 2026-12-24T16:05:00-05:00 --note "why not done"
 
 Each request is one JSON file in broadcast/queue/requests/. Requests are never deleted. Status moves
 queued -> in_progress -> done | blocked | declined, and each change is appended to `history`.
@@ -52,7 +53,8 @@ def load(root: Path, status: str | None = None) -> list[dict]:
     return [r for r in reqs if status is None or r["status"] == status]
 
 
-def set_status(root: Path, rid: str, status: str, note: str = "", task_index: int | None = None) -> dict:
+def set_status(root: Path, rid: str, status: str, note: str = "", task_index: int | None = None,
+               due: str | None = None) -> dict:
     if status not in STATUSES:
         raise ValueError(f"status must be one of {STATUSES}")
     path = root / QDIR / f"{rid}.json"
@@ -61,9 +63,20 @@ def set_status(root: Path, rid: str, status: str, note: str = "", task_index: in
         req["tasks"][task_index]["status"] = status
         if note:
             req["tasks"][task_index]["note"] = note
+        if due is not None:
+            _dt.datetime.fromisoformat(due)  # raises ValueError if not ISO
+            t = req["tasks"][task_index]
+            if t.get("due") and t["due"] != due:
+                t["missed_due"] = t.get("missed_due", []) + [t["due"]]
+            t["due"] = due
+    elif due is not None:
+        raise ValueError("--due applies to a task (--task-index)")
     else:
         req["status"] = status
-    req["history"].append({"at": _now(), "status": status, "task_index": task_index, "note": note})
+    h = {"at": _now(), "status": status, "task_index": task_index, "note": note}
+    if due is not None:
+        h["due"] = due
+    req["history"].append(h)
     _write(path, req)
     return req
 
@@ -82,6 +95,7 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--status", required=True, choices=STATUSES)
     s.add_argument("--note", default="")
     s.add_argument("--task-index", type=int)
+    s.add_argument("--due", help="ISO time the task is due (the next freeze); a changed due records the missed one")
     for p in (a, l, s):
         p.add_argument("--root", type=Path, default=Path("."))
     x = ap.parse_args(argv)
@@ -91,7 +105,7 @@ def main(argv: list[str] | None = None) -> int:
         for r in load(x.root, x.status):
             print(f"{r['request_id']}  {r['status']:<11} {r['received_at']}  {r['text'][:80]}")
     else:
-        print(json.dumps(set_status(x.root, x.request_id, x.status, x.note, x.task_index), indent=2, ensure_ascii=False))
+        print(json.dumps(set_status(x.root, x.request_id, x.status, x.note, x.task_index, x.due), indent=2, ensure_ascii=False))
     return 0
 
 
