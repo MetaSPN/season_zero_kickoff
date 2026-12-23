@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261222-002",
+  "received_at": "2026-12-22T20:44:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "yes, I accept. And let's do this, we should have a ceremony where I end the existing stream, start a new one with a fresh title, and kick it off.\n\nthis way we can do specific chops between streams that loop until we swap them.",
+  "tasks": [
+    {
+      "task": "Record the acceptance as an event, as PREREG-001 requires. Leo was asked whether he accepts the items PREREG-001 marks [proposed], and answered 'yes, I accept' (2026-12-22 20:44 ET). No daily cap for paid generation was named, so that stays open and nothing paid runs",
+      "status": "queued"
+    },
+    {
+      "task": "Record the decision on the control: the acceptance run replaces the warmup loop, which Leo ends himself. Add a dated amendment to the audience comparison: control L ends at the ceremony, and later programmed days are compared with its recorded history, not with a loop running beside them",
+      "status": "queued"
+    },
+    {
+      "task": "Programmes as separate streams (part of M5): each stream is its own broadcast with its own title and run sheet, and its programme loops until Leo swaps it. Every pass after the first is logged as deliberate replay. Log the stream, run-sheet digest and pass number",
+      "status": "queued"
+    },
+    {
+      "task": "Before the ceremony: feed the new programme into a second source on X and check it in private, so that the warmup loop keeps running until the new one is known to work. An ended broadcast cannot be restarted",
+      "status": "queued"
+    },
+    {
+      "task": "Before the ceremony: Leo saves the warmup loop's final totals (views, viewers, minutes watched, elapsed time) and its export. The daily snapshots of 20 to 22 December were not taken",
+      "status": "queued"
+    },
+    {
+      "task": "Ceremony, proposed for the evening of 2026-12-29: Leo ends 'Future Radio Warmup', starts the new stream under its new title, and kicks it off. Record all three times. The A1 clock starts when the new stream is publicly live, so the changeover is outside the 24 hours",
+      "status": "queued"
+    },
+    {
+      "task": "First swap, no earlier than 24 hours after the kickoff: a second stream from a different run sheet, with no code change. This demonstrates A2 on the public stream. The A1 run must finish within one stream before it",
+      "status": "queued"
+    },
+    {
+      "task": "Go or no-go at the 2026-12-29 freeze: a run sheet approved the day before with its preparation timed, the 2-hour soak passed, the new source checked and the outside observer working. If anything is missing, the warmup loop stays up and the ceremony moves. The latest start is 2026-12-30 23:59 EST",
+      "status": "queued"
+    }
+  ],
+  "status": "queued",
+  "history": [
+    {
+      "at": "2026-12-22T20:45:32-05:00",
+      "status": "queued",
+      "note": "received"
+    }
+  ]
+}
