@@ -6,7 +6,7 @@
     "locator": "broadcast/watch/daily/2026-12-24.json",
     "sha256": "a47fe6b184746368f2c2b2739b4ea8b7e414a7d39bc22a73742932b1f4474dc0"
   },
-  "mapping_config_sha256": "310389c0e60f778cd81dadfe7d237409e8a8f75c099cb8cf4545b9a876ffbdaa",
+  "mapping_config_sha256": "cf6fa7e45c7576395bdeaffe1569a0076ba709b62a95a98ef49840dd8a9acc0c",
   "rule": "candidates only; nothing enters chronology/ without a named reviewer's accept in reviews.jsonl",
   "counts": {
     "changed": 1,
@@ -61,25 +61,7 @@
         "supersedes": [],
         "visibility": "public"
       },
-      "proposed_claim": {
-        "schema_version": "0.1",
-        "claim_id": "clm-watch-emad-dot-product",
-        "study_id": "PREREG-001",
-        "claim_type": "empirically_observed",
-        "verification_status": "unreviewed",
-        "summary": "Watched source 'emad-dot-product' (Emad Mostaque, A Dot Product Is All You Need): daily repository observations by the PREREG-001 watcher. Each event records what changed, that nothing changed, or that the day is unknown.",
-        "scope": "Git refs and default-branch commits only; see the observation boundary in each observation file",
-        "assumptions": [
-          "A commit or ref change is activity, not a verified result",
-          "Question links are the mapper's proposal, reviewed by a human"
-        ],
-        "baseline_comparator": "The previous successful observation of the same source",
-        "question_ids": [
-          "Q-003",
-          "Q-004"
-        ],
-        "visibility": "public"
-      },
+      "proposed_claim": null,
       "mapper_notes": [],
       "mapping_rationale": "Future Radio Ext 02 (One Dot Product): a single-mechanism account of learned computation, read as structural transfer and accumulated-intelligence economics"
     },
@@ -129,24 +111,7 @@
         "supersedes": [],
         "visibility": "public"
       },
-      "proposed_claim": {
-        "schema_version": "0.1",
-        "claim_id": "clm-watch-pequalnp-proofs",
-        "study_id": "PREREG-001",
-        "claim_type": "empirically_observed",
-        "verification_status": "unreviewed",
-        "summary": "Watched source 'pequalnp-proofs' (P vs NP research watch (open-goat)): daily repository observations by the PREREG-001 watcher. Each event records what changed, that nothing changed, or that the day is unknown.",
-        "scope": "Git refs and default-branch commits only; see the observation boundary in each observation file",
-        "assumptions": [
-          "A commit or ref change is activity, not a verified result",
-          "Question links are the mapper's proposal, reviewed by a human"
-        ],
-        "baseline_comparator": "The previous successful observation of the same source",
-        "question_ids": [
-          "Q-001"
-        ],
-        "visibility": "public"
-      },
+      "proposed_claim": null,
       "mapper_notes": [],
       "mapping_rationale": "Continues the Temporal Dynamics Observatory P vs NP watch (clm-tdo-001, clm-tdo-002)"
     },
@@ -194,22 +159,7 @@
         "supersedes": [],
         "visibility": "public"
       },
-      "proposed_claim": {
-        "schema_version": "0.1",
-        "claim_id": "clm-watch-season-zero-kickoff",
-        "study_id": "PREREG-001",
-        "claim_type": "empirically_observed",
-        "verification_status": "unreviewed",
-        "summary": "Watched source 'season-zero-kickoff' (MetaSPN Season Zero (this repository)): daily repository observations by the PREREG-001 watcher. This is the station's own repository: self-observation, never counted as convergence.",
-        "scope": "Git refs and default-branch commits only; see the observation boundary in each observation file",
-        "assumptions": [
-          "A commit or ref change is activity, not a verified result",
-          "Question links are the mapper's proposal, reviewed by a human"
-        ],
-        "baseline_comparator": "The previous successful observation of the same source",
-        "question_ids": [],
-        "visibility": "public"
-      },
+      "proposed_claim": null,
       "mapper_notes": [
         "self-observation: the station's own repository; no question links, never counted as convergence"
       ],
@@ -262,25 +212,7 @@
         "supersedes": [],
         "visibility": "public"
       },
-      "proposed_claim": {
-        "schema_version": "0.1",
-        "claim_id": "clm-watch-openai-math",
-        "study_id": "PREREG-001",
-        "claim_type": "empirically_observed",
-        "verification_status": "unreviewed",
-        "summary": "Watched source 'openai-math' (OpenAI, math (machine-generated proofs and Lean)): daily repository observations by the PREREG-001 watcher. Each event records what changed, that nothing changed, or that the day is unknown.",
-        "scope": "Git refs and default-branch commits only; see the observation boundary in each observation file",
-        "assumptions": [
-          "A commit or ref change is activity, not a verified result",
-          "Question links are the mapper's proposal, reviewed by a human"
-        ],
-        "baseline_comparator": "The previous successful observation of the same source",
-        "question_ids": [
-          "Q-001",
-          "Q-004"
-        ],
-        "visibility": "public"
-      },
+      "proposed_claim": null,
       "mapper_notes": [],
       "mapping_rationale": "Machine-generated proofs and Lean: formal results and transfer across problem families (Ext 04, Twenty-Five Hundred Pages)"
     },
@@ -331,29 +263,11 @@
         "supersedes": [],
         "visibility": "public"
       },
-      "proposed_claim": {
-        "schema_version": "0.1",
-        "claim_id": "clm-watch-three-constants",
-        "study_id": "PREREG-001",
-        "claim_type": "empirically_observed",
-        "verification_status": "unreviewed",
-        "summary": "Watched source 'three-constants' (Walter Henrique Alves da Silva, three-constants): daily repository observations by the PREREG-001 watcher. Each event records what changed, that nothing changed, or that the day is unknown.",
-        "scope": "Git refs and default-branch commits only; see the observation boundary in each observation file",
-        "assumptions": [
-          "A commit or ref change is activity, not a verified result",
-          "Question links are the mapper's proposal, reviewed by a human"
-        ],
-        "baseline_comparator": "The previous successful observation of the same source",
-        "question_ids": [
-          "Q-001",
-          "Q-003"
-        ],
-        "visibility": "public"
-      },
+      "proposed_claim": null,
       "mapper_notes": [],
       "mapping_rationale": "Same questions as the earlier watch entry clm-ext-walter-001 (Ext 05, Three Constants)"
     }
   ],
   "unmapped": [],
-  "payload_sha256": "c41a286f0765924c02327b9bd8106c6755847d234b8c3c37f7695aa7e9d5315c"
+  "payload_sha256": "e60de19701d81583d794f8cc41171c6e207a01eae2c2d9ef533857cb07234e6c"
 }

@@ -41,14 +41,14 @@
     },
     {
       "task": "M4 (est. 10 h, due 2026-12-28 freeze): renderers for watched-researcher updates, the open-problems board (Q-001 to Q-006), the convergence chart, and fill from approved episodes. Each watched source is reported as changed, unchanged or unknown. Unchanged needs a successful observation. Unknown is aired as unknown and does not satisfy the obligation. Anything paid is put to Leo first",
-      "status": "queued",
-      "note": "Due as registered; not started. Nothing paid is planned.",
+      "status": "done",
+      "note": "M4 test passed 2026-12-24 (build session on Leo's request R-20261224-001): broadcast/render/ renders updates, open-problems board and convergence chart as deterministic MP4s with manifests, and 'program' fills the rest of the day from approved episodes; tests/test_render.py. Rendered segments enter the catalog only as awaiting_approval.",
       "due": "2026-12-28T16:05:00-05:00"
     },
     {
       "task": "M6 (est. 3 h, due 2026-12-28 freeze): one-command prep, with Leo's start and stop times actually recorded. Test: one timed prep under 60 minutes",
-      "status": "queued",
-      "note": "Due as registered; not started.",
+      "status": "in_progress",
+      "note": "M6 tool built 2026-12-24 (broadcast/prep/, tests/test_prep.py pass with simulated times). Milestone test (one real timed prep under 60 minutes, Leo's start and stop) not yet run.",
       "due": "2026-12-28T16:05:00-05:00"
     },
     {
@@ -171,6 +171,18 @@
       "status": "done",
       "task_index": 5,
       "note": "M2 test passed at the 2026-12-24 freeze, ahead of its 12-26 due date: broadcast/mapping/ maps one day's deltas (2026-12-23 and 2026-12-24) into candidate ledger events in a review queue, validated against event/claim schemas and the ledger validator (broadcast/tests/test_mapping.py, 8 tests). Nothing promoted: every candidate is pending Leo's review. Mapping config sources.json is proposed."
+    },
+    {
+      "at": "2026-12-24T17:44:30-05:00",
+      "status": "done",
+      "task_index": 6,
+      "note": "M4 test passed 2026-12-24 (build session on Leo's request R-20261224-001): broadcast/render/ renders updates, open-problems board and convergence chart as deterministic MP4s with manifests, and 'program' fills the rest of the day from approved episodes; tests/test_render.py. Rendered segments enter the catalog only as awaiting_approval."
+    },
+    {
+      "at": "2026-12-24T17:44:30-05:00",
+      "status": "in_progress",
+      "task_index": 7,
+      "note": "M6 tool built 2026-12-24 (broadcast/prep/, tests/test_prep.py pass with simulated times). Milestone test (one real timed prep under 60 minutes, Leo's start and stop) not yet run."
     }
   ]
 }

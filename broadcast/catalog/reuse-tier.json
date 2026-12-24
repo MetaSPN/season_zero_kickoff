@@ -1,80 +1,83 @@
 {
-  "schema_version": "0.1",
-  "catalog_id": "reuse-tier",
-  "note": "Programming approved for air. Released by Leo = approved (R-20261219-004). Durations are from the delivered MP4s; sha256 is that file. Approved for air is not the same as released: Ext02/04/05 are approved for the station; posting them publicly is still Leo's step.",
-  "approved": [
-    {
-      "title": "The First Broadcast",
-      "post": "https://x.com/leo_guinan/status/2134290830743789810",
-      "released_et": "2026-12-19T09:12",
-      "duration_s": 1201,
-      "sha256_prefix": "db251481",
-      "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
-      "sha256_source": "production/the-first-broadcast.md"
-    },
-    {
-      "title": "Extension 01: The Further Theorems",
-      "post": "https://x.com/leo_guinan/status/2134297097847631896",
-      "released_et": "2026-12-19T09:37",
-      "duration_s": 398,
-      "sha256_prefix": "00aaa947",
-      "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
-      "sha256_source": "production/the-further-theorems.md"
-    },
-    {
-      "title": "Extension 03: Temporal Hardness",
-      "post": "https://x.com/leo_guinan/status/2134328478895861795",
-      "released_et": "2026-12-19T11:42",
-      "duration_s": 345,
-      "sha256_prefix": "67ea7ef4",
-      "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
-      "sha256_source": "production/temporal-hardness.md"
-    },
-    {
-      "title": "Episode 02: The Asymmetry (v2, names Steph Macurdy)",
-      "post": "https://x.com/leo_guinan/status/2134377371818135898",
-      "released_et": "2026-12-19T14:56",
-      "duration_s": 409,
-      "sha256_prefix": "f9429de4",
-      "sha256": null,
-      "sha256_source": "not on record: only the prefix and suffix (f9429de4…f9a830) are recorded; the run-sheet validator refuses this asset until the full digest is supplied"
-    },
-    {
-      "title": "Extension 02: One Dot Product (baseline)",
-      "approved_by": "Leo, 2026-12-21 08:53 ET ('All approved')",
-      "duration_s": 296,
-      "sha256_prefix": "1a16194d",
-      "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
-      "sha256_source": "production/one-dot-product.md"
-    },
-    {
-      "title": "Extension 04: Twenty-Five Hundred Pages",
-      "approved_by": "Leo, 2026-12-21 08:53 ET ('All approved')",
-      "duration_s": 294,
-      "sha256_prefix": "74b0bffb",
-      "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
-      "sha256_source": "R-20261219-001 task note"
-    },
-    {
-      "title": "Extension 05: Three Constants",
-      "approved_by": "Leo, 2026-12-21 08:53 ET ('All approved')",
-      "duration_s": 328,
-      "sha256_prefix": "0033757a",
-      "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
-      "sha256_source": "R-20261220-001 task note"
-    }
-  ],
-  "awaiting_approval": [
-    {
-      "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)",
-      "replaces": "Episode 02 v2 (approved, posted)",
-      "made": "2026-12-21 freeze, R-20261221-001",
-      "duration_s": 409,
-      "sha256_prefix": "0235e47f",
-      "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
-      "sha256_source": "production/the-asymmetry.md"
-    }
-  ],
-  "approved_total_s": 3271,
-  "digests_note": "Full sha256 added at the 2026-12-23 freeze for the run-sheet validator (M3), copied from the production sheets and request notes named in sha256_source. Identity only: no approval changed. Not re-hashed against the files this freeze (the MP4s are not in this session)."
+ "schema_version": "0.1",
+ "catalog_id": "reuse-tier",
+ "note": "Programming approved for air. Released by Leo = approved (R-20261219-004). Durations are from the delivered MP4s; sha256 is that file. Approved for air is not the same as released: Ext02/04/05 are approved for the station; posting them publicly is still Leo's step.",
+ "approved": [
+  {
+   "title": "The First Broadcast",
+   "post": "https://x.com/leo_guinan/status/2134290830743789810",
+   "released_et": "2026-12-19T09:12",
+   "duration_s": 1201,
+   "sha256_prefix": "db251481",
+   "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+   "sha256_source": "production/the-first-broadcast.md"
+  },
+  {
+   "title": "Extension 01: The Further Theorems",
+   "post": "https://x.com/leo_guinan/status/2134297097847631896",
+   "released_et": "2026-12-19T09:37",
+   "duration_s": 398,
+   "sha256_prefix": "00aaa947",
+   "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+   "sha256_source": "production/the-further-theorems.md"
+  },
+  {
+   "title": "Extension 03: Temporal Hardness",
+   "post": "https://x.com/leo_guinan/status/2134328478895861795",
+   "released_et": "2026-12-19T11:42",
+   "duration_s": 345,
+   "sha256_prefix": "67ea7ef4",
+   "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+   "sha256_source": "production/temporal-hardness.md"
+  },
+  {
+   "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)",
+   "replaces": "Episode 02 v2 (approved, posted)",
+   "made": "2026-12-21 freeze, R-20261221-001",
+   "duration_s": 409,
+   "sha256_prefix": "0235e47f",
+   "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+   "sha256_source": "production/the-asymmetry.md",
+   "approved_by": "Leo, 2026-12-24 16:58 ET ('approve v3', R-20261224-001)"
+  },
+  {
+   "title": "Extension 02: One Dot Product (baseline)",
+   "approved_by": "Leo, 2026-12-21 08:53 ET ('All approved')",
+   "duration_s": 296,
+   "sha256_prefix": "1a16194d",
+   "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+   "sha256_source": "production/one-dot-product.md"
+  },
+  {
+   "title": "Extension 04: Twenty-Five Hundred Pages",
+   "approved_by": "Leo, 2026-12-21 08:53 ET ('All approved')",
+   "duration_s": 294,
+   "sha256_prefix": "74b0bffb",
+   "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+   "sha256_source": "R-20261219-001 task note"
+  },
+  {
+   "title": "Extension 05: Three Constants",
+   "approved_by": "Leo, 2026-12-21 08:53 ET ('All approved')",
+   "duration_s": 328,
+   "sha256_prefix": "0033757a",
+   "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+   "sha256_source": "R-20261220-001 task note"
+  }
+ ],
+ "awaiting_approval": [],
+ "approved_total_s": 3271,
+ "digests_note": "Full sha256 added at the 2026-12-23 freeze for the run-sheet validator (M3), copied from the production sheets and request notes named in sha256_source. Identity only: no approval changed. Not re-hashed against the files this freeze (the MP4s are not in this session).",
+ "superseded": [
+  {
+   "title": "Episode 02: The Asymmetry (v2, names Steph Macurdy)",
+   "post": "https://x.com/leo_guinan/status/2134377371818135898",
+   "released_et": "2026-12-19T14:56",
+   "duration_s": 409,
+   "sha256_prefix": "f9429de4",
+   "sha256": null,
+   "sha256_source": "not on record: only the prefix and suffix (f9429de4…f9a830) are recorded; the run-sheet validator refuses this asset until the full digest is supplied",
+   "superseded_for_air_by": "Episode 02 v3 (sha256 0235e47f...), Leo 2026-12-24 16:58 ET; the posted v2 stays posted, but the station airs v3"
+  }
+ ]
 }

@@ -6,7 +6,7 @@
     "locator": "broadcast/watch/daily/2026-12-23.json",
     "sha256": "aa164089ea091dd69208c407849edfc9e33a0e3ffeea12c8830b07d04d7671bd"
   },
-  "mapping_config_sha256": "310389c0e60f778cd81dadfe7d237409e8a8f75c099cb8cf4545b9a876ffbdaa",
+  "mapping_config_sha256": "cf6fa7e45c7576395bdeaffe1569a0076ba709b62a95a98ef49840dd8a9acc0c",
   "rule": "candidates only; nothing enters chronology/ without a named reviewer's accept in reviews.jsonl",
   "counts": {
     "changed": 1,
@@ -355,5 +355,5 @@
     }
   ],
   "unmapped": [],
-  "payload_sha256": "e14b26e042cca3458e52b932faff77e194acc4c7681ddf182c61c94c07ca1b45"
+  "payload_sha256": "35baede30f485a0390d74c1bcdd1cf5773cc0d2cd748304f54c343537742071b"
 }

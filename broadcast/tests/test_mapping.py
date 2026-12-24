@@ -21,6 +21,11 @@ def root(tmp_path: Path) -> Path:
     for rel in (f"broadcast/watch/daily/{DATE}.json", "broadcast/watch/watchlist.json", "broadcast/mapping/sources.json"):
         (tmp_path / rel).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(REPO / rel, tmp_path / rel)
+    # Start from the ledger as it was before any watch candidate was reviewed.
+    for name, prefix, key in (("events.jsonl", "evt-watch-2", "event_id"), ("claims.jsonl", "clm-watch-", "claim_id")):
+        p = tmp_path / "chronology" / name
+        keep = [l for l in p.read_text().splitlines() if l.strip() and not json.loads(l)[key].startswith(prefix)]
+        p.write_text("\n".join(keep) + "\n")
     return tmp_path
 
 
