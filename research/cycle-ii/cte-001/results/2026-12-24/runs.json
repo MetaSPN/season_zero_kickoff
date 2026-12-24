@@ -1,0 +1,846 @@
+{
+ "experiment": "CTE-001",
+ "date": "2026-12-24",
+ "runs": [
+  {
+   "arm": "A",
+   "fixture": "cal",
+   "run": 0,
+   "wall_s_self_timed": 10.2,
+   "agent_duration_s": 15.4,
+   "agent_tokens_reported": 63913,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 1,
+    "set_items_expected": 10,
+    "set_items_true_positive": 0,
+    "set_items_reported": 0,
+    "attributes_correct": 0,
+    "attributes_checked": 0,
+    "uncertainty_flags_correct": 3,
+    "change_flags_correct": 3,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "A",
+   "fixture": "cal",
+   "run": 1,
+   "wall_s_self_timed": 10.1,
+   "agent_duration_s": 17.5,
+   "agent_tokens_reported": 64100,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 1,
+    "set_items_expected": 10,
+    "set_items_true_positive": 0,
+    "set_items_reported": 0,
+    "attributes_correct": 0,
+    "attributes_checked": 0,
+    "uncertainty_flags_correct": 3,
+    "change_flags_correct": 3,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "A",
+   "fixture": "cal",
+   "run": 2,
+   "wall_s_self_timed": 9.7,
+   "agent_duration_s": 15.5,
+   "agent_tokens_reported": 63903,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 1,
+    "set_items_expected": 10,
+    "set_items_true_positive": 0,
+    "set_items_reported": 0,
+    "attributes_correct": 0,
+    "attributes_checked": 0,
+    "uncertainty_flags_correct": 3,
+    "change_flags_correct": 3,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "A",
+   "fixture": "cal",
+   "run": 3,
+   "wall_s_self_timed": 11.7,
+   "agent_duration_s": 21.3,
+   "agent_tokens_reported": 64013,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 1,
+    "set_items_expected": 10,
+    "set_items_true_positive": 0,
+    "set_items_reported": 0,
+    "attributes_correct": 0,
+    "attributes_checked": 0,
+    "uncertainty_flags_correct": 3,
+    "change_flags_correct": 3,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "A",
+   "fixture": "cal",
+   "run": 4,
+   "wall_s_self_timed": 9.5,
+   "agent_duration_s": 15.2,
+   "agent_tokens_reported": 62859,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 1,
+    "set_items_expected": 10,
+    "set_items_true_positive": 0,
+    "set_items_reported": 0,
+    "attributes_correct": 0,
+    "attributes_checked": 0,
+    "uncertainty_flags_correct": 3,
+    "change_flags_correct": 3,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "A",
+   "fixture": "g1",
+   "run": 0,
+   "wall_s_self_timed": 9.7,
+   "agent_duration_s": 15.5,
+   "agent_tokens_reported": 62986,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 1,
+    "set_items_expected": 11,
+    "set_items_true_positive": 0,
+    "set_items_reported": 0,
+    "attributes_correct": 0,
+    "attributes_checked": 0,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 3,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "A",
+   "fixture": "g1",
+   "run": 1,
+   "wall_s_self_timed": 10.9,
+   "agent_duration_s": 16.6,
+   "agent_tokens_reported": 63947,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 1,
+    "set_items_expected": 11,
+    "set_items_true_positive": 0,
+    "set_items_reported": 0,
+    "attributes_correct": 0,
+    "attributes_checked": 0,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 3,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "A",
+   "fixture": "g1",
+   "run": 2,
+   "wall_s_self_timed": 558.1,
+   "agent_duration_s": 567.4,
+   "agent_tokens_reported": 70283,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 1,
+    "set_items_expected": 11,
+    "set_items_true_positive": 0,
+    "set_items_reported": 0,
+    "attributes_correct": 0,
+    "attributes_checked": 0,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 3,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "A",
+   "fixture": "g1",
+   "run": 3,
+   "wall_s_self_timed": 10.1,
+   "agent_duration_s": 16.4,
+   "agent_tokens_reported": 63096,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 1,
+    "set_items_expected": 11,
+    "set_items_true_positive": 0,
+    "set_items_reported": 0,
+    "attributes_correct": 0,
+    "attributes_checked": 0,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 3,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "A",
+   "fixture": "g1",
+   "run": 4,
+   "wall_s_self_timed": 13.8,
+   "agent_duration_s": 19.3,
+   "agent_tokens_reported": 62953,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 1,
+    "set_items_expected": 11,
+    "set_items_true_positive": 0,
+    "set_items_reported": 0,
+    "attributes_correct": 0,
+    "attributes_checked": 0,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 3,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "B",
+   "fixture": "cal",
+   "run": 0,
+   "wall_s_self_timed": 192.8,
+   "agent_duration_s": 200.8,
+   "agent_tokens_reported": 76284,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "B",
+   "fixture": "cal",
+   "run": 1,
+   "wall_s_self_timed": 780.3,
+   "agent_duration_s": 789.7,
+   "agent_tokens_reported": 73147,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "B",
+   "fixture": "cal",
+   "run": 2,
+   "wall_s_self_timed": 407.5,
+   "agent_duration_s": 422.9,
+   "agent_tokens_reported": 82200,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "B",
+   "fixture": "cal",
+   "run": 3,
+   "wall_s_self_timed": 179.7,
+   "agent_duration_s": 188.9,
+   "agent_tokens_reported": 77434,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "B",
+   "fixture": "cal",
+   "run": 4,
+   "wall_s_self_timed": 793.3,
+   "agent_duration_s": 802.0,
+   "agent_tokens_reported": 75949,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "B",
+   "fixture": "g1",
+   "run": 0,
+   "wall_s_self_timed": 181.2,
+   "agent_duration_s": 188.0,
+   "agent_tokens_reported": 77629,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "B",
+   "fixture": "g1",
+   "run": 1,
+   "wall_s_self_timed": 613.4,
+   "agent_duration_s": 621.5,
+   "agent_tokens_reported": 76595,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "B",
+   "fixture": "g1",
+   "run": 2,
+   "wall_s_self_timed": 855.5,
+   "agent_duration_s": 863.1,
+   "agent_tokens_reported": 76145,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "B",
+   "fixture": "g1",
+   "run": 3,
+   "wall_s_self_timed": 313.8,
+   "agent_duration_s": 321.9,
+   "agent_tokens_reported": 77473,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "B",
+   "fixture": "g1",
+   "run": 4,
+   "wall_s_self_timed": 802.1,
+   "agent_duration_s": 810.6,
+   "agent_tokens_reported": 82711,
+   "cpu_s": null,
+   "human_minutes": 0,
+   "usd": null,
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "cal",
+   "run": 0,
+   "cache_label": "cold",
+   "wall_s_self_timed": 842.065,
+   "cpu_s": 1.371,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "pequalnp-proofs",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fetch-pack: unexpected disconnect while reading sideband packet\nfatal: protocol error: bad pack header"
+    },
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/cal/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 3,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "cal",
+   "run": 1,
+   "cache_label": "warm (label only: the pequalnp mirror never completed)",
+   "wall_s_self_timed": 903.167,
+   "cpu_s": 1.465,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "pequalnp-proofs",
+     "stage": "fetch",
+     "error": "TimeoutExpired: Command '['git', '-c', 'protocol.file.allow=always', 'fetch', '-q', '--prune', '--filter=blob:none', 'origin']' timed out after 900 seconds"
+    },
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/cal/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 3,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "cal",
+   "run": 2,
+   "cache_label": "warm (label only: the pequalnp mirror never completed)",
+   "wall_s_self_timed": 903.82,
+   "cpu_s": 2.329,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "pequalnp-proofs",
+     "stage": "fetch",
+     "error": "TimeoutExpired: Command '['git', '-c', 'protocol.file.allow=always', 'fetch', '-q', '--prune', '--filter=blob:none', 'origin']' timed out after 900 seconds"
+    },
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/cal/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 3,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "cal",
+   "run": 3,
+   "cache_label": "warm (label only: the pequalnp mirror never completed)",
+   "wall_s_self_timed": 905.138,
+   "cpu_s": 1.633,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "pequalnp-proofs",
+     "stage": "fetch",
+     "error": "TimeoutExpired: Command '['git', '-c', 'protocol.file.allow=always', 'fetch', '-q', '--prune', '--filter=blob:none', 'origin']' timed out after 900 seconds"
+    },
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/cal/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 3,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "cal",
+   "run": 4,
+   "cache_label": "warm (label only: the pequalnp mirror never completed)",
+   "wall_s_self_timed": 904.231,
+   "cpu_s": 2.733,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "pequalnp-proofs",
+     "stage": "fetch",
+     "error": "TimeoutExpired: Command '['git', '-c', 'protocol.file.allow=always', 'fetch', '-q', '--prune', '--filter=blob:none', 'origin']' timed out after 900 seconds"
+    },
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/cal/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 3,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "g1",
+   "run": 0,
+   "cache_label": "cold",
+   "wall_s_self_timed": 839.863,
+   "cpu_s": 0.248,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "pequalnp-proofs",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fetch-pack: unexpected disconnect while reading sideband packet\nfatal: protocol error: bad pack header"
+    },
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/g1/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 3,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "g1",
+   "run": 1,
+   "cache_label": "warm (label only: the pequalnp mirror never completed)",
+   "wall_s_self_timed": 900.6,
+   "cpu_s": 0.229,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "pequalnp-proofs",
+     "stage": "fetch",
+     "error": "TimeoutExpired: Command '['git', '-c', 'protocol.file.allow=always', 'fetch', '-q', '--prune', '--filter=blob:none', 'origin']' timed out after 900 seconds"
+    },
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/g1/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 3,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "g1",
+   "run": 2,
+   "cache_label": "warm (label only: the pequalnp mirror never completed)",
+   "wall_s_self_timed": 900.772,
+   "cpu_s": 0.928,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "pequalnp-proofs",
+     "stage": "fetch",
+     "error": "TimeoutExpired: Command '['git', '-c', 'protocol.file.allow=always', 'fetch', '-q', '--prune', '--filter=blob:none', 'origin']' timed out after 900 seconds"
+    },
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/g1/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 3,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "g1",
+   "run": 3,
+   "cache_label": "warm (label only: the pequalnp mirror never completed)",
+   "wall_s_self_timed": 900.81,
+   "cpu_s": 0.2,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "pequalnp-proofs",
+     "stage": "fetch",
+     "error": "TimeoutExpired: Command '['git', '-c', 'protocol.file.allow=always', 'fetch', '-q', '--prune', '--filter=blob:none', 'origin']' timed out after 900 seconds"
+    },
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/g1/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 3,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "g1",
+   "run": 4,
+   "cache_label": "warm (label only: the pequalnp mirror never completed)",
+   "wall_s_self_timed": 900.863,
+   "cpu_s": 0.688,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "pequalnp-proofs",
+     "stage": "fetch",
+     "error": "TimeoutExpired: Command '['git', '-c', 'protocol.file.allow=always', 'fetch', '-q', '--prune', '--filter=blob:none', 'origin']' timed out after 900 seconds"
+    },
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/g1/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 3,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  }
+ ]
+}

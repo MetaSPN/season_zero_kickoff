@@ -1,0 +1,24 @@
+{
+  "source_id": "emad-dot-product",
+  "status": "baseline",
+  "default_branch": "refs/heads/main",
+  "default_branch_tip": "70d0685ba848a2ee82d128e92d39d6bd34cc7471",
+  "observed_refs": {
+    "refs/heads/cte001-new": "4ea715729fd93ca06c7e873f887d97d7b6a5c1c4",
+    "refs/heads/docs/audit-common-analysis-errors": "b4036f9891034479d0450c6993290d83a9db1602",
+    "refs/heads/docs/axiomatic-method-review-clarity": "b98dec6e9cd2ff78c16d9bf24480f5dbf748cbd6",
+    "refs/heads/docs/clarify-quantum-determination": "dc9015bdc3e5a0eab552b1645f5eb403aab49033",
+    "refs/heads/docs/lean-axioms-and-scope-20261207": "42012f816f447e94a42dee21fc001f80c439e783",
+    "refs/heads/docs/lean-update-placement": "e9856e0c587268fd9762036781b9c0451a581b1c",
+    "refs/heads/formalization/paper1-complete": "6ddc09616e49468a6eb1c261035d7e22281d2cc3",
+    "refs/heads/main": "70d0685ba848a2ee82d128e92d39d6bd34cc7471"
+  },
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "classification_uncertain": false,
+  "research_change": false,
+  "instrumentation_change": false,
+  "watch_date": "2026-12-20"
+}

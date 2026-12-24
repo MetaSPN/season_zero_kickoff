@@ -1,0 +1,23 @@
+{
+  "source_id": "emad-dot-product",
+  "status": "baseline",
+  "default_branch": "refs/heads/main",
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "classification_uncertain": false,
+  "research_change": false,
+  "instrumentation_change": false,
+  "observed_refs": {
+    "refs/heads/docs/audit-common-analysis-errors": "b4036f9891034479d0450c6993290d83a9db1602",
+    "refs/heads/docs/axiomatic-method-review-clarity": "b98dec6e9cd2ff78c16d9bf24480f5dbf748cbd6",
+    "refs/heads/docs/clarify-quantum-determination": "b2fe2804634dfd89d783fffb25ccc5c04b3eb5eb",
+    "refs/heads/docs/lean-axioms-and-scope-20261207": "42012f816f447e94a42dee21fc001f80c439e783",
+    "refs/heads/docs/lean-update-placement": "f9812e645ac0711e2e322e652d3e63aed30a6b65",
+    "refs/heads/formalization/paper1-complete": "6ddc09616e49468a6eb1c261035d7e22281d2cc3",
+    "refs/heads/main": "8042de58102d7768c6fadd0288a08a3f788278ce"
+  },
+  "default_branch_tip": "8042de58102d7768c6fadd0288a08a3f788278ce",
+  "note": "First observation; no previous state available, so no commits/refs are reported as introduced."
+}

@@ -22,8 +22,8 @@
     },
     {
       "task": "Run CTE-001 arms A and B as registered (decision 7)",
-      "status": "in_progress",
-      "note": "Calibration and G1 fixtures built from the frozen generator (calibration key reproduces 6b19a8d8...; G1 key 0c76c160...). A and B: 5 runs each on both fixtures, done and scored. Arm C runs in progress."
+      "status": "done",
+      "note": "Done 18:25 ET. A, B, C x 5 runs x 2 fixtures; results in research/cycle-ii/cte-001/results/2026-12-24/RESULTS.md. B perfect 10/10; A 1/4 statuses (designed handicap); C correct on every observed item but pequalnp unavailable in all 10 runs (fetch timeout under concurrent load). Agent tokens about 1.4M reported in total across the 20 agent runs; $ not observable."
     },
     {
       "task": "Push the tag cte-001/watcher-v1 at 01496f3 (decision 8)",
@@ -67,6 +67,12 @@
       "status": "blocked",
       "task_index": 4,
       "note": "Tried 17:15 ET: git push of annotated tag refused by the session proxy (HTTP 403). Not retried another way. Needs Leo's machine."
+    },
+    {
+      "at": "2026-12-24T18:24:23-05:00",
+      "status": "done",
+      "task_index": 3,
+      "note": "Done 18:25 ET. A, B, C x 5 runs x 2 fixtures; results in research/cycle-ii/cte-001/results/2026-12-24/RESULTS.md. B perfect 10/10; A 1/4 statuses (designed handicap); C correct on every observed item but pequalnp unavailable in all 10 runs (fetch timeout under concurrent load). Agent tokens about 1.4M reported in total across the 20 agent runs; $ not observable."
     }
   ]
 }

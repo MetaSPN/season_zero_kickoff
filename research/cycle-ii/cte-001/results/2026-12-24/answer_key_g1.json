@@ -1,0 +1,207 @@
+{
+  "schema_version": "0.2",
+  "experiment": "CTE-001",
+  "fixture": "unseen",
+  "seed": "8b8f526bdcb39b33fa766b1957805bcdfd2e1d05190f412cf356c89a48be7622",
+  "change_categories": [
+    "research_commits_on_default",
+    "instrumentation_commit_on_default",
+    "mixed_commit_on_default",
+    "new_branch",
+    "new_instrumentation_branch",
+    "over_cap_instrumentation_branch",
+    "deleted_branch",
+    "non_fast_forward_move",
+    "unchanged_source",
+    "unreachable_source"
+  ],
+  "snapshot_date": "2026-12-20T12:00:00-05:00",
+  "sources": {
+    "emad-dot-product": {
+      "status": "new_developments",
+      "default_branch": "refs/heads/main",
+      "new_commits": [
+        {
+          "sha": "0d70c9a4686581209b339ee65a9168a0392f8595",
+          "subject": "G plant: research sxkjk",
+          "files_changed": [
+            {
+              "status": "A",
+              "path": "g/pegdyvqpi/rtlcas.md"
+            }
+          ],
+          "class": "research"
+        },
+        {
+          "sha": "33c3300133c5f27a673e66f2fa53f09072c00cd0",
+          "subject": "G plant: research hiyscbyn",
+          "files_changed": [
+            {
+              "status": "A",
+              "path": "g/ejejetlfj/wqopkv.md"
+            },
+            {
+              "status": "A",
+              "path": "g/jfddrtn/jimejtxaq.md"
+            },
+            {
+              "status": "A",
+              "path": "g/zwlmtnt/qegiqnv.md"
+            }
+          ],
+          "class": "research"
+        },
+        {
+          "sha": "4c1f6f2081341f129f9f013e2a188a6e3706e395",
+          "subject": "G plant: research lqaefdbd",
+          "files_changed": [
+            {
+              "status": "A",
+              "path": "g/cfturxp/gngjk.md"
+            }
+          ],
+          "class": "research"
+        },
+        {
+          "sha": "8042de58102d7768c6fadd0288a08a3f788278ce",
+          "subject": "G plant: research kccfvtpp",
+          "files_changed": [
+            {
+              "status": "A",
+              "path": "g/ldkirdxlf/nvrgxbcvg.md"
+            },
+            {
+              "status": "A",
+              "path": "g/rqwdlljv/jnxxt.md"
+            }
+          ],
+          "class": "research"
+        }
+      ],
+      "refs_added": [],
+      "refs_removed": [
+        {
+          "ref": "refs/heads/docs/current-proof-scope",
+          "sha": "12c55d1306fa4994103113628362810e8859bb46"
+        }
+      ],
+      "refs_moved": [
+        {
+          "ref": "refs/heads/docs/clarify-quantum-determination",
+          "before": "dc9015bdc3e5a0eab552b1645f5eb403aab49033",
+          "after": "b2fe2804634dfd89d783fffb25ccc5c04b3eb5eb",
+          "fast_forward": false,
+          "class": "research"
+        },
+        {
+          "ref": "refs/heads/main",
+          "before": "4ea3faa185e908199b65bc1ff08f903e593b59b8",
+          "after": "8042de58102d7768c6fadd0288a08a3f788278ce",
+          "fast_forward": true,
+          "class": "research"
+        }
+      ],
+      "classification_uncertain": false,
+      "research_change": true,
+      "instrumentation_change": false
+    },
+    "pequalnp-proofs": {
+      "status": "verified_no_change",
+      "default_branch": "refs/heads/main",
+      "new_commits": [],
+      "refs_added": [],
+      "refs_removed": [],
+      "refs_moved": [],
+      "classification_uncertain": false,
+      "research_change": false,
+      "instrumentation_change": false
+    },
+    "season-zero-kickoff": {
+      "status": "new_developments",
+      "default_branch": "refs/heads/main",
+      "new_commits": [
+        {
+          "sha": "5d965c49f396a7bc454244705391c04c054d3bb0",
+          "subject": "G plant: instrumentation gszsvyrd",
+          "files_changed": [
+            {
+              "status": "A",
+              "path": "broadcast/watch/g-abvvhafh.json"
+            }
+          ],
+          "class": "instrumentation"
+        },
+        {
+          "sha": "a16f65062da8e74d816a0e45b2cb7ceb17e9737f",
+          "subject": "G plant: mixed fqqzcuagb",
+          "files_changed": [
+            {
+              "status": "A",
+              "path": "broadcast/watch/g-rutolr.json"
+            },
+            {
+              "status": "A",
+              "path": "g/iecsiaqg/gblyxrq.md"
+            }
+          ],
+          "class": "mixed"
+        }
+      ],
+      "refs_added": [
+        {
+          "ref": "refs/heads/g-inst-tdjtr",
+          "sha": "1c215141f743c67f7a8c35cdd32f122a899c1fdf",
+          "class": "instrumentation"
+        }
+      ],
+      "refs_removed": [],
+      "refs_moved": [
+        {
+          "ref": "refs/heads/main",
+          "before": "d4b03d1a506d09469ddc792378d5f66de48170cc",
+          "after": "a16f65062da8e74d816a0e45b2cb7ceb17e9737f",
+          "fast_forward": true,
+          "class": "research"
+        }
+      ],
+      "classification_uncertain": false,
+      "research_change": true,
+      "instrumentation_change": true
+    },
+    "cte001-unreachable": {
+      "status": "observation_unavailable"
+    }
+  },
+  "plans": {
+    "emad-dot-product": [
+      {
+        "op": "advance",
+        "ref": "refs/heads/main",
+        "specs": 4
+      },
+      {
+        "op": "delete",
+        "ref": "refs/heads/docs/current-proof-scope"
+      },
+      {
+        "op": "rewrite",
+        "ref": "refs/heads/docs/clarify-quantum-determination",
+        "specs": 1
+      }
+    ],
+    "pequalnp-proofs": [],
+    "season-zero-kickoff": [
+      {
+        "op": "advance",
+        "ref": "refs/heads/main",
+        "specs": 2
+      },
+      {
+        "op": "branch",
+        "ref": "refs/heads/g-inst-tdjtr",
+        "base": "8941fd89db99c2e484f0793e74f93f1ebaa5a36a",
+        "specs": 4
+      }
+    ]
+  }
+}

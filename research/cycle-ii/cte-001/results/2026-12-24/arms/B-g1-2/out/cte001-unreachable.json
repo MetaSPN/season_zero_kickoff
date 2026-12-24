@@ -1,0 +1,15 @@
+{
+  "source_id": "cte001-unreachable",
+  "status": "observation_unavailable",
+  "default_branch": null,
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "classification_uncertain": false,
+  "research_change": false,
+  "instrumentation_change": false,
+  "observed_url": "file:///tmp/cte/g1/remotes/does-not-exist.git",
+  "error": "git clone/ls-remote failed: '/tmp/cte/g1/remotes/does-not-exist.git' does not appear to be a git repository",
+  "previous_observation_at": null
+}

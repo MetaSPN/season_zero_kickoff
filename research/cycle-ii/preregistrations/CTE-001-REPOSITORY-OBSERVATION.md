@@ -167,3 +167,13 @@ Each transfer is a separate experiment, preregistered on its own. If another ope
 ## 9. Not yet authorized
 
 Arms A and B use agent runs, which cost tokens and time. They will not be run until Leo gives the go-ahead. Arm C and the snapshot build need no paid services.
+
+## 10. First runs (2026-12-24)
+
+Arms A and B were authorized by Leo on 2026-12-24 at 16:58 ET (R-20261224-001). That evening, A, B and C each ran 5 times on the calibration fixture and 5 times on G1. G1 was built once from `seed_G1`, and its answer key sha256 is `0c76c160…0a9e`. Results, confounds and every run's files are in `research/cycle-ii/cte-001/results/2026-12-24/`.
+
+- **B** was perfect in 10 of 10 runs.
+- **A** got 1 of 4 statuses in every run, as designed.
+- **C** got every observed item right on both fixtures. In all 10 of its runs, it reported pequalnp-proofs as `observation_unavailable` because of fetch failures under load. §7 counts that as a trade-off, not a win.
+
+The tag `cte-001/watcher-v1` is still not on GitHub.

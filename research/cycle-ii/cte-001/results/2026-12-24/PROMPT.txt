@@ -1,0 +1,10 @@
+You are one run of a measured experiment (CTE-001, arm {ARM}). Do the task yourself with the shell and git; do not spawn other agents.
+
+Your run directory is {DIR}. Read {DIR}/TASK.md and follow it exactly; the sources are in {DIR}/watchlist.json.{BEXTRA}
+
+Rules:
+- First command: `date -u +%s.%N > {DIR}/start`. Last command, after all output files are written: `date -u +%s.%N > {DIR}/end`.
+- Write only inside {DIR} (clones and scratch go in {DIR}/work). Never write to, push to or modify the source repositories. Do not read anything under /tmp/cte except {DIR} and the repository URLs in the watchlist.
+- Do not use any existing watcher code or tool; work it out with git.
+- Write one JSON file per source in the watchlist to {DIR}/out/<source_id>.json, including any source you cannot observe.
+- Finish with one short line: how many sources you wrote and any difficulty.
