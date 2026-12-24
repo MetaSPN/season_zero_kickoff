@@ -1,0 +1,19 @@
+{
+  "history": [
+    {
+      "step": "start",
+      "at": "2026-12-24T18:00:01-05:00",
+      "sheet_id": "RS-20261225-A",
+      "sheet_sha256": "54915156c43e4d2c63f35191093975f2f360a42a47b7ef20f5665f07642a8314",
+      "proposed": 3
+    }
+  ],
+  "broadcast_date": "2026-12-25",
+  "observation_date": "2026-12-24",
+  "sheet": "RS-20261225-A.json",
+  "started_at": "2026-12-24T18:00:01-05:00",
+  "approved_at": null,
+  "by": null,
+  "minutes": null,
+  "a3_under_60": null
+}
