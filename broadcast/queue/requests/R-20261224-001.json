@@ -31,7 +31,7 @@
       "note": "Tried 17:15 ET: git push of annotated tag refused by the session proxy (HTTP 403). Not retried another way. Needs Leo's machine."
     }
   ],
-  "status": "queued",
+  "status": "blocked",
   "history": [
     {
       "at": "2026-12-24T16:58:12-05:00",
@@ -79,6 +79,12 @@
       "status": "done",
       "task_index": 2,
       "note": "Build session 2026-12-24: M4 done (test passed); M6 built; its first real timed prep took 988.3 min (A3 not met), so M6's milestone stays open."
+    },
+    {
+      "at": "2026-12-25T16:13:01-05:00",
+      "status": "blocked",
+      "task_index": null,
+      "note": "Closed at the 2026-12-25 freeze except the tag push: 4 of 5 tasks done. Task 4 (push cte-001/watcher-v1) stays blocked: the session proxy refuses tag pushes (checked again 16:07 ET, tag absent from GitHub). Needs Leo's machine; runbook decision."
     }
   ]
 }

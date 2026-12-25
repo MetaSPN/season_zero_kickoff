@@ -2,7 +2,7 @@
   "schema_version": "0.2",
   "source_id": "pequalnp-proofs",
   "url": "https://github.com/open-goat/pequalnp-proofs",
-  "observed_at_utc": "2026-12-24T21:06:59Z",
+  "observed_at_utc": "2026-12-25T21:06:33Z",
   "default_branch": "refs/heads/main",
   "refs": {
     "refs/heads/baseline-probe-never-merge": "1963d64d29c9208a3e1ad6044711fdd9ae598b87",

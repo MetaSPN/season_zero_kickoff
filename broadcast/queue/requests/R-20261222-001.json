@@ -18,14 +18,20 @@
     {
       "task": "M5 (est. 4 h, due 2026-12-25 freeze): playout that follows a run sheet, with auto-restart, fallback and a timestamped log of what was sent (asset digest, start, stop) and of every outage. Test: a 2-hour soak on the stream host with a forced restart",
       "status": "in_progress",
-      "note": "First build landed at the 2026-12-23 freeze, ahead of the due date: broadcast/playout (one persistent sender, per-segment decoders, loop with replay logging, auto-restart with outage log, fallback, digest checks before sending). Tested locally with a file sink and a forced kill. The milestone test (2-hour soak on the stream host with a forced restart) is NOT run: it needs host access and a second X source (decision 2).",
-      "due": "2026-12-25T16:05:00-05:00"
+      "note": "First miss (due 2026-12-25 16:05 ET): host access and a second private X source have not arrived (runbook decision). Code is built and tested locally. Second miss at the 2026-12-26 freeze makes this blocked.",
+      "due": "2026-12-26T16:05:00-05:00",
+      "missed_due": [
+        "2026-12-25T16:05:00-05:00"
+      ]
     },
     {
       "task": "A2 demonstration (due with M5): play two different run sheets with the same code, and keep both logs",
       "status": "in_progress",
-      "note": "Shown locally in tests (two sheets, same code, two logs; file sink). Still to do on the host with both logs kept in the repo.",
-      "due": "2026-12-25T16:05:00-05:00"
+      "note": "First miss (due 2026-12-25 16:05 ET): host access and a second private X source have not arrived (runbook decision). Code is built and tested locally. Second miss at the 2026-12-26 freeze makes this blocked.",
+      "due": "2026-12-26T16:05:00-05:00",
+      "missed_due": [
+        "2026-12-25T16:05:00-05:00"
+      ]
     },
     {
       "task": "Independent playback observation (due 2026-12-26 freeze): record from outside the host what the public stream shows, with timestamps, and match it to the run sheet. The host's own log is not evidence of what viewers received",
@@ -59,7 +65,7 @@
     {
       "task": "At every freeze: decisions still waiting for Leo, hours of work left, days left, and anything that would cost money or commit anybody, before it is incurred",
       "status": "in_progress",
-      "note": "Recurring. 2026-12-23: in runbook 2026-12-24 §5 and the PREREG-001 log."
+      "note": "Recurring. 2026-12-25 freeze: runbook 2026-12-26 §5 and the PREREG-001 log (day 6)."
     },
     {
       "task": "Final outcome report: met, not met or partial against A1–A6 as registered, whatever the result, with the evidence listed in the request",
@@ -189,6 +195,26 @@
       "status": "in_progress",
       "task_index": 7,
       "note": "First real timed prep: started 2026-12-24 18:00:01 ET (Leo's 'yes'), approved 2026-12-25 10:28:18 ET (Leo's 'approve') = 988.3 min. A3 (under 60) NOT met on this attempt: the clock ran overnight between Leo's two messages. The milestone test stays open; next attempt should start when Leo is ready to finish in one sitting. A3's definition was not changed."
+    },
+    {
+      "at": "2026-12-25T16:13:01-05:00",
+      "status": "in_progress",
+      "task_index": 2,
+      "note": "First miss (due 2026-12-25 16:05 ET): host access and a second private X source have not arrived (runbook decision). Code is built and tested locally. Second miss at the 2026-12-26 freeze makes this blocked.",
+      "due": "2026-12-26T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-25T16:13:01-05:00",
+      "status": "in_progress",
+      "task_index": 3,
+      "note": "First miss (due 2026-12-25 16:05 ET): host access and a second private X source have not arrived (runbook decision). Code is built and tested locally. Second miss at the 2026-12-26 freeze makes this blocked.",
+      "due": "2026-12-26T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-25T16:13:01-05:00",
+      "status": "in_progress",
+      "task_index": 9,
+      "note": "Recurring. 2026-12-25 freeze: runbook 2026-12-26 §5 and the PREREG-001 log (day 6)."
     }
   ]
 }

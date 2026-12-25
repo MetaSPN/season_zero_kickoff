@@ -13,6 +13,16 @@ from broadcast.runsheet import runsheet as rs
 REPO = Path(__file__).resolve().parents[2]
 
 
+def _reuse_only(root: Path) -> None:
+    """Start from the reuse tier alone: rendered (observation) segments that Leo approved for a past day
+    are live catalog state, and would make a fresh render of that day already approved. Test-only."""
+    p = root / "broadcast/catalog/reuse-tier.json"
+    c = json.loads(p.read_text())
+    for k in ("approved", "awaiting_approval"):
+        c[k] = [e for e in c.get(k, []) if e.get("tier") != "observation"]
+    p.write_text(json.dumps(c, indent=2))
+
+
 @pytest.fixture()
 def root(tmp_path: Path) -> Path:
     for rel in ("chronology", "open-questions", "broadcast/catalog"):
@@ -20,6 +30,7 @@ def root(tmp_path: Path) -> Path:
     for rel in ("broadcast/watch/watchlist.json", "broadcast/mapping/sources.json", "broadcast/render/templates/day-a.json"):
         (tmp_path / rel).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(REPO / rel, tmp_path / rel)
+    _reuse_only(tmp_path)
     return tmp_path
 
 

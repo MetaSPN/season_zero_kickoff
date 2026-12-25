@@ -16,7 +16,7 @@
       "note": "Correction to the previous note's time span: the sequential runs ran 10:28-11:19 ET, not to 11:35. Results unchanged."
     }
   ],
-  "status": "queued",
+  "status": "done",
   "history": [
     {
       "at": "2026-12-25T10:28:30-05:00",
@@ -40,6 +40,12 @@
       "status": "done",
       "task_index": 1,
       "note": "Correction to the previous note's time span: the sequential runs ran 10:28-11:19 ET, not to 11:35. Results unchanged."
+    },
+    {
+      "at": "2026-12-25T16:13:01-05:00",
+      "status": "done",
+      "task_index": null,
+      "note": "Closed at the 2026-12-25 freeze: both tasks done (prep approved 10:28:18 ET; sequential arm C appended)."
     }
   ]
 }

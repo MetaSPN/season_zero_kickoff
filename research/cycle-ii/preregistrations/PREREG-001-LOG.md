@@ -314,3 +314,49 @@ The only research activity observed is again the station's own, and today it is 
 - Leo: 0 minutes during the freeze.
 - Agent time: about 25 min.
 - Tokens: not observable (null).
+
+### 2026-12-25, day 6 (production freeze, 16:05 EST; unattended, as the daily scheduled task)
+
+**Distance.** `L_t` = **7 h** (was 17 h at the last log entry).
+- `v_move` = **10 h**: M4's test passed in the 2026-12-24 build session (R-20261224-001): `broadcast/render/` renders the updates segment, the open-problems board and the convergence chart as deterministic MP4s with manifests. This is the first log entry since that session, so it is counted here.
+- `v_learn` = **0 h**. No re-estimates.
+- Remaining: M5 4 h (soak on the host only; code built), M6 3 h (tool built; its test, one timed prep under 60 min, is not met: the first attempt took 988.3 min because the clock ran overnight between Leo's two messages). A3's definition was not changed.
+
+**Calendar.** 127.8 h to the latest start (2026-12-30 23:59 EST), measured at 16:13 EST. **Slack ≈ 120.8 h** if the remaining 7 estimated work hours were done back to back. Work hours are no longer the constraint. The binding constraints are now two inputs from Leo: host access with a second private X source (the M5 soak, A2 and per-stream logging all missed their 12-25 due time today, first miss), and one prep he can start and finish in a sitting (M6). Both are runbook decisions (1 and 3). The acceptance run's own 24 h is critical-path time on top.
+
+**Observation.** One run, `20261225T210633Z`, completeness 5/5, none unavailable. Receipt payload sha256 `9914cdd3ef97ebca2f664596409f91b2697b5380ce09e3d229445d32416e9892`. **Cold cache:** a fresh session, so all five mirrors were cloned from scratch. The watcher is unchanged at the frozen `01496f3`.
+
+**Per-source developments (2026-12-25).**
+
+| Source | Research | Instrumentation |
+| :-- | :-- | :-- |
+| emad-dot-product | none | none |
+| pequalnp-proofs | none | none |
+| season-zero-kickoff | yes: `goal/request-queue` fast-forwarded `95a3712` → `61faf6c`, 9 commits (8 research: R-20261224-001's work, the M4/M6 build, CTE-001 first runs and write-up, the 12-25 prep and its approval, the sequential arm-C runs, a queue note correction; 1 mixed: the 2026-12-24 freeze); main unchanged at `d4b03d1` | yes: the mixed commit |
+| openai-math | none | none |
+| three-constants | none | none |
+
+The only research activity observed is again the station's own. M2 mapped the day: 5 candidates (1 changed, self-observation with no question links; 4 unchanged; 0 unknown), all valid and pending Leo's review. J(t) and Φ(t) are not reported: one active source, and today's candidates are unreviewed.
+
+**Freeze-day checks.**
+- CTE-001 §4: the freeze record stands. `cte-001/watcher-v1` is still absent from GitHub (`git ls-remote`, 16:07 EST). The tag push stays with Leo.
+- CTE-001: arms A, B and C ran on 12-24 (Leo's go-ahead, R-20261224-001), and arm C was re-run sequentially on 12-25 (R-20261225-001). No arm was run at this freeze.
+- PREREG-001 window rule: the three host tasks due at this freeze missed for the first time and were re-dated to the 2026-12-26 freeze; the miss is kept in `missed_due`.
+- Audience comparison: no rule falls due today under Amendment 1. No paid generation ran.
+
+**Queue.** R-20261225-001 closed done. R-20261224-001 closed as blocked on its one open task (the tag push). R-20261222-001 and -002: host tasks re-dated (first miss). R-20261219-002 recurring; R-20261219-003 still blocked. Runbook: `broadcast/runbook/2026-12-26.md`.
+
+**Failures.**
+1. Three tasks missed their due time (M5 soak, A2 on the host, per-stream logging): no host access. A second miss at the next freeze makes them blocked.
+2. M6's first timed prep did not meet A3 (988.3 min against 60). Recorded as not met, not redefined.
+3. Two tests failed at the start of this freeze (`test_prep.py::test_timed_prep_start_to_approval`, `test_render.py::test_program_renders_every_segment_and_fills_the_day`). Cause: they copied the live catalog, and since Leo approved the 12-24 rendered segments at 10:28 ET, a fresh render of 12-24 was already approved, so the "not yet approved" assertions failed. The code was right; the tests were not hermetic. Fixed in the tests only: their fixtures now drop observation-tier entries from the copied catalog. Full suite after the fix: 43 passed (94.5 s).
+4. Arm C lost pequalnp-proofs to the 900 s fetch timeout in all 10 concurrent runs on 12-24 and in 2 of 5 sequential G1 runs on 12-25. Recorded in the CTE-001 results; the watcher was not changed.
+
+**Receipt costs.**
+- Watcher: 1 run, 331.9 s wall, 538.3 s CPU, 1.219 GB storage, $0.
+- Mapping: 1 day, under 1 s.
+- Build and test: full suite 94.5 s (43 tests), run twice.
+- Generation: 0 voice credits.
+- Leo: 0 minutes during the freeze; the 12-25 prep clock read 988.3 min.
+- Agent time: about 20 min.
+- Tokens: not observable (null) for this freeze; CTE-001 runs on 12-24 reported about 1.4 M in total.

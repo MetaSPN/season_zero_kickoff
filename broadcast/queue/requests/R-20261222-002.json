@@ -18,8 +18,11 @@
     {
       "task": "Programmes as separate streams (part of M5): each stream is its own broadcast with its own title and run sheet, and its programme loops until Leo swaps it. Every pass after the first is logged as deliberate replay. Log the stream, run-sheet digest and pass number",
       "status": "in_progress",
-      "note": "Playout logs stream title, sheet digest and pass number; passes after the first are logged as replay. Needs the host for the per-stream setup.",
-      "due": "2026-12-25T16:05:00-05:00"
+      "note": "First miss (due 2026-12-25 16:05 ET): host access and a second private X source have not arrived (runbook decision). Code is built and tested locally. Second miss at the 2026-12-26 freeze makes this blocked.",
+      "due": "2026-12-26T16:05:00-05:00",
+      "missed_due": [
+        "2026-12-25T16:05:00-05:00"
+      ]
     },
     {
       "task": "Before the ceremony: feed the new programme into a second source on X and check it in private, so that the warmup loop keeps running until the new one is known to work. An ended broadcast cannot be restarted",
@@ -121,6 +124,13 @@
       "task_index": 2,
       "note": "Playout logs stream title, sheet digest and pass number; passes after the first are logged as replay. Needs the host for the per-stream setup.",
       "due": "2026-12-25T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-25T16:13:01-05:00",
+      "status": "in_progress",
+      "task_index": 2,
+      "note": "First miss (due 2026-12-25 16:05 ET): host access and a second private X source have not arrived (runbook decision). Code is built and tested locally. Second miss at the 2026-12-26 freeze makes this blocked.",
+      "due": "2026-12-26T16:05:00-05:00"
     }
   ]
 }
