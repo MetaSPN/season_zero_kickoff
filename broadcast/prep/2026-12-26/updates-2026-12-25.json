@@ -1,0 +1,76 @@
+{
+  "schema_version": "0.1",
+  "renderer": "broadcast.render.updates",
+  "renderer_version": "m4-0.1",
+  "kind": "updates",
+  "date": "2026-12-25",
+  "file": "updates-2026-12-25.mp4",
+  "sha256": "e4680eb0f25fcd49a590ba753586b15a5e89a6c66291bfc1a58ce0b0fca51aa2",
+  "duration_s": 32,
+  "inputs": [
+    {
+      "path": "chronology/events.jsonl",
+      "sha256": "afd6b7484002acd1bf01a28318261027fa95994926e86eb7baf5da65a1cd7422"
+    },
+    {
+      "path": "broadcast/watch/watchlist.json",
+      "sha256": "8eca53c6fa1357c7ec31e8182d0468a8d43ef8d065b04f73a6a53b58fb45577c"
+    },
+    {
+      "path": "broadcast/mapping/sources.json",
+      "sha256": "0aad519fae77dbacc82376e9a44bbd7419ecb5449ea500ac651179da45b78433"
+    }
+  ],
+  "facts": {
+    "rows": [
+      {
+        "source_id": "emad-dot-product",
+        "label": "Emad Mostaque, A Dot Product Is All You Need",
+        "outcome": "unchanged",
+        "event_id": "evt-watch-20261225-emad-dot-product",
+        "summary": "Emad Mostaque, A Dot Product Is All You Need: verified no change on 2026-12-25 (watcher run 20261225T210633Z); refs and default branch match the previous successful observation (2026-12-24T21:06:59Z).",
+        "self": false
+      },
+      {
+        "source_id": "pequalnp-proofs",
+        "label": "P vs NP research watch (open-goat)",
+        "outcome": "unchanged",
+        "event_id": "evt-watch-20261225-pequalnp-proofs",
+        "summary": "P vs NP research watch (open-goat): verified no change on 2026-12-25 (watcher run 20261225T210633Z); refs and default branch match the previous successful observation (2026-12-24T21:06:59Z).",
+        "self": false
+      },
+      {
+        "source_id": "season-zero-kickoff",
+        "label": "MetaSPN Season Zero (this repository)",
+        "outcome": "changed",
+        "event_id": "evt-watch-20261225-season-zero-kickoff",
+        "summary": "MetaSPN Season Zero (this repository): changed on 2026-12-25 (watcher run 20261225T210633Z). goal/request-queue moved 95a3712 -> 61faf6c (fast-forward; 9 commit(s): 1 mixed, 8 research).",
+        "self": true
+      },
+      {
+        "source_id": "openai-math",
+        "label": "OpenAI, math (machine-generated proofs and Lean)",
+        "outcome": "unchanged",
+        "event_id": "evt-watch-20261225-openai-math",
+        "summary": "OpenAI, math (machine-generated proofs and Lean): verified no change on 2026-12-25 (watcher run 20261225T210633Z); refs and default branch match the previous successful observation (2026-12-24T21:06:59Z).",
+        "self": false
+      },
+      {
+        "source_id": "three-constants",
+        "label": "Walter Henrique Alves da Silva, three-constants",
+        "outcome": "unchanged",
+        "event_id": "evt-watch-20261225-three-constants",
+        "summary": "Walter Henrique Alves da Silva, three-constants: verified no change on 2026-12-25 (watcher run 20261225T210633Z); refs and default branch match the previous successful observation (2026-12-24T21:06:59Z).",
+        "self": false
+      }
+    ],
+    "counts": {
+      "changed": 1,
+      "unchanged": 4,
+      "unknown": 0
+    }
+  },
+  "tier": "observation",
+  "sheet_kind": "new",
+  "approval": "awaiting_approval"
+}

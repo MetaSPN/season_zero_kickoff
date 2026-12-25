@@ -1,0 +1,26 @@
+{
+  "history": [
+    {
+      "step": "start",
+      "at": "2026-12-25T18:15:30-05:00",
+      "sheet_id": "RS-20261226-A",
+      "sheet_sha256": "443fa50384b987a196c769580735ae38ab558e8c7f017a9128ce9bca489f5e1b",
+      "proposed": 3
+    },
+    {
+      "step": "start",
+      "at": "2026-12-25T18:15:30-05:00",
+      "sheet_id": "RS-20261226-A",
+      "sheet_sha256": "99f5631615616f2ae4f5f7f871cea2de3714d938ce4d310f5db03b8ad5d94139",
+      "proposed": 3
+    }
+  ],
+  "broadcast_date": "2026-12-26",
+  "observation_date": "2026-12-25",
+  "sheet": "RS-20261226-A.json",
+  "started_at": "2026-12-25T18:15:30-05:00",
+  "approved_at": null,
+  "by": null,
+  "minutes": null,
+  "a3_under_60": null
+}
