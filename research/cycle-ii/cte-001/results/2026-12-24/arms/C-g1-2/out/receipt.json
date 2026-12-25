@@ -1,0 +1,96 @@
+{
+  "schema_version": "0.2",
+  "receipt_type": "watch_run",
+  "experiment": "CTE-001",
+  "run_id": "20261224T223817Z",
+  "watch_date": "2026-12-20",
+  "started_at_utc": "2026-12-24T22:38:17Z",
+  "watcher_version_sha256": "89df0e5fefcca4f9e600d587eb202335ca18dabab851d0425570d735ccf47a18",
+  "watchlist_id": "cte-001-unseen",
+  "watchlist_sha256": "9e81ca2cd172f027d6e07f2cac6e61974a1107a3427f477e1e4c6c7323614701",
+  "inputs_state_sha256": {
+    "emad-dot-product": "5a6b438475133a70b2b05cae7c470254a82276bd74b751f63741686a7f1fd06a",
+    "pequalnp-proofs": "9b047eeac835d479278d05fdfa83454948ba884852c74227909feabc6a66a397",
+    "season-zero-kickoff": "2763fe1b4dc64910ddbc062e4faaa9ada71e30860ab8da4221a7e19b232a457c",
+    "cte001-unreachable": null
+  },
+  "outputs_observation_sha256": {
+    "emad-dot-product": "873ca1ec5461e6dc9b86075b5fc911b9eb905d7635e969874d7c571059cb9cf4",
+    "pequalnp-proofs": "e7677cd129dd6c59b6bdd9e7ac04c5236300b7a56a0a6b3c965c91f19052d4af",
+    "season-zero-kickoff": "3cbfa11dbf51c4263deb5d092ff2324fde09940c553d71f874206b6aa76bba7a",
+    "cte001-unreachable": "852795c15144fcf0481a41ba38590c947635bed5b788d207f62089ad7edcf0ad"
+  },
+  "completeness": {
+    "sources": 4,
+    "observed": 2,
+    "unavailable": 2
+  },
+  "failures": [
+    {
+      "source_id": "pequalnp-proofs",
+      "stage": "fetch",
+      "error": "TimeoutExpired: Command '['git', '-c', 'protocol.file.allow=always', 'fetch', '-q', '--prune', '--filter=blob:none', 'origin']' timed out after 900 seconds"
+    },
+    {
+      "source_id": "cte001-unreachable",
+      "stage": "fetch",
+      "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/g1/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+  ],
+  "per_source": [
+    {
+      "source_id": "emad-dot-product",
+      "status": "new_developments",
+      "cache": "warm",
+      "mirror_bytes_before": 68479,
+      "mirror_bytes_after": 68479,
+      "research_change": true,
+      "instrumentation_change": false,
+      "new_commits": 4
+    },
+    {
+      "source_id": "pequalnp-proofs",
+      "status": "observation_unavailable",
+      "cache": null,
+      "mirror_bytes_before": 26414,
+      "mirror_bytes_after": null,
+      "research_change": null,
+      "instrumentation_change": null,
+      "new_commits": 0
+    },
+    {
+      "source_id": "season-zero-kickoff",
+      "status": "new_developments",
+      "cache": "warm",
+      "mirror_bytes_before": 47808,
+      "mirror_bytes_after": 47808,
+      "research_change": true,
+      "instrumentation_change": true,
+      "new_commits": 2
+    },
+    {
+      "source_id": "cte001-unreachable",
+      "status": "observation_unavailable",
+      "cache": null,
+      "mirror_bytes_before": 26413,
+      "mirror_bytes_after": null,
+      "research_change": null,
+      "instrumentation_change": null,
+      "new_commits": 0
+    }
+  ],
+  "cost": {
+    "usd": 0.0,
+    "tokens": 0,
+    "cpu_seconds": 0.928,
+    "wall_clock_seconds": 900.772,
+    "storage_bytes": 116287,
+    "measured_energy_joules": null,
+    "human_minutes": null,
+    "notes": "No paid services. Machine cost not priced. Timed from start through observations, state and daily derivation; excludes only serializing this receipt and the chain head (milliseconds). Network transfer approximated by mirror growth; energy unmetered (MIS-008)."
+  },
+  "network_transfer_bytes_approx": 0,
+  "parent_receipt_sha256": null,
+  "hashference_compatibility": "unverified: content-addressed and hash-chained; no Hashference spec in this repository",
+  "payload_sha256": "a8d0605252e92ad3b65f615a9caca876830afa03c8e6baca4f00ea32dcba6f54"
+}

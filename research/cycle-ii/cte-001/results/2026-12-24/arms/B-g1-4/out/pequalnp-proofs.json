@@ -1,0 +1,13 @@
+{
+  "source_id": "pequalnp-proofs",
+  "status": "verified_no_change",
+  "default_branch": "refs/heads/main",
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "classification_uncertain": false,
+  "research_change": false,
+  "instrumentation_change": false,
+  "note": "All 46 branch/tag refs (git ls-remote) identical to previous observation; HEAD -> refs/heads/main at 4db4bf9. Full object fetch not completed (1.2G repo, remote has missing blobs) and not needed since every ref sha is unchanged."
+}

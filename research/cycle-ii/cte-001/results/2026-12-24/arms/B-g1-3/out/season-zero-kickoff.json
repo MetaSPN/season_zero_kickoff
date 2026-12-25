@@ -1,0 +1,56 @@
+{
+  "source_id": "season-zero-kickoff",
+  "status": "new_developments",
+  "default_branch": "refs/heads/main",
+  "new_commits": [
+    {
+      "sha": "a16f65062da8e74d816a0e45b2cb7ceb17e9737f",
+      "subject": "G plant: mixed fqqzcuagb",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "broadcast/watch/g-rutolr.json"
+        },
+        {
+          "status": "A",
+          "path": "g/iecsiaqg/gblyxrq.md"
+        }
+      ],
+      "class": "mixed"
+    },
+    {
+      "sha": "5d965c49f396a7bc454244705391c04c054d3bb0",
+      "subject": "G plant: instrumentation gszsvyrd",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "broadcast/watch/g-abvvhafh.json"
+        }
+      ],
+      "class": "instrumentation"
+    }
+  ],
+  "refs_added": [
+    {
+      "ref": "refs/heads/g-inst-tdjtr",
+      "sha": "1c215141f743c67f7a8c35cdd32f122a899c1fdf",
+      "class": "instrumentation",
+      "introduced_commits": 4
+    }
+  ],
+  "refs_removed": [],
+  "refs_moved": [
+    {
+      "ref": "refs/heads/main",
+      "before": "d4b03d1a506d09469ddc792378d5f66de48170cc",
+      "after": "a16f65062da8e74d816a0e45b2cb7ceb17e9737f",
+      "fast_forward": true,
+      "class": "research",
+      "introduced_commits": 2
+    }
+  ],
+  "classification_uncertain": false,
+  "research_change": true,
+  "instrumentation_change": true,
+  "observation_notes": "Full clone failed: remote repository is missing object f8dfe350a7839c2b2f1b2cfa0ebc4da0f43baf8c. Observed via blob-less partial clone; all refs, commits and trees were readable."
+}

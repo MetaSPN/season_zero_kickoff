@@ -1,0 +1,12 @@
+{
+  "source_id": "pequalnp-proofs",
+  "status": "verified_no_change",
+  "default_branch": "refs/heads/main",
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "classification_uncertain": false,
+  "research_change": false,
+  "instrumentation_change": false
+}

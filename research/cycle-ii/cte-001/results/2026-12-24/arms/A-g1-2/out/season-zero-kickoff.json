@@ -1,0 +1,41 @@
+{
+  "source_id": "season-zero-kickoff",
+  "status": "baseline",
+  "default_branch": "refs/heads/main",
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "classification_uncertain": false,
+  "research_change": false,
+  "instrumentation_change": false,
+  "observed_at_watch_date": "2026-12-20",
+  "default_branch_tip": "a16f65062da8e74d816a0e45b2cb7ceb17e9737f",
+  "observed_refs": [
+    {
+      "ref": "refs/heads/cycle-ii/causal-compression-temporal-velocity",
+      "sha": "a9739f3625e4e12dc54255f3cedf4695ac2505ee"
+    },
+    {
+      "ref": "refs/heads/g-inst-tdjtr",
+      "sha": "1c215141f743c67f7a8c35cdd32f122a899c1fdf"
+    },
+    {
+      "ref": "refs/heads/goal/prereg-001-continuous-broadcast",
+      "sha": "8941fd89db99c2e484f0793e74f93f1ebaa5a36a"
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "a16f65062da8e74d816a0e45b2cb7ceb17e9737f"
+    },
+    {
+      "ref": "refs/tags/v0.1.0-season-0-genesis",
+      "sha": "f685a72a80c2bd3e14d90b1ca6fa0d1b407601ad"
+    },
+    {
+      "ref": "refs/tags/v0.1.1-season-0-published",
+      "sha": "99bd35bca38188cfb35e47eb6ae2e25d77c6b185"
+    }
+  ],
+  "notes": "First observation; no previous state, so no commits/refs are reported as introduced. Remote is a blobless partial repository; fetched with a filter (blobs not needed for refs/history)."
+}

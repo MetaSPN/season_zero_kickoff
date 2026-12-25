@@ -1,0 +1,79 @@
+{
+  "schema_version": "0.1",
+  "renderer": "broadcast.render.board",
+  "renderer_version": "m4-0.1",
+  "kind": "board",
+  "date": "2026-12-24",
+  "file": "board-2026-12-24.mp4",
+  "sha256": "0ff7c0fbb06d6ee012937f44d6f1aa297bf7af2013b169c61b7379be97668c6a",
+  "duration_s": 30,
+  "inputs": [
+    {
+      "path": "open-questions/index.json",
+      "sha256": "3bfb1df713d4bc7bd177233d90afd275dce0c527b1d8eef07e18e4cbc1a95f84"
+    },
+    {
+      "path": "chronology/events.jsonl",
+      "sha256": "f3585fba66443097e432addada8917883cca9a405fdeb9a21d30512eb3c33ac4"
+    }
+  ],
+  "facts": {
+    "rows": [
+      {
+        "question_id": "Q-001",
+        "title": "P vs NP Problem",
+        "category": "formal_conjecture",
+        "status": "open",
+        "status_checked_at": "2026-12-18",
+        "events_7d": 2
+      },
+      {
+        "question_id": "Q-002",
+        "title": "The Riemann Hypothesis",
+        "category": "formal_conjecture",
+        "status": "open",
+        "status_checked_at": "2026-12-18",
+        "events_7d": 0
+      },
+      {
+        "question_id": "Q-003",
+        "title": "Two-Axis Computational Economics of Accumulated Intelligence C(n, t)",
+        "category": "empirical_target",
+        "status": "partial_progress",
+        "status_checked_at": "2026-12-18",
+        "events_7d": 29
+      },
+      {
+        "question_id": "Q-004",
+        "title": "Verifiable Structural Transfer Across Problem Families",
+        "category": "engineering_challenge",
+        "status": "open",
+        "status_checked_at": "2026-12-18",
+        "events_7d": 3
+      },
+      {
+        "question_id": "Q-005",
+        "title": "Human Agency, Verified Feedback Gradients, and Voluntary Time Reclamation",
+        "category": "normative_question",
+        "status": "open",
+        "status_checked_at": "2026-12-18",
+        "events_7d": 13
+      },
+      {
+        "question_id": "Q-006",
+        "title": "Physically Measured Energy Efficiency of Persistent Knowledge Networks",
+        "category": "empirical_target",
+        "status": "open",
+        "status_checked_at": "2026-12-18",
+        "events_7d": 5
+      }
+    ],
+    "window": [
+      "2026-12-18",
+      "2026-12-24"
+    ]
+  },
+  "tier": "observation",
+  "sheet_kind": "new",
+  "approval": "awaiting_approval"
+}

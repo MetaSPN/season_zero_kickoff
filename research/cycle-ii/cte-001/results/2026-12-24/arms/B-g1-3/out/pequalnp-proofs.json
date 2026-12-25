@@ -1,0 +1,13 @@
+{
+  "source_id": "pequalnp-proofs",
+  "status": "verified_no_change",
+  "default_branch": "refs/heads/main",
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "classification_uncertain": false,
+  "research_change": false,
+  "instrumentation_change": false,
+  "observation_notes": "Observed with git ls-remote --symref: HEAD -> refs/heads/main; all 46 branch/tag refs point to exactly the same shas as the previous observation, so no commits or ref changes were introduced. A full clone was started but abandoned (pack-objects did not finish in several minutes on a contended host); not needed since all ref tips are unchanged."
+}

@@ -1,0 +1,220 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261222-001",
+  "received_at": "2026-12-22T20:03:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "Priority request — PREREG-001 completion\n\nQueue the remaining M2–M6 implementation work required to achieve the programmable 24-hour broadcast before January 1, 2027.\n\nUse the existing registered milestone definitions and preserve the original acceptance criteria.\n\nPrioritize the shortest complete path from an approved run sheet to observed playback. Demonstrate that changing the run sheet changes the program without requiring code changes.\n\nProduce timestamped playback observations, preparation-time records, asset identities, editorial coverage records, recovery evidence and a final outcome report.\n\nAn accurately observed no-change day satisfies the repository-update obligation. An unsuccessful observation remains unknown.\n\nPreserve the distinction between existing approved programming, deliberate replay, newly produced programming and fallback operation.\n\nReport remaining dependencies requiring Leo's decisions at each freeze. Identify any additional paid resources or external commitments before incurring them.\n\nKeep TRC-PILOT-001 P1 outside the registered experiment until PREREG-001's result has been recorded.",
+  "tasks": [
+    {
+      "task": "Before anything else: list what the stream host needs from Leo (access to the VPS, the stream key, whether the acceptance run replaces the warmup loop or runs as a second broadcast) and send it to him the same day. Nothing after M3 can be shown on the public stream without it",
+      "status": "done",
+      "note": "Sent to Leo at the 2026-12-23 freeze (~16:15 ET): host and loop command, second private X source (RTMP URL + key kept on the host), approved MP4s on the host by full sha256 (Ep02 v2 has only a partial digest), where the outside observer runs, replace-vs-alongside (already answered in R-20261222-002), no paid resource planned."
+    },
+    {
+      "task": "M3 (est. 4 h, due 2026-12-24 freeze): run-sheet JSON format and validator. Each segment has a start, a length, an asset with its full sha256, and exactly one kind: approved programming, deliberate replay, newly produced, or fallback. The validator refuses gaps, overlaps, unapproved digests and anything but 86,400 s. Test: a sheet validates and covers 24 h",
+      "status": "done",
+      "note": "M3 test passed at the 2026-12-23 freeze: broadcast/runsheet (format, validator, fill, digest), samples A and B validate and cover 86,400 s, tests broadcast/tests/test_runsheet.py. Catalog gained full sha256 for 7 of 8 entries (identity only, from production sheets); Ep02 v2 has no full digest on record, so the validator refuses it."
+    },
+    {
+      "task": "M5 (est. 4 h, due 2026-12-25 freeze): playout that follows a run sheet, with auto-restart, fallback and a timestamped log of what was sent (asset digest, start, stop) and of every outage. Test: a 2-hour soak on the stream host with a forced restart",
+      "status": "in_progress",
+      "note": "First miss (due 2026-12-25 16:05 ET): host access and a second private X source have not arrived (runbook decision). Code is built and tested locally. Second miss at the 2026-12-26 freeze makes this blocked.",
+      "due": "2026-12-26T16:05:00-05:00",
+      "missed_due": [
+        "2026-12-25T16:05:00-05:00"
+      ]
+    },
+    {
+      "task": "A2 demonstration (due with M5): play two different run sheets with the same code, and keep both logs",
+      "status": "in_progress",
+      "note": "First miss (due 2026-12-25 16:05 ET): host access and a second private X source have not arrived (runbook decision). Code is built and tested locally. Second miss at the 2026-12-26 freeze makes this blocked.",
+      "due": "2026-12-26T16:05:00-05:00",
+      "missed_due": [
+        "2026-12-25T16:05:00-05:00"
+      ]
+    },
+    {
+      "task": "Independent playback observation (due 2026-12-26 freeze): record from outside the host what the public stream shows, with timestamps, and match it to the run sheet. The host's own log is not evidence of what viewers received",
+      "status": "queued",
+      "note": "Due as registered. Needs Leo's answer on where the observer runs (decision 3).",
+      "due": "2026-12-26T16:05:00-05:00"
+    },
+    {
+      "task": "M2 (est. 6 h, due 2026-12-26 freeze): deltas become candidate ledger events in a review queue; nothing enters unreviewed. Test: one day's deltas mapped and validated",
+      "status": "done",
+      "note": "M2 test passed at the 2026-12-24 freeze, ahead of its 12-26 due date: broadcast/mapping/ maps one day's deltas (2026-12-23 and 2026-12-24) into candidate ledger events in a review queue, validated against event/claim schemas and the ledger validator (broadcast/tests/test_mapping.py, 8 tests). Nothing promoted: every candidate is pending Leo's review. Mapping config sources.json is proposed.",
+      "due": "2026-12-26T16:05:00-05:00"
+    },
+    {
+      "task": "M4 (est. 10 h, due 2026-12-28 freeze): renderers for watched-researcher updates, the open-problems board (Q-001 to Q-006), the convergence chart, and fill from approved episodes. Each watched source is reported as changed, unchanged or unknown. Unchanged needs a successful observation. Unknown is aired as unknown and does not satisfy the obligation. Anything paid is put to Leo first",
+      "status": "done",
+      "note": "M4 test passed 2026-12-24 (build session on Leo's request R-20261224-001): broadcast/render/ renders updates, open-problems board and convergence chart as deterministic MP4s with manifests, and 'program' fills the rest of the day from approved episodes; tests/test_render.py. Rendered segments enter the catalog only as awaiting_approval.",
+      "due": "2026-12-28T16:05:00-05:00"
+    },
+    {
+      "task": "M6 (est. 3 h, due 2026-12-28 freeze): one-command prep, with Leo's start and stop times actually recorded. Test: one timed prep under 60 minutes",
+      "status": "in_progress",
+      "note": "First real timed prep: started 2026-12-24 18:00:01 ET (Leo's 'yes'), approved 2026-12-25 10:28:18 ET (Leo's 'approve') = 988.3 min. A3 (under 60) NOT met on this attempt: the clock ran overnight between Leo's two messages. The milestone test stays open; next attempt should start when Leo is ready to finish in one sitting. A3's definition was not changed.",
+      "due": "2026-12-28T16:05:00-05:00"
+    },
+    {
+      "task": "M7 acceptance run A1–A6: aim to start on 2026-12-29, so that one more attempt is possible. The latest start is 2026-12-30 23:59 EST",
+      "status": "queued",
+      "note": "Target start 2026-12-29 (ceremony), latest 2026-12-30 23:59 EST."
+    },
+    {
+      "task": "At every freeze: decisions still waiting for Leo, hours of work left, days left, and anything that would cost money or commit anybody, before it is incurred",
+      "status": "in_progress",
+      "note": "Recurring. 2026-12-25 freeze: runbook 2026-12-26 §5 and the PREREG-001 log (day 6)."
+    },
+    {
+      "task": "Final outcome report: met, not met or partial against A1–A6 as registered, whatever the result, with the evidence listed in the request",
+      "status": "queued",
+      "note": "After M7."
+    }
+  ],
+  "status": "in_progress",
+  "history": [
+    {
+      "at": "2026-12-22T20:08:08-05:00",
+      "status": "queued",
+      "note": "received"
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "in_progress",
+      "task_index": null,
+      "note": "picked up at the 2026-12-23 freeze"
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "Sent to Leo at the 2026-12-23 freeze (~16:15 ET): host and loop command, second private X source (RTMP URL + key kept on the host), approved MP4s on the host by full sha256 (Ep02 v2 has only a partial digest), where the outside observer runs, replace-vs-alongside (already answered in R-20261222-002), no paid resource planned."
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "done",
+      "task_index": 1,
+      "note": "M3 test passed at the 2026-12-23 freeze: broadcast/runsheet (format, validator, fill, digest), samples A and B validate and cover 86,400 s, tests broadcast/tests/test_runsheet.py. Catalog gained full sha256 for 7 of 8 entries (identity only, from production sheets); Ep02 v2 has no full digest on record, so the validator refuses it."
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "queued",
+      "task_index": 2,
+      "note": "Not started this freeze (M3 first, as the request orders). Due as registered, the 2026-12-25 freeze. The code can be built in the session; the 2-hour soak needs the stream host and a second X source (decision 2).",
+      "due": "2026-12-25T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "queued",
+      "task_index": 3,
+      "note": "Due with M5. Two differing sheets already exist (samples A and B); playing them needs M5.",
+      "due": "2026-12-25T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "queued",
+      "task_index": 4,
+      "note": "Due as registered. Needs Leo's answer on where the observer runs (decision 3).",
+      "due": "2026-12-26T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "queued",
+      "task_index": 5,
+      "note": "Due as registered; not started.",
+      "due": "2026-12-26T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "queued",
+      "task_index": 6,
+      "note": "Due as registered; not started. Nothing paid is planned.",
+      "due": "2026-12-28T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "queued",
+      "task_index": 7,
+      "note": "Due as registered; not started.",
+      "due": "2026-12-28T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "queued",
+      "task_index": 8,
+      "note": "Target start 2026-12-29 (ceremony), latest 2026-12-30 23:59 EST."
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "in_progress",
+      "task_index": 9,
+      "note": "Recurring. 2026-12-23: in runbook 2026-12-24 §5 and the PREREG-001 log."
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "queued",
+      "task_index": 10,
+      "note": "After M7."
+    },
+    {
+      "at": "2026-12-23T16:16:17-05:00",
+      "status": "in_progress",
+      "task_index": 2,
+      "note": "First build landed at the 2026-12-23 freeze, ahead of the due date: broadcast/playout (one persistent sender, per-segment decoders, loop with replay logging, auto-restart with outage log, fallback, digest checks before sending). Tested locally with a file sink and a forced kill. The milestone test (2-hour soak on the stream host with a forced restart) is NOT run: it needs host access and a second X source (decision 2).",
+      "due": "2026-12-25T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:16:17-05:00",
+      "status": "in_progress",
+      "task_index": 3,
+      "note": "Shown locally in tests (two sheets, same code, two logs; file sink). Still to do on the host with both logs kept in the repo.",
+      "due": "2026-12-25T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-24T16:12:57-05:00",
+      "status": "done",
+      "task_index": 5,
+      "note": "M2 test passed at the 2026-12-24 freeze, ahead of its 12-26 due date: broadcast/mapping/ maps one day's deltas (2026-12-23 and 2026-12-24) into candidate ledger events in a review queue, validated against event/claim schemas and the ledger validator (broadcast/tests/test_mapping.py, 8 tests). Nothing promoted: every candidate is pending Leo's review. Mapping config sources.json is proposed."
+    },
+    {
+      "at": "2026-12-24T17:44:30-05:00",
+      "status": "done",
+      "task_index": 6,
+      "note": "M4 test passed 2026-12-24 (build session on Leo's request R-20261224-001): broadcast/render/ renders updates, open-problems board and convergence chart as deterministic MP4s with manifests, and 'program' fills the rest of the day from approved episodes; tests/test_render.py. Rendered segments enter the catalog only as awaiting_approval."
+    },
+    {
+      "at": "2026-12-24T17:44:30-05:00",
+      "status": "in_progress",
+      "task_index": 7,
+      "note": "M6 tool built 2026-12-24 (broadcast/prep/, tests/test_prep.py pass with simulated times). Milestone test (one real timed prep under 60 minutes, Leo's start and stop) not yet run."
+    },
+    {
+      "at": "2026-12-25T10:28:30-05:00",
+      "status": "in_progress",
+      "task_index": 7,
+      "note": "First real timed prep: started 2026-12-24 18:00:01 ET (Leo's 'yes'), approved 2026-12-25 10:28:18 ET (Leo's 'approve') = 988.3 min. A3 (under 60) NOT met on this attempt: the clock ran overnight between Leo's two messages. The milestone test stays open; next attempt should start when Leo is ready to finish in one sitting. A3's definition was not changed."
+    },
+    {
+      "at": "2026-12-25T16:13:01-05:00",
+      "status": "in_progress",
+      "task_index": 2,
+      "note": "First miss (due 2026-12-25 16:05 ET): host access and a second private X source have not arrived (runbook decision). Code is built and tested locally. Second miss at the 2026-12-26 freeze makes this blocked.",
+      "due": "2026-12-26T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-25T16:13:01-05:00",
+      "status": "in_progress",
+      "task_index": 3,
+      "note": "First miss (due 2026-12-25 16:05 ET): host access and a second private X source have not arrived (runbook decision). Code is built and tested locally. Second miss at the 2026-12-26 freeze makes this blocked.",
+      "due": "2026-12-26T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-25T16:13:01-05:00",
+      "status": "in_progress",
+      "task_index": 9,
+      "note": "Recurring. 2026-12-25 freeze: runbook 2026-12-26 §5 and the PREREG-001 log (day 6)."
+    }
+  ]
+}

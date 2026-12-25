@@ -1,0 +1,67 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261219-001",
+  "received_at": "2026-12-19T20:22:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "got another drop. let's analyze it. https://x.com/danintheory/status/2134458685774876774 (follow-up 20:23: https://github.com/openai/math/blob/main/history.md#december-19-2026)",
+  "tasks": [
+    {
+      "task": "Analyze the drop (claims, Lean scope, what is and is not established)",
+      "status": "done",
+      "note": "Delivered in the studio chat at 20:35 EST: 4 papers (2,569 pp); Lean targets for BSD rank, Sha finiteness, function-field BSD, Tate (dim <= 2); symmetric-power RH and general Tate not formalized; modularity proved in the same commit but not mentioned in history.md; no CI, catalogue review status 'unchecked'; studio did not build the Lean."
+    },
+    {
+      "task": "Freeze a baseline record of openai/math at 25d68c0: paper and comparator hashes, Lean scope, dependencies",
+      "status": "done",
+      "note": "research/watch-baselines/openai-math-2026-12-19.json (payload f6510460…). Existing read-only clone re-verified clean at 25d68c0. New fact: the only CI workflow locks PR conversations; no proof-checking CI. BSD comparator declaration is weakBSD (rank only). Cost: $0; ~6 agent-min."
+    },
+    {
+      "task": "Add openai/math to the watch list, only after the CTE-001 watcher freeze (adding it earlier breaks M1's two-day test)",
+      "status": "done",
+      "note": "Added openai-math to watchlist.json after the freeze (frozen commit 01496f3; tag created but its push is blocked by the session proxy, see CTE-001 §4). Baseline run 20261220T210941Z: head 25d68c0 matches the baseline record. Blobless mirror 8.57 MB. Cost: $0; 4.4 s wall."
+    },
+    {
+      "task": "Produce Season Zero Extension 04 on the drop (cartoon house style; claimed, not verified; real people as sources only)",
+      "status": "done",
+      "note": "Extension 04 'Twenty-Five Hundred Pages' exported v1 for Leo's approval: 4:54, 29 lines, -16.6 LUFS, gate 22/29 (rest number/spelling/homophone; one split re-cut), sha256 74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425. ElevenLabs flow BCO3bU7n9haR6d9AyGFa, 8 batches, 3,872 credits. Not released."
+    }
+  ],
+  "status": "done",
+  "history": [
+    {
+      "at": "2026-12-19T20:38:45-05:00",
+      "status": "queued",
+      "note": "received"
+    },
+    {
+      "at": "2026-12-19T20:38:45-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "Delivered in the studio chat at 20:35 EST: 4 papers (2,569 pp); Lean targets for BSD rank, Sha finiteness, function-field BSD, Tate (dim <= 2); symmetric-power RH and general Tate not formalized; modularity proved in the same commit but not mentioned in history.md; no CI, catalogue review status 'unchecked'; studio did not build the Lean."
+    },
+    {
+      "at": "2026-12-20T16:10:42-05:00",
+      "status": "done",
+      "task_index": 1,
+      "note": "research/watch-baselines/openai-math-2026-12-19.json (payload f6510460…). Existing read-only clone re-verified clean at 25d68c0. New fact: the only CI workflow locks PR conversations; no proof-checking CI. BSD comparator declaration is weakBSD (rank only). Cost: $0; ~6 agent-min."
+    },
+    {
+      "at": "2026-12-20T16:10:42-05:00",
+      "status": "done",
+      "task_index": 2,
+      "note": "Added openai-math to watchlist.json after the freeze (frozen commit 01496f3; tag created but its push is blocked by the session proxy, see CTE-001 §4). Baseline run 20261220T210941Z: head 25d68c0 matches the baseline record. Blobless mirror 8.57 MB. Cost: $0; 4.4 s wall."
+    },
+    {
+      "at": "2026-12-20T16:32:12-05:00",
+      "status": "done",
+      "task_index": 3,
+      "note": "Extension 04 'Twenty-Five Hundred Pages' exported v1 for Leo's approval: 4:54, 29 lines, -16.6 LUFS, gate 22/29 (rest number/spelling/homophone; one split re-cut), sha256 74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425. ElevenLabs flow BCO3bU7n9haR6d9AyGFa, 8 batches, 3,872 credits. Not released."
+    },
+    {
+      "at": "2026-12-20T16:32:26-05:00",
+      "status": "done",
+      "task_index": null,
+      "note": "All tasks done at the 2026-12-20 freeze"
+    }
+  ]
+}

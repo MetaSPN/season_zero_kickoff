@@ -1,0 +1,97 @@
+{
+  "schema_version": "0.2",
+  "receipt_type": "watch_run",
+  "experiment": "CTE-001",
+  "run_id": "20261224T210659Z",
+  "watch_date": "2026-12-24",
+  "started_at_utc": "2026-12-24T21:06:59Z",
+  "watcher_version_sha256": "89df0e5fefcca4f9e600d587eb202335ca18dabab851d0425570d735ccf47a18",
+  "watchlist_id": "prereg-001-initial",
+  "watchlist_sha256": "c655df4e114f40a555847be506343c646502abed2e9037757be7d18ac2b2d92e",
+  "inputs_state_sha256": {
+    "emad-dot-product": "9f7448347f8df0da5aadfe9b3512856d13fb30226b0668791bca4a9c73fa549f",
+    "pequalnp-proofs": "4acf8b309ee884f3ecea21d356d6a02a1e068e1162cba036bc83a78abcda2535",
+    "season-zero-kickoff": "6567ed3424080dc845749c49ef68ce54aacf3d4806ea62f3f5cacd09e7527e9a",
+    "openai-math": "95091bd322419e218ef4477da8d832039402e3b9c3766efa3c643754c0d4a696",
+    "three-constants": "38f2c6d31404a94ed53ac7c80c72f538d4a4c5cd9dd0c87bc4b29b3320a47671"
+  },
+  "outputs_observation_sha256": {
+    "emad-dot-product": "b9fc2e04b5d5fe60cb77f02af2eee3465da0a7975547ec0fea437fabab0ff86c",
+    "pequalnp-proofs": "cae0f0ee646af06f01af95c8005ea3c647ef0f24892a67f825a5a009ce4abe8a",
+    "season-zero-kickoff": "25a039f0c85d20c8e6b2194c0d85e2958c6796035356a6dd4d8d9879c00ce3ad",
+    "openai-math": "12ab075ac10a27d0d87015563804211a935aec6e868ca9f87204ed3ee10a4d46",
+    "three-constants": "11b025499ae410c28ec48cc489a8eb12ae2cf78d866afbe23e191e169d698217"
+  },
+  "completeness": {
+    "sources": 5,
+    "observed": 5,
+    "unavailable": 0
+  },
+  "failures": [],
+  "per_source": [
+    {
+      "source_id": "emad-dot-product",
+      "status": "verified_no_change",
+      "cache": "cold",
+      "mirror_bytes_before": 0,
+      "mirror_bytes_after": 46915,
+      "research_change": false,
+      "instrumentation_change": false,
+      "new_commits": 0
+    },
+    {
+      "source_id": "pequalnp-proofs",
+      "status": "verified_no_change",
+      "cache": "cold",
+      "mirror_bytes_before": 0,
+      "mirror_bytes_after": 1209959999,
+      "research_change": false,
+      "instrumentation_change": false,
+      "new_commits": 0
+    },
+    {
+      "source_id": "season-zero-kickoff",
+      "status": "new_developments",
+      "cache": "cold",
+      "mirror_bytes_before": 0,
+      "mirror_bytes_after": 84952,
+      "research_change": true,
+      "instrumentation_change": true,
+      "new_commits": 0
+    },
+    {
+      "source_id": "openai-math",
+      "status": "verified_no_change",
+      "cache": "cold",
+      "mirror_bytes_before": 0,
+      "mirror_bytes_after": 8570887,
+      "research_change": false,
+      "instrumentation_change": false,
+      "new_commits": 0
+    },
+    {
+      "source_id": "three-constants",
+      "status": "verified_no_change",
+      "cache": "cold",
+      "mirror_bytes_before": 0,
+      "mirror_bytes_after": 30300,
+      "research_change": false,
+      "instrumentation_change": false,
+      "new_commits": 0
+    }
+  ],
+  "cost": {
+    "usd": 0.0,
+    "tokens": 0,
+    "cpu_seconds": 603.797,
+    "wall_clock_seconds": 320.186,
+    "storage_bytes": 1218693053,
+    "measured_energy_joules": null,
+    "human_minutes": null,
+    "notes": "No paid services. Machine cost not priced. Timed from start through observations, state and daily derivation; excludes only serializing this receipt and the chain head (milliseconds). Network transfer approximated by mirror growth; energy unmetered (MIS-008)."
+  },
+  "network_transfer_bytes_approx": 1218693053,
+  "parent_receipt_sha256": "b34168136792f88adaa747a5298acf5bb6f0e8652bb636bb4da6b59d4b863275",
+  "hashference_compatibility": "unverified: content-addressed and hash-chained; no Hashference spec in this repository",
+  "payload_sha256": "15d41a958f0feda66938ec8ab6c38e287ed6171db44c7b1fa13be4fe6bee4da5"
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": "0.2",
+  "watch_date": "2026-12-20",
+  "derived_from_runs": [
+    "20261220T210539Z",
+    "20261220T210941Z"
+  ],
+  "receipts": [
+    {
+      "run_id": "20261220T210539Z",
+      "receipt_sha256": "ff40132f41269a2e1475c4d49a8e2b7605fc86bc926dd3cb1c604a5ad3141a92"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "emad-dot-product",
+      "label": "Emad Mostaque, A Dot Product Is All You Need",
+      "runs": [
+        {
+          "run_id": "20261220T210539Z",
+          "status": "verified_no_change",
+          "observation_sha256": "15b3048b88b26ffc19ae8ef04807dfa5abcc5244abdfe934f1ec373ae4805d19"
+        },
+        {
+          "run_id": "20261220T210941Z",
+          "status": "verified_no_change",
+          "observation_sha256": "5e0d45fe33d923982d6f2c3a95447b94e04a0d2c6f5ac58033ecfbb9bb783ce8"
+        }
+      ],
+      "new_commits": [],
+      "ref_events": [],
+      "status": "verified_no_change",
+      "research_commits": 0,
+      "instrumentation_commits": 0
+    },
+    {
+      "source_id": "openai-math",
+      "label": "OpenAI, math (machine-generated proofs and Lean)",
+      "runs": [
+        {
+          "run_id": "20261220T210941Z",
+          "status": "baseline",
+          "observation_sha256": "45a450f6e0c76e5cd2d8554a5fccbc15e72d3787fa61dc813f5a6d7f75948a61"
+        }
+      ],
+      "new_commits": [],
+      "ref_events": [],
+      "status": "baseline",
+      "research_commits": 0,
+      "instrumentation_commits": 0
+    },
+    {
+      "source_id": "pequalnp-proofs",
+      "label": "P vs NP research watch (open-goat)",
+      "runs": [
+        {
+          "run_id": "20261220T210539Z",
+          "status": "verified_no_change",
+          "observation_sha256": "321e95d8503cf0830d664c90acafc6e34b87677a25a6760b30e3a815aba98ed2"
+        },
+        {
+          "run_id": "20261220T210941Z",
+          "status": "verified_no_change",
+          "observation_sha256": "803afb0ccc6490994378b601a63f3ef52c25a6769df95969d4dbf5905e403ef8"
+        }
+      ],
+      "new_commits": [],
+      "ref_events": [],
+      "status": "verified_no_change",
+      "research_commits": 0,
+      "instrumentation_commits": 0
+    },
+    {
+      "source_id": "season-zero-kickoff",
+      "label": "MetaSPN Season Zero (this repository)",
+      "runs": [
+        {
+          "run_id": "20261220T210539Z",
+          "status": "new_developments",
+          "observation_sha256": "1fb88f828241829d480b11a5b18e7e762a58ba78924b8387cf30d57fc7c16d12"
+        },
+        {
+          "run_id": "20261220T210941Z",
+          "status": "verified_no_change",
+          "observation_sha256": "59cdb1a4405dfe69781dd1ad33d57404ca519c636f9baec9102d20c6b951ed10"
+        }
+      ],
+      "new_commits": [],
+      "ref_events": [
+        {
+          "run_id": "20261220T210539Z",
+          "kind": "added",
+          "ref": "refs/heads/goal/request-queue",
+          "class": "research"
+        },
+        {
+          "run_id": "20261220T210539Z",
+          "kind": "moved",
+          "ref": "refs/heads/goal/m1-repo-watcher",
+          "class": "research"
+        }
+      ],
+      "status": "new_developments",
+      "research_commits": 0,
+      "instrumentation_commits": 0
+    },
+    {
+      "source_id": "three-constants",
+      "label": "Walter Henrique Alves da Silva, three-constants",
+      "runs": [
+        {
+          "run_id": "20261220T210941Z",
+          "status": "baseline",
+          "observation_sha256": "b4009ab86e4dab15da952a16dada29462bbef1dd227788b8f7eacd7964f2cc43"
+        }
+      ],
+      "new_commits": [],
+      "ref_events": [],
+      "status": "baseline",
+      "research_commits": 0,
+      "instrumentation_commits": 0
+    }
+  ],
+  "rule": "daily status is the most informative status across that date's runs (new_developments > baseline > verified_no_change > unavailable); runs are never overwritten; each run's receipt is in its own run directory (receipts list = those present when this view was derived)",
+  "payload_sha256": "aced57284c56e293b5c5d0185ac698f152f116cc4cc03e6c2b0500d3eb31051f"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "A",
+ "title": "Future Radio · programmed day (template A: observation block, then approved episodes)",
+ "observation_date": null,
+ "render": [
+  "updates",
+  "board",
+  "convergence"
+ ],
+ "rotation": [
+  "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+  "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+  "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+  "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+  "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+  "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+  "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301"
+ ],
+ "fallback": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+ "note": "observation_date null means the broadcast date's previous freeze date is passed explicitly by the caller (M6). Rotation: every approved episode, in catalog order."
+}

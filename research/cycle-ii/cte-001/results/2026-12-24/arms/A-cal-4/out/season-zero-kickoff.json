@@ -1,0 +1,22 @@
+{
+  "source_id": "season-zero-kickoff",
+  "status": "baseline",
+  "default_branch": "refs/heads/main",
+  "default_branch_tip": "d36cbd5f883b2865ee8b7b97dca5d54c01638646",
+  "observed_refs": {
+    "refs/heads/cte001-bulk": "c1bfd097075e23d11efebec733fd4e2333ea7930",
+    "refs/heads/cycle-ii/causal-compression-temporal-velocity": "a9739f3625e4e12dc54255f3cedf4695ac2505ee",
+    "refs/heads/goal/prereg-001-continuous-broadcast": "8941fd89db99c2e484f0793e74f93f1ebaa5a36a",
+    "refs/heads/main": "d36cbd5f883b2865ee8b7b97dca5d54c01638646",
+    "refs/tags/v0.1.0-season-0-genesis": "f685a72a80c2bd3e14d90b1ca6fa0d1b407601ad",
+    "refs/tags/v0.1.1-season-0-published": "99bd35bca38188cfb35e47eb6ae2e25d77c6b185"
+  },
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "classification_uncertain": false,
+  "research_change": false,
+  "instrumentation_change": false,
+  "watch_date": "2026-12-20"
+}

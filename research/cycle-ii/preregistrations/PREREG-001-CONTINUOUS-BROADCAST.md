@@ -10,6 +10,8 @@ Each item below is tagged with where it came from:
 - **[proposed]** was drafted by the studio and is **not binding until Leo accepts or changes it**. Acceptance is recorded as an event.
 - **[open]** is still needed.
 
+**Acceptance (recorded 2026-12-23):** Leo accepted the **[proposed]** items as written: "yes, I accept" (2026-12-22 20:44 ET, R-20261222-002; ledger event `evt-20261222-goal-004`). The tags below are kept as they were, as a record of where each item came from. The **[open]** items stay open, including the daily cap for paid generation, so nothing paid runs.
+
 This is a public goal and an observational experiment. It is not a promise of an outcome.
 
 ---
@@ -41,7 +43,7 @@ This is a public goal and an observational experiment. It is not a promise of an
 
 | Item | Status | Source |
 | :--- | :--- | :--- |
-| 24/7 stream host | Leo's VPS ran a 24/7 X stream loop for more than 24 hours in November 2026. A reset to make the whole box Future Radio's was decided on 2026-11-17. Current state not checked | Leo (studio record, Nov 2026) |
+| 24/7 stream host | **Continuity is already demonstrated in loop form.** The 'Future Radio Warmup' loop has run on X since 2026-11-24 21:11 ET; its elapsed counter read 599:31:22 on 2026-12-19 (an elapsed counter, not verified uptime). It is the do-nothing control (evidence/warmup-loop-*). The goal's new content is therefore programmability, fresh observation and approved programming, not continuity | Leo, 2026-12-19 20:44 EST; platform export |
 | Digest engine | `python3 -m broadcast.newsroom.cli digest` builds a deterministic daily digest from input deltas (`broadcast/inputs/`) | This repository |
 | Episode production | The studio cartoon pipeline renders finished episodes. Today's *The Asymmetry* (6:49) took about 6,000 voice credits and several hours of agent time | Studio production sheet |
 | Repository watcher | **Does not exist** | — |
@@ -121,10 +123,10 @@ Andrew Sutherland's page for Levent Alpöge's further theorems is a web page, no
 | M2 | Mapping: deltas become candidate ledger events (and claim or relationship proposals) in a review queue. Nothing enters the ledger unreviewed | One day's deltas mapped and validated | 6 |
 | M3 | Run-sheet format: a JSON file defining the day's segments, order, durations and sources; validator included | A run sheet validates and covers 24 h | 4 |
 | M4 | Segment renderers: watched-researcher updates; open-problems board (Q-001 … Q-006); convergence chart (§6); fill and loop programming from existing approved episodes | Each renderer produces a segment from the sample run sheet | 10 |
-| M5 | Playout: 24-hour continuous output from a run sheet on the stream host, with auto-restart and an outage log | A 2-hour soak test with a forced restart | 6 |
+| M5 | Playout: 24-hour continuous output from a run sheet on the stream host, with auto-restart and an outage log | A 2-hour soak test with a forced restart | ~~6~~ 4 (re-estimated 2026-12-20 as `v_learn` −2 h: continuous output already runs as a loop, so the remaining work is run-sheet switching, auto-restart and the outage log) |
 | M6 | One-command prep the day before, timed | One timed prep under 60 minutes | 3 |
 | M7 | Acceptance run: A1–A6 | Goal met | — |
-| | | **`L_0`** | **33** |
+| | | **`L_0`** | **33** (re-estimated total for M1–M6: 31) |
 
 Reporting: once a day while the goal is open, from 2026-12-20, give:
 - `L_t`, `v_move` and `v_learn`;

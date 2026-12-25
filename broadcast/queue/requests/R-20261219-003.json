@@ -1,0 +1,79 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261219-003",
+  "received_at": "2026-12-19T20:44:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "we've got a dumb livestream that has run for the last 3 weeks as a baseline measure. so we can compare each day to a level of doing nothing but running the same loop for 3 weeks. [screenshot: 'Future Radio Warmup', Live Now, started 11/24/26 9:11 PM, counter 599:31:22]",
+  "tasks": [
+    {
+      "task": "Archive Leo's screenshot (uploads/d985b630-image.png) with its sha256 as evidence, and record the warmup loop as PREREG-001's do-nothing control: started 2026-11-24 21:11 ET; counter 599:31:22 at about 2026-12-19 20:43 ET (consistent with continuous elapsed time; an elapsed counter is not verified uptime)",
+      "status": "done",
+      "note": "Screenshot and Leo's platform export (received 20:47 EST) archived with sha256 in research/cycle-ii/preregistrations/evidence/. Export: broadcast 2gqMZkbRzBBkgQ, 'Future Radio Warmup', status Running, date Wed Nov 25 2026 (platform date; 9:11 PM ET Nov 24 is Nov 25 UTC). Lifetime totals: 104 views (all live), 54 viewers, 46 minutes watched, peak 2 live viewers at minute 24. Devices: Android 50, Web 40, iOS 14 views. 10 countries, US 65. The concurrent-viewer timeline covers only the first 49.1 h (nonzero at minutes 24, 25, 618, 1063; 5 viewer-minutes); the 48-hour series has 2 rows. No per-day breakdown and no outage log in the export."
+    },
+    {
+      "task": "Revise PREREG-001's starting position: continuity is already demonstrated in loop form, so the goal's new content is programmability, fresh observation and approved programming. Re-estimate M5 (playout) as a v_learn item, not progress",
+      "status": "done",
+      "note": "PREREG-001 §3 now records continuity as demonstrated in loop form; M5 re-estimated 6 -> 4 h, logged as v_learn (-2 h), not progress."
+    },
+    {
+      "task": "Preregister the daily comparison before the first programmed day: loop baseline vs each programmed day on audience (views, unique viewers, average concurrent, watch time, where the platform reports them), cost (host dollars/day, credits, machine time), human minutes, and freshness; same platform, same hours",
+      "status": "done",
+      "note": "Registered: research/cycle-ii/preregistrations/PREREG-001-AUDIENCE-COMPARISON.md, before any programmed day."
+    },
+    {
+      "task": "Get the loop's per-day metrics for 2026-11-24 to the switchover from the platform's analytics (needs Leo: export or access), plus any outage or restart log",
+      "status": "blocked",
+      "note": "Partly met: lifetime totals and the first 49 h arrived; per-day figures for days 3-25 and any restart/outage log are not in the platform export. Options: (a) daily snapshots of the lifetime totals from now on, differencing day to day; (b) another export or API. The comparison can still use loop lifetime averages: about 4.2 views/day and 1.8 watch-minutes/day over 24.98 days."
+    }
+  ],
+  "status": "blocked",
+  "history": [
+    {
+      "at": "2026-12-19T20:44:31-05:00",
+      "status": "queued",
+      "note": "received"
+    },
+    {
+      "at": "2026-12-19T20:47:57-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "Screenshot and Leo's platform export (received 20:47 EST) archived with sha256 in research/cycle-ii/preregistrations/evidence/. Export: broadcast 2gqMZkbRzBBkgQ, 'Future Radio Warmup', status Running, date Wed Nov 25 2026 (platform date; 9:11 PM ET Nov 24 is Nov 25 UTC). Lifetime totals: 104 views (all live), 54 viewers, 46 minutes watched, peak 2 live viewers at minute 24. Devices: Android 50, Web 40, iOS 14 views. 10 countries, US 65. The concurrent-viewer timeline covers only the first 49.1 h (nonzero at minutes 24, 25, 618, 1063; 5 viewer-minutes); the 48-hour series has 2 rows. No per-day breakdown and no outage log in the export."
+    },
+    {
+      "at": "2026-12-19T20:47:57-05:00",
+      "status": "blocked",
+      "task_index": 3,
+      "note": "Partly met: lifetime totals and the first 49 h arrived; per-day figures for days 3-25 and any restart/outage log are not in the platform export. Options: (a) daily snapshots of the lifetime totals from now on, differencing day to day; (b) another export or API. The comparison can still use loop lifetime averages: about 4.2 views/day and 1.8 watch-minutes/day over 24.98 days."
+    },
+    {
+      "at": "2026-12-19T20:49:38-05:00",
+      "status": "in_progress",
+      "task_index": 2,
+      "note": "Second comparison set received 20:49 EST: Leo's 10 earlier streams (archived as evidence/past-streams-2026-12-19.csv). Normalize per stream-hour before comparing: minutes watched/hr, views/hr, minutes per viewer. The loop runs 0.08 watch-min/hr and 0.17 views/hr; earlier attended streams ran about 1.5-47 watch-min/hr and 1.4-125 views/hr; the Nov 22 'Now with STYLE' test is an outlier (1.5K min, 75 min per viewer; possibly Leo or a few long viewers). Finalize the preregistered comparison at the freeze."
+    },
+    {
+      "at": "2026-12-19T20:50:49-05:00",
+      "status": "in_progress",
+      "task_index": 2,
+      "note": "Leo (20:50 EST): the Nov 22 'Now with STYLE' outlier is mostly his own viewing of the test; nothing else about it felt real. Exclude it from audience baselines as self-viewing, keeping the row. Attended range without it: about 1.5-47 watch-min/hr and 1.4-125 views/hr. Rule for programmed days: report owner viewing separately where it can be identified."
+    },
+    {
+      "at": "2026-12-20T16:10:42-05:00",
+      "status": "done",
+      "task_index": 1,
+      "note": "PREREG-001 §3 now records continuity as demonstrated in loop form; M5 re-estimated 6 -> 4 h, logged as v_learn (-2 h), not progress."
+    },
+    {
+      "at": "2026-12-20T16:10:42-05:00",
+      "status": "done",
+      "task_index": 2,
+      "note": "Registered: research/cycle-ii/preregistrations/PREREG-001-AUDIENCE-COMPARISON.md, before any programmed day."
+    },
+    {
+      "at": "2026-12-20T16:32:26-05:00",
+      "status": "blocked",
+      "task_index": null,
+      "note": "Tasks 0-2 done; task 3 (per-day loop data) blocked on platform export; daily snapshots start now"
+    }
+  ]
+}
