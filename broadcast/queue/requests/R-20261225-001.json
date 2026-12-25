@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261225-001",
+  "received_at": "2026-12-25T10:28:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "approve and yes",
+  "tasks": [
+    {
+      "task": "Approve the prep for 2026-12-25 (sheet RS-20261225-A and its three rendered segments) and stop the prep clock",
+      "status": "done",
+      "note": "Approved 10:28:18 ET; sheet validates with approval required; 3 rendered segments moved to the approved catalog; prep 988.3 min (A3 not met)."
+    },
+    {
+      "task": "Re-run CTE-001 arm C sequentially on a quiet machine, as extra runs; today's runs are kept",
+      "status": "queued"
+    }
+  ],
+  "status": "queued",
+  "history": [
+    {
+      "at": "2026-12-25T10:28:30-05:00",
+      "status": "queued",
+      "note": "received"
+    },
+    {
+      "at": "2026-12-25T10:28:33-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "Approved 10:28:18 ET; sheet validates with approval required; 3 rendered segments moved to the approved catalog; prep 988.3 min (A3 not met)."
+    }
+  ]
+}

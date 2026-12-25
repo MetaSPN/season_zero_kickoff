@@ -17,8 +17,8 @@
     },
     {
       "task": "Run build sessions now (decision 5): M4 renderers and M6 timed prep, from R-20261222-001",
-      "status": "in_progress",
-      "note": "Build session started 17:20 ET: M4 renderers built, test passed; M6 prep tool built, code tests pass; M6's milestone test needs one real timed prep by Leo."
+      "status": "done",
+      "note": "Build session 2026-12-24: M4 done (test passed); M6 built; its first real timed prep took 988.3 min (A3 not met), so M6's milestone stays open."
     },
     {
       "task": "Run CTE-001 arms A and B as registered (decision 7)",
@@ -73,6 +73,12 @@
       "status": "done",
       "task_index": 3,
       "note": "Done 18:25 ET. A, B, C x 5 runs x 2 fixtures; results in research/cycle-ii/cte-001/results/2026-12-24/RESULTS.md. B perfect 10/10; A 1/4 statuses (designed handicap); C correct on every observed item but pequalnp unavailable in all 10 runs (fetch timeout under concurrent load). Agent tokens about 1.4M reported in total across the 20 agent runs; $ not observable."
+    },
+    {
+      "at": "2026-12-25T10:28:30-05:00",
+      "status": "done",
+      "task_index": 2,
+      "note": "Build session 2026-12-24: M4 done (test passed); M6 built; its first real timed prep took 988.3 min (A3 not met), so M6's milestone stays open."
     }
   ]
 }

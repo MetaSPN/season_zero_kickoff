@@ -9,8 +9,14 @@
  "fallback": {
   "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a"
  },
- "approval": null,
- "prep": null,
+ "approval": {
+  "by": "Leo Guinan",
+  "at": "2026-12-25T10:28:18-05:00"
+ },
+ "prep": {
+  "started_at": "2026-12-24T18:00:01-05:00",
+  "stopped_at": "2026-12-25T10:28:18-05:00"
+ },
  "rendered": [
   {
    "kind": "updates",

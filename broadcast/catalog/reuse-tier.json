@@ -63,9 +63,7 @@
    "sha256_prefix": "0033757a",
    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
    "sha256_source": "R-20261220-001 task note"
-  }
- ],
- "awaiting_approval": [
+  },
   {
    "title": "Rendered updates segment, 2026-12-24",
    "tier": "observation",
@@ -74,7 +72,8 @@
    "sha256": "948ab04a209216afad25b2d0b6bccd99f120ec4e205d5223e1ce9c6f92a960ec",
    "sha256_source": "broadcast/render/out/2026-12-24/updates-2026-12-24.mp4 (manifest updates-2026-12-24.json)",
    "made": "m4-0.1, broadcast.render.updates",
-   "released": false
+   "released": false,
+   "approved_by": "Leo Guinan, 2026-12-25T10:28:18-05:00 (prep for 2026-12-25)"
   },
   {
    "title": "Rendered board segment, 2026-12-24",
@@ -84,7 +83,8 @@
    "sha256": "0ff7c0fbb06d6ee012937f44d6f1aa297bf7af2013b169c61b7379be97668c6a",
    "sha256_source": "broadcast/render/out/2026-12-24/board-2026-12-24.mp4 (manifest board-2026-12-24.json)",
    "made": "m4-0.1, broadcast.render.board",
-   "released": false
+   "released": false,
+   "approved_by": "Leo Guinan, 2026-12-25T10:28:18-05:00 (prep for 2026-12-25)"
   },
   {
    "title": "Rendered convergence segment, 2026-12-24",
@@ -94,10 +94,12 @@
    "sha256": "a09c141598edb3f660d0c52848c5fb36312c7e988fd0ac7c622ab29890b4da20",
    "sha256_source": "broadcast/render/out/2026-12-24/convergence-2026-12-24.mp4 (manifest convergence-2026-12-24.json)",
    "made": "m4-0.1, broadcast.render.convergence",
-   "released": false
+   "released": false,
+   "approved_by": "Leo Guinan, 2026-12-25T10:28:18-05:00 (prep for 2026-12-25)"
   }
  ],
- "approved_total_s": 3271,
+ "awaiting_approval": [],
+ "approved_total_s": 3358,
  "digests_note": "Full sha256 added at the 2026-12-23 freeze for the run-sheet validator (M3), copied from the production sheets and request notes named in sha256_source. Identity only: no approval changed. Not re-hashed against the files this freeze (the MP4s are not in this session).",
  "superseded": [
   {
