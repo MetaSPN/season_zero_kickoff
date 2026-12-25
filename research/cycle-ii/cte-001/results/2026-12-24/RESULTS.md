@@ -54,3 +54,23 @@ The exact per-run figures are in `runs.json`. That file is authoritative over th
 - **Savings, C − B:** tokens: C saves about 76k agent tokens per run (C uses 0). Wall time: no saving under these conditions (C was slower). USD: unknown for B (agent pricing is not observable here); $0 for C. Since C scores lower on accuracy, this is a **trade-off, not a win** (§7).
 - **Break-even:** not stated. The per-run saving against B is unknown in USD and negative in wall time, and the acquisition cost is in `broadcast/watch/acquisition/`.
 - **Scope:** this capability, these fixtures, these agents, this machine and load only.
+
+## Second set: arm C alone, sequential (2026-12-25, extra runs approved by Leo, R-20261225-001)
+
+Arm C was run one fixture at a time on a quiet machine: calibration first, then G1, with no agents running. The frozen worktree and fixtures were the same as on 2026-12-24. These are **extra** runs. The 2026-12-24 runs above are kept and still count.
+
+| Fixture | Run | Cache | Statuses (of 4) | Items | Attributes | Perfect | Wall s | Note |
+|---|---|---|---|---|---|---|---|---|
+| calibration | 0 | cold | 4 | 10/10 | 20/20 | yes | 838.3 | pequalnp fetched within the 900 s limit |
+| calibration | 1–4 | warm | 4 | 10/10 | 20/20 | yes | 1.27–1.32 | |
+| G1 | 0 | cold | 3 | 11/11 | 25/25 | no | 900.6 | pequalnp fetch hit the 900 s timeout |
+| G1 | 1 | warm (cache incomplete) | 3 | 11/11 | 25/25 | no | 900.5 | timed out again, but the fetched objects stayed in the mirror |
+| G1 | 2–4 | warm | 4 | 11/11 | 25/25 | yes | 0.37–0.39 | |
+
+**Reading.**
+- On a quiet machine, the frozen watcher is perfect on both fixtures once its mirror is complete. It is then about 400 to 1,500 times faster in wall time than arm B's median, at zero agent tokens and $0.
+- A cold mirror of pequalnp-proofs (1.2 GB, about 90k commits) takes about 840–900 s here, so the watcher's 900 s fetch limit sits right at the edge. Whether a cold run succeeds is a coin toss on this machine: it succeeded once in three cold attempts across both sets. A timed-out source is reported unavailable, never guessed.
+- **So, against B, per §7:**
+  - **Warm:** C matches B's accuracy (perfect) and saves about 76k tokens and minutes of wall time per run. That is a saving in every measured resource.
+  - **Cold:** C can lose a source to the timeout. That is a trade-off, not a win.
+- **Improvement candidates** (measured against the frozen version, never in place of it, §4): a longer or adaptive fetch timeout, and a `ls-remote` pre-check that skips the fetch when no ref moved (what every B run did).

@@ -12,7 +12,8 @@
     },
     {
       "task": "Re-run CTE-001 arm C sequentially on a quiet machine, as extra runs; today's runs are kept",
-      "status": "queued"
+      "status": "done",
+      "note": "Sequential arm C, 10 extra runs (2026-12-25 10:28-11:35 ET): calibration 5/5 perfect (cold 838 s, warm ~1.3 s); G1 runs 0-1 lost pequalnp to the 900 s timeout, runs 2-4 perfect (~0.4 s). Results appended to research/cycle-ii/cte-001/results/2026-12-24/."
     }
   ],
   "status": "queued",
@@ -27,6 +28,12 @@
       "status": "done",
       "task_index": 0,
       "note": "Approved 10:28:18 ET; sheet validates with approval required; 3 rendered segments moved to the approved catalog; prep 988.3 min (A3 not met)."
+    },
+    {
+      "at": "2026-12-25T11:20:14-05:00",
+      "status": "done",
+      "task_index": 1,
+      "note": "Sequential arm C, 10 extra runs (2026-12-25 10:28-11:35 ET): calibration 5/5 perfect (cold 838 s, warm ~1.3 s); G1 runs 0-1 lost pequalnp to the 900 s timeout, runs 2-4 perfect (~0.4 s). Results appended to research/cycle-ii/cte-001/results/2026-12-24/."
     }
   ]
 }

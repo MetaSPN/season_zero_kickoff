@@ -24,7 +24,8 @@
     "change_flags_correct": 3,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "A",
@@ -48,7 +49,8 @@
     "change_flags_correct": 3,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "A",
@@ -72,7 +74,8 @@
     "change_flags_correct": 3,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "A",
@@ -96,7 +99,8 @@
     "change_flags_correct": 3,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "A",
@@ -120,7 +124,8 @@
     "change_flags_correct": 3,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "A",
@@ -144,7 +149,8 @@
     "change_flags_correct": 3,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "A",
@@ -168,7 +174,8 @@
     "change_flags_correct": 3,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "A",
@@ -192,7 +199,8 @@
     "change_flags_correct": 3,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "A",
@@ -216,7 +224,8 @@
     "change_flags_correct": 3,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "A",
@@ -240,7 +249,8 @@
     "change_flags_correct": 3,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "B",
@@ -264,7 +274,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": true
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "B",
@@ -288,7 +299,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": true
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "B",
@@ -312,7 +324,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": true
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "B",
@@ -336,7 +349,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": true
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "B",
@@ -360,7 +374,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": true
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "B",
@@ -384,7 +399,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": true
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "B",
@@ -408,7 +424,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": true
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "B",
@@ -432,7 +449,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": true
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "B",
@@ -456,7 +474,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": true
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "B",
@@ -480,7 +499,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": true
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "C",
@@ -516,7 +536,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "C",
@@ -552,7 +573,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "C",
@@ -588,7 +610,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "C",
@@ -624,7 +647,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "C",
@@ -660,7 +684,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "C",
@@ -696,7 +721,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "C",
@@ -732,7 +758,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "C",
@@ -768,7 +795,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "C",
@@ -804,7 +832,8 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": false
-   }
+   },
+   "set": "concurrent-2026-12-24"
   },
   {
    "arm": "C",
@@ -840,6 +869,337 @@
     "change_flags_correct": 6,
     "change_flags_checked": 6,
     "perfect": false
+   },
+   "set": "concurrent-2026-12-24"
+  },
+  {
+   "arm": "C",
+   "fixture": "cal",
+   "run": 0,
+   "set": "sequential-2026-12-25",
+   "cache_label": "cold",
+   "wall_s_self_timed": 838.335,
+   "cpu_s": 1169.977,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/cal/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "cal",
+   "run": 1,
+   "set": "sequential-2026-12-25",
+   "cache_label": "warm",
+   "wall_s_self_timed": 1.317,
+   "cpu_s": 1.346,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/cal/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "cal",
+   "run": 2,
+   "set": "sequential-2026-12-25",
+   "cache_label": "warm",
+   "wall_s_self_timed": 1.269,
+   "cpu_s": 1.304,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/cal/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "cal",
+   "run": 3,
+   "set": "sequential-2026-12-25",
+   "cache_label": "warm",
+   "wall_s_self_timed": 1.306,
+   "cpu_s": 1.34,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/cal/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "cal",
+   "run": 4,
+   "set": "sequential-2026-12-25",
+   "cache_label": "warm",
+   "wall_s_self_timed": 1.315,
+   "cpu_s": 1.344,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/cal/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 10,
+    "set_items_true_positive": 10,
+    "set_items_reported": 10,
+    "attributes_correct": 20,
+    "attributes_checked": 20,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "g1",
+   "run": 0,
+   "set": "sequential-2026-12-25",
+   "cache_label": "cold",
+   "wall_s_self_timed": 900.567,
+   "cpu_s": 1.408,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "pequalnp-proofs",
+     "stage": "fetch",
+     "error": "TimeoutExpired: Command '['git', '-c', 'protocol.file.allow=always', 'fetch', '-q', '--prune', '--filter=blob:none', 'origin']' timed out after 900 seconds"
+    },
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/g1/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 3,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "g1",
+   "run": 1,
+   "set": "sequential-2026-12-25",
+   "cache_label": "warm",
+   "wall_s_self_timed": 900.473,
+   "cpu_s": 1.265,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "pequalnp-proofs",
+     "stage": "fetch",
+     "error": "TimeoutExpired: Command '['git', '-c', 'protocol.file.allow=always', 'fetch', '-q', '--prune', '--filter=blob:none', 'origin']' timed out after 900 seconds"
+    },
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/g1/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 3,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": false
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "g1",
+   "run": 2,
+   "set": "sequential-2026-12-25",
+   "cache_label": "warm",
+   "wall_s_self_timed": 0.366,
+   "cpu_s": 0.218,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/g1/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "g1",
+   "run": 3,
+   "set": "sequential-2026-12-25",
+   "cache_label": "warm",
+   "wall_s_self_timed": 0.385,
+   "cpu_s": 0.225,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/g1/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
+   }
+  },
+  {
+   "arm": "C",
+   "fixture": "g1",
+   "run": 4,
+   "set": "sequential-2026-12-25",
+   "cache_label": "warm",
+   "wall_s_self_timed": 0.391,
+   "cpu_s": 0.228,
+   "agent_tokens_reported": 0,
+   "human_minutes": 0,
+   "usd": 0.0,
+   "failures": [
+    {
+     "source_id": "cte001-unreachable",
+     "stage": "fetch",
+     "error": "GitError: git fetch -q failed: fatal: '/tmp/cte/g1/remotes/does-not-exist.git' does not appear to be a git repository\nfatal: Could not read from remote repository.\n\nPlease make sure you have the correct access rights\nand the repository exists."
+    }
+   ],
+   "summary": {
+    "sources": 4,
+    "status_correct": 4,
+    "set_items_expected": 11,
+    "set_items_true_positive": 11,
+    "set_items_reported": 11,
+    "attributes_correct": 25,
+    "attributes_checked": 25,
+    "uncertainty_flags_correct": 4,
+    "change_flags_correct": 6,
+    "change_flags_checked": 6,
+    "perfect": true
    }
   }
  ]
