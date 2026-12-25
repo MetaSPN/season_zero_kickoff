@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261225-003",
+  "received_at": "2026-12-25T18:17:02-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "approve",
+  "tasks": [
+    {
+      "task": "Approve the prep for 2026-12-26 (sheet RS-20261226-A and its three rendered segments) and stop the prep clock",
+      "status": "done",
+      "note": "Approved 18:17:02 ET; RS-20261226-A validates with approval required (86,400 s covered); 3 rendered segments moved to the approved catalog; prep 1.5 min, A3 met."
+    }
+  ],
+  "status": "done",
+  "history": [
+    {
+      "at": "2026-12-25T18:17:02-05:00",
+      "status": "queued",
+      "note": "received"
+    },
+    {
+      "at": "2026-12-25T18:17:09-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "Approved 18:17:02 ET; RS-20261226-A validates with approval required (86,400 s covered); 3 rendered segments moved to the approved catalog; prep 1.5 min, A3 met."
+    },
+    {
+      "at": "2026-12-25T18:17:09-05:00",
+      "status": "done",
+      "task_index": null,
+      "note": "done"
+    }
+  ]
+}

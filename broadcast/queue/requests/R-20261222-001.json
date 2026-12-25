@@ -53,8 +53,8 @@
     },
     {
       "task": "M6 (est. 3 h, due 2026-12-28 freeze): one-command prep, with Leo's start and stop times actually recorded. Test: one timed prep under 60 minutes",
-      "status": "in_progress",
-      "note": "First real timed prep: started 2026-12-24 18:00:01 ET (Leo's 'yes'), approved 2026-12-25 10:28:18 ET (Leo's 'approve') = 988.3 min. A3 (under 60) NOT met on this attempt: the clock ran overnight between Leo's two messages. The milestone test stays open; next attempt should start when Leo is ready to finish in one sitting. A3's definition was not changed.",
+      "status": "done",
+      "note": "M6 milestone test passed 2026-12-25: prep for 2026-12-26 started 18:15:30 ET (Leo's 'start prep') and approved 18:17:02 ET (Leo's 'approve') = 1.5 min, under 60 (A3). Times are when the session received his messages, so the true interval may differ by seconds. First attempt (988.3 min, 12-25) kept on record.",
       "due": "2026-12-28T16:05:00-05:00"
     },
     {
@@ -215,6 +215,12 @@
       "status": "in_progress",
       "task_index": 9,
       "note": "Recurring. 2026-12-25 freeze: runbook 2026-12-26 §5 and the PREREG-001 log (day 6)."
+    },
+    {
+      "at": "2026-12-25T18:17:09-05:00",
+      "status": "done",
+      "task_index": 7,
+      "note": "M6 milestone test passed 2026-12-25: prep for 2026-12-26 started 18:15:30 ET (Leo's 'start prep') and approved 18:17:02 ET (Leo's 'approve') = 1.5 min, under 60 (A3). Times are when the session received his messages, so the true interval may differ by seconds. First attempt (988.3 min, 12-25) kept on record."
     }
   ]
 }

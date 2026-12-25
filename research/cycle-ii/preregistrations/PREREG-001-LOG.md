@@ -360,3 +360,11 @@ The only research activity observed is again the station's own. M2 mapped the da
 - Leo: 0 minutes during the freeze; the 12-25 prep clock read 988.3 min.
 - Agent time: about 20 min.
 - Tokens: not observable (null) for this freeze; CTE-001 runs on 12-24 reported about 1.4 M in total.
+
+### 2026-12-25, 18:17 EST: M6 passed
+
+**Distance.** `L_t` = **4 h** (was 7 h). `v_move` = **3 h**: M6's test passed. Prep for 2026-12-26 started 18:15:30 EST on Leo's "start prep" and was approved 18:17:02 EST on his "approve": **1.5 min, under A3's 60**. Both times are when the session received his messages, so the true interval may differ by seconds. `v_learn` = 0. The first attempt (988.3 min) stays on record. Remaining: M5's 2-hour soak on the host. Slack ≈ 125.7 − 4 ≈ 121.7 h (125.7 h to the latest start at 18:17 EST).
+
+**What happened in the prep.** The first render's updates segment showed all five sources as unknown, because the renderer shows only reviewed ledger events and 12-25's candidates were unreviewed. Leo chose "accept all, re-render": the 5 candidates were accepted in his name and promoted, the 3 stale awaiting-approval entries from the first render were removed from the catalog, and the block was re-rendered with the same start time. Both starts are in `broadcast/prep/2026-12-26/prep.json`. Sheet `RS-20261226-A` validates with approval required.
+
+**Receipt costs.** $0; 0 credits; two renders, a few seconds of machine time each; Leo 1.5 min on the clock.

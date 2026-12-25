@@ -13,14 +13,21 @@
       "sheet_id": "RS-20261226-A",
       "sheet_sha256": "99f5631615616f2ae4f5f7f871cea2de3714d938ce4d310f5db03b8ad5d94139",
       "proposed": 3
+    },
+    {
+      "step": "approve",
+      "at": "2026-12-25T18:17:02-05:00",
+      "by": "Leo Guinan",
+      "sheet_sha256": "395f8858eb93a6e5820a8ab7fc8ff3fdb99f0907433841e294f4c8fab47bb8ed",
+      "minutes": 1.5
     }
   ],
   "broadcast_date": "2026-12-26",
   "observation_date": "2026-12-25",
   "sheet": "RS-20261226-A.json",
   "started_at": "2026-12-25T18:15:30-05:00",
-  "approved_at": null,
-  "by": null,
-  "minutes": null,
-  "a3_under_60": null
+  "approved_at": "2026-12-25T18:17:02-05:00",
+  "by": "Leo Guinan",
+  "minutes": 1.5,
+  "a3_under_60": true
 }

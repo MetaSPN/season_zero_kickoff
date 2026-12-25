@@ -7,11 +7,11 @@
   "tasks": [
     {
       "task": "M6 retry (runbook 2026-12-26 decision 3): start the timed prep for 2026-12-26 from the 2026-12-25 observations; Leo's 'approve' stops the clock",
-      "status": "in_progress",
-      "note": "Prep started 18:15:30 ET (time Leo's message was received). First render showed all sources 'unknown' (12-25 candidates unreviewed); Leo chose 'accept all, re-render' at 18:16 ET: 5 candidates accepted in his name and promoted, stale awaiting entries removed, re-rendered with the same start time (history shows both starts). Waiting for Leo's 'approve'."
+      "status": "done",
+      "note": "Prep for 2026-12-26: started 18:15:30 ET, approved 18:17:02 ET (R-20261225-003) = 1.5 min. A3 (under 60) met."
     }
   ],
-  "status": "queued",
+  "status": "done",
   "history": [
     {
       "at": "2026-12-25T18:15:35-05:00",
@@ -23,6 +23,18 @@
       "status": "in_progress",
       "task_index": 0,
       "note": "Prep started 18:15:30 ET (time Leo's message was received). First render showed all sources 'unknown' (12-25 candidates unreviewed); Leo chose 'accept all, re-render' at 18:16 ET: 5 candidates accepted in his name and promoted, stale awaiting entries removed, re-rendered with the same start time (history shows both starts). Waiting for Leo's 'approve'."
+    },
+    {
+      "at": "2026-12-25T18:17:09-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "Prep for 2026-12-26: started 18:15:30 ET, approved 18:17:02 ET (R-20261225-003) = 1.5 min. A3 (under 60) met."
+    },
+    {
+      "at": "2026-12-25T18:17:09-05:00",
+      "status": "done",
+      "task_index": null,
+      "note": "done"
     }
   ]
 }
