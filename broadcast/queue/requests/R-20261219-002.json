@@ -13,7 +13,7 @@
     {
       "task": "At each daily freeze: process all queued requests in one batch and write the daily runbook for Leo's approval",
       "status": "in_progress",
-      "note": "Freeze 2026-12-25 ran as the daily scheduled task (16:05 ET); runbook broadcast/runbook/2026-12-26.md. Recurring."
+      "note": "Recurring. 2026-12-26 freeze ran unattended; runbook 2026-12-27."
     }
   ],
   "status": "in_progress",
@@ -70,6 +70,12 @@
       "status": "in_progress",
       "task_index": 1,
       "note": "Freeze 2026-12-25 ran as the daily scheduled task (16:05 ET); runbook broadcast/runbook/2026-12-26.md. Recurring."
+    },
+    {
+      "at": "2026-12-26T16:10:11-05:00",
+      "status": "in_progress",
+      "task_index": 1,
+      "note": "Recurring. 2026-12-26 freeze ran unattended; runbook 2026-12-27."
     }
   ]
 }

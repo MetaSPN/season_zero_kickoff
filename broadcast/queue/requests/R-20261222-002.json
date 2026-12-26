@@ -17,8 +17,8 @@
     },
     {
       "task": "Programmes as separate streams (part of M5): each stream is its own broadcast with its own title and run sheet, and its programme loops until Leo swaps it. Every pass after the first is logged as deliberate replay. Log the stream, run-sheet digest and pass number",
-      "status": "in_progress",
-      "note": "First miss (due 2026-12-25 16:05 ET): host access and a second private X source have not arrived (runbook decision). Code is built and tested locally. Second miss at the 2026-12-26 freeze makes this blocked.",
+      "status": "blocked",
+      "note": "Second miss (due 2026-12-26 16:05 ET; first miss 2026-12-25): host access and a second private X source have still not arrived. Blocked under the window rule; goes to Leo as a decision (runbook 2026-12-27, decision 1). Code built and tested locally.",
       "due": "2026-12-26T16:05:00-05:00",
       "missed_due": [
         "2026-12-25T16:05:00-05:00"
@@ -131,6 +131,12 @@
       "task_index": 2,
       "note": "First miss (due 2026-12-25 16:05 ET): host access and a second private X source have not arrived (runbook decision). Code is built and tested locally. Second miss at the 2026-12-26 freeze makes this blocked.",
       "due": "2026-12-26T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-26T16:10:11-05:00",
+      "status": "blocked",
+      "task_index": 2,
+      "note": "Second miss (due 2026-12-26 16:05 ET; first miss 2026-12-25): host access and a second private X source have still not arrived. Blocked under the window rule; goes to Leo as a decision (runbook 2026-12-27, decision 1). Code built and tested locally."
     }
   ]
 }

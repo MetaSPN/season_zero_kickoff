@@ -368,3 +368,48 @@ The only research activity observed is again the station's own. M2 mapped the da
 **What happened in the prep.** The first render's updates segment showed all five sources as unknown, because the renderer shows only reviewed ledger events and 12-25's candidates were unreviewed. Leo chose "accept all, re-render": the 5 candidates were accepted in his name and promoted, the 3 stale awaiting-approval entries from the first render were removed from the catalog, and the block was re-rendered with the same start time. Both starts are in `broadcast/prep/2026-12-26/prep.json`. Sheet `RS-20261226-A` validates with approval required.
 
 **Receipt costs.** $0; 0 credits; two renders, a few seconds of machine time each; Leo 1.5 min on the clock.
+
+### 2026-12-26, day 7 (production freeze, 16:05 EST; unattended, as the daily scheduled task)
+
+**Distance.** `L_t` = **4 h** (unchanged since the 12-25 18:17 entry).
+- `v_move` = **0 h**. No milestone test passed since the last entry.
+- `v_learn` = **0 h**. No re-estimates.
+- Remaining: M5 4 h, all of it the 2-hour soak on the host with a forced restart (code built and tested locally). A2 on the host and per-stream logging ride with it.
+
+**Calendar.** 103.7 h to the latest start (2026-12-30 23:59 EST), measured at 16:18 EST. **Slack ≈ 99.7 h** if the remaining 4 estimated work hours were done back to back. Work hours are not the constraint. The binding constraint is one input from Leo: host access with a second private X source. Under the window rule the three host tasks are now **blocked** (second miss), so they leave the freeze's carry list and sit with Leo as runbook decision 1. The go/no-go on 2026-12-29 needs the soak, the second-source check (due 12-28) and the outside observer; if the host is not available by about the evening of 12-28, the ceremony moves. The acceptance run's own 24 h is critical-path time on top.
+
+**Observation.** One run, `20261226T211001Z`, completeness 5/5, none unavailable. Receipt sha256 `81b9bf83a7d8784d71c101f47077fe56a91bacb5f3b1d37c8d27644957d65c83`; daily view payload sha256 `8e2b6d9a576b3a115524086c97bb51a3a2a3dab5264f0cd55dd8948c3933d82d`. **Cold cache:** a fresh session, so all five mirrors were cloned from scratch. The watcher is unchanged at the frozen `01496f3`.
+
+**Per-source developments (2026-12-26).**
+
+| Source | Research | Instrumentation |
+| :-- | :-- | :-- |
+| emad-dot-product | none | none |
+| pequalnp-proofs | none | none |
+| season-zero-kickoff | yes: `goal/request-queue` fast-forwarded `61faf6c` → `967c69c`, 3 commits (2 research: R-20261225-002 and -003, the prep for 12-26 and M6 passing; 1 mixed: the 2026-12-25 freeze). The watcher records the move as one ref event, class research; main unchanged at `d4b03d1` | yes: the freeze commit's day-6 log entry |
+| openai-math | none | none |
+| three-constants | none | none |
+
+The only research activity observed is again the station's own (seventh day). M2 mapped the day: 5 candidates (1 changed, self-observation with no question links; 4 unchanged; 0 unknown), all valid and pending Leo's review (payload `93bce302…`). J(t) and Φ(t) are not reported: one active source, and today's candidates are unreviewed.
+
+**Freeze-day checks.**
+- CTE-001 §4: the freeze record stands. `cte-001/watcher-v1` is still absent from GitHub (`git ls-remote`, 16:10 EST). The tag push stays with Leo.
+- CTE-001: no arm was run at this freeze. Arms A and B were approved and run on 12-24; the stored freeze instructions still list their go-ahead as open, which is out of date (recorded in the runbook, not acted on).
+- PREREG-001 window rule: the M5 soak, A2 on the host (R-20261222-001 tasks 2, 3) and per-stream logging (R-20261222-002 task 2) missed their due time for the second time and are **blocked**. The outside observer (R-20261222-001 task 4) missed for the first time and is re-dated to the 2026-12-27 freeze; the miss is kept in `missed_due`.
+- Audience comparison: no rule falls due today under Amendment 1. No paid generation ran.
+
+**Queue.** No new request. R-20261222-001: 2 tasks blocked, observer re-dated. R-20261222-002: per-stream logging blocked; ceremony tasks unchanged. R-20261224-001 still blocked on the tag push; R-20261219-003 still blocked; R-20261219-002 recurring. Runbook: `broadcast/runbook/2026-12-27.md`.
+
+**Failures.**
+1. Three tasks missed their due time a second time (M5 soak, A2 on the host, per-stream logging): no host access. Now blocked.
+2. The outside observer missed its registered due time (2026-12-26): no answer on where it runs and no stream to observe.
+3. The first watcher launch did not run: it was wrapped in `/usr/bin/time`, which is not installed in this session. Re-run under a Python wrapper that records wall and child CPU time; only that run exists. Nothing was written by the failed launch.
+
+**Receipt costs.**
+- Watcher: 1 run, 434.9 s wall, 710.9 s CPU, 1.219 GB storage, $0.
+- Mapping: 1 day, under 1 s.
+- Validate: valid, 0 errors, 0 warnings. Tests: 43 passed (95.1 s).
+- Generation: 0 voice credits.
+- Leo: 0 minutes during the freeze.
+- Agent time: about 25 min.
+- Tokens: not observable (null).
