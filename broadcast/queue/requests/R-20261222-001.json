@@ -35,8 +35,8 @@
     },
     {
       "task": "Independent playback observation (due 2026-12-26 freeze): record from outside the host what the public stream shows, with timestamps, and match it to the run sheet. The host's own log is not evidence of what viewers received",
-      "status": "queued",
-      "note": "First miss (due 2026-12-26 16:05 ET): no answer yet on where the observer runs, and no stream from the host to observe (runbook decision 2). Second miss at the 2026-12-27 freeze makes this blocked.",
+      "status": "blocked",
+      "note": "Second miss (due 2026-12-26, then 2026-12-27 freeze): no answer on where the outside observer runs, and no stream on the host to observe. Blocked under the window rule; goes to Leo as a decision (runbook 2026-12-28, decision 2).",
       "due": "2026-12-27T16:05:00-05:00",
       "missed_due": [
         "2026-12-26T16:05:00-05:00"
@@ -249,6 +249,12 @@
       "status": "in_progress",
       "task_index": 9,
       "note": "Recurring. 2026-12-26 freeze: runbook 2026-12-27 §5 and the PREREG-001 log (day 7)."
+    },
+    {
+      "at": "2026-12-27T16:06:14-05:00",
+      "status": "blocked",
+      "task_index": 4,
+      "note": "Second miss (due 2026-12-26, then 2026-12-27 freeze): no answer on where the outside observer runs, and no stream on the host to observe. Blocked under the window rule; goes to Leo as a decision (runbook 2026-12-28, decision 2)."
     }
   ]
 }

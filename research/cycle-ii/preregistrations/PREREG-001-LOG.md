@@ -413,3 +413,49 @@ The only research activity observed is again the station's own (seventh day). M2
 - Leo: 0 minutes during the freeze.
 - Agent time: about 25 min.
 - Tokens: not observable (null).
+
+### 2026-12-27, day 8 (production freeze, 16:05 EST; unattended, as the daily scheduled task)
+
+**Distance.** `L_t` = **4 h** (unchanged since the 12-25 18:17 entry).
+- `v_move` = **0 h**. No milestone test passed since the last entry.
+- `v_learn` = **0 h**. No re-estimates.
+- Remaining: M5 4 h, all of it the 2-hour soak on the host with a forced restart (code built and tested locally). A2 on the host, per-stream logging and the outside observer ride with it.
+
+**Calendar.** 79.8 h to the latest start (2026-12-30 23:59 EST), measured at 16:10 EST. **Slack ≈ 75.8 h** if the remaining 4 estimated work hours were done back to back. Work hours are not the constraint; host access is. With the outside observer now blocked too, every remaining pre-ceremony task is behind Leo's input. If the host is not available by about the evening of 12-28, the 12-29 go/no-go fails and the ceremony moves. The acceptance run's own 24 h is critical-path time on top.
+
+**Observation.** One run, `20261227T210552Z`, completeness 5/5, none unavailable. Receipt sha256 `e4737e2bdd4df922b746c16901b31e53b87cc72f82cedd9b1b5d608a39e45041`. **Cold cache:** a fresh session, so all five mirrors were cloned from scratch. The watcher is unchanged at the frozen `01496f3`.
+
+**Per-source developments (2026-12-27).**
+
+| Source | Research | Instrumentation |
+| :-- | :-- | :-- |
+| emad-dot-product | none | none |
+| pequalnp-proofs | none | none |
+| season-zero-kickoff | yes: `goal/request-queue` fast-forwarded `967c69c` → `c30c2dc`, 1 commit (mixed: the 2026-12-26 freeze). The watcher records the move as one ref event, class research; main unchanged at `d4b03d1` | yes: the freeze commit's day-7 log entry |
+| openai-math | **yes:** main fast-forwarded `25d68c0` → `0364b3e`, 2 research commits (`5fb5af0` "Add December 25 mathematics manuscripts and Lean formalizations"; merge of PR #11 "codex/update-12-25", committed 2026-12-26 23:10 PST), 20,964 files changed. The source's changelog claims a proof of the Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields (eight manuscripts, Lean formalizations, comparator challenges) and a one-sentence correction to the 12-19 finiteness paper. **Claimed, not verified**: the studio read the changelog text only (read-only blobless clone in `/tmp/untrusted`); nothing was built or checked | none |
+| three-constants | none | none |
+
+First outside research development since 2026-12-19 (eight days of self-observation only). M2 mapped the day: 5 candidates (2 changed: openai-math, linked to Q-001 and Q-004, and season-zero-kickoff self-observation; 3 unchanged; 0 unknown), all valid and pending Leo's review (payload `bb8d4051…`). The 12-26 candidates are also still pending. J(t) and Φ(t) are not reported: candidates are unreviewed.
+
+**Freeze-day checks.**
+- CTE-001 §4: the freeze record stands. `cte-001/watcher-v1` is still absent from GitHub (`git ls-remote`, 16:06 EST). The tag push stays with Leo.
+- CTE-001: no arm was run at this freeze (arms A and B were approved and run on 12-24).
+- PREREG-001 window rule: the outside observer (R-20261222-001 task 4) missed its due time for the second time (12-26, then 12-27) and is **blocked**. The second-source check (R-20261222-002 task 3) is due at the 12-28 freeze and depends on the blocked host.
+- PRs #2–#5 still open, none merged (GitHub API, 16:06 EST); no rebase.
+- Audience comparison: no rule falls due today under Amendment 1. No paid generation ran.
+
+**Queue.** No new request. R-20261222-001: observer blocked (second miss). R-20261222-002 unchanged. R-20261224-001 still blocked on the tag push; R-20261219-003 still blocked; R-20261219-002 recurring. Runbook: `broadcast/runbook/2026-12-28.md`.
+
+**Failures.**
+1. The outside observer missed its due time a second time: no answer on where it runs and no stream to observe. Now blocked.
+2. No signed run sheet for 2026-12-27: no "start prep" arrived, so A3 has no measurement for 12-27.
+
+**Receipt costs.**
+- Watcher: 1 run, 250.1 s wall, 461.2 s CPU, 1.220 GB storage, $0.
+- Mapping: 1 day, under 1 s.
+- Reading the openai-math changelog: blobless clone and one `git diff` of `history.md`, under 5 min wall, $0.
+- Validate: valid, 0 errors, 0 warnings. Tests: 43 passed (86.1 s).
+- Generation: 0 voice credits.
+- Leo: 0 minutes during the freeze.
+- Agent time: about 25 min.
+- Tokens: not observable (null).
