@@ -17,8 +17,8 @@
     },
     {
       "task": "Start the timed prep for 2026-12-28 (decision 4); Leo's 'approve' stops the clock",
-      "status": "in_progress",
-      "note": "Prep for 2026-12-28 started 16:43:00 ET (Leo's message time), RS-20261228-A, 3 rendered segments (99 s) sent for review. Waiting for 'approve'."
+      "status": "done",
+      "note": "Approved 17:11:14 ET (R-20261227-002): 28.2 min, A3 met. RS-20261228-A signed."
     },
     {
       "task": "Accept all pending M2 candidates for 2026-12-26 and 2026-12-27 in Leo's name and promote them (decision 5)",
@@ -78,6 +78,12 @@
       "status": "done",
       "task_index": 5,
       "note": "Ext 06 · The Leading Coefficient v1 exported (4:44, -16.4 LUFS, sha256 1c345109...), sent to Leo; awaiting approval, not released. 4,016 credits ($0.48), 1 retake. Studio e3b0cb5 on gods-vs-monsters; Project sheet production/the-leading-coefficient.md."
+    },
+    {
+      "at": "2026-12-27T17:11:34-05:00",
+      "status": "done",
+      "task_index": 2,
+      "note": "Approved 17:11:14 ET (R-20261227-002): 28.2 min, A3 met. RS-20261228-A signed."
     }
   ]
 }

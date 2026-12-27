@@ -473,3 +473,7 @@ First outside research development since 2026-12-19 (eight days of self-observat
 - Voice credits: 4,016 ($0.48), episode.
 - Machine time: observer tests and the live-HLS check under 3 min; episode split, build and export about 6 min.
 - Running voice-credit total (station era): 12,473.
+
+### 2026-12-27, 17:11 EST: prep for 2026-12-28 approved
+
+Leo: "approved" (R-20261227-002). `RS-20261228-A`: started 16:43:00, approved 17:11:14, **28.2 min**, so A3 was met. This is the second timed prep: 12-26 took 1.5 min, and 12-27 had no signed sheet. The 28.2 min is wall clock from Leo's "start prep" to his "approve". In between, the session also built the observer and produced Ext 06, so the figure overstates Leo's own effort; it is reported as registered. The sheet validates.

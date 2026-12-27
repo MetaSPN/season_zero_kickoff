@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261227-002",
+  "received_at": "2026-12-27T17:11:14-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "approved",
+  "tasks": [
+    {
+      "task": "M6 (runbook 2026-12-28 decision 4): approve the prep for 2026-12-28, RS-20261228-A; stops the A3 clock started 16:43:00 ET",
+      "status": "done",
+      "note": "Prep for 2026-12-28: started 16:43:00 ET, approved 17:11:14 ET = 28.2 min. A3 (under 60) met. The clock ran while the session built the observer and Ext 06; Leo's own actions were two messages."
+    }
+  ],
+  "status": "queued",
+  "history": [
+    {
+      "at": "2026-12-27T17:11:18-05:00",
+      "status": "queued",
+      "note": "received"
+    },
+    {
+      "at": "2026-12-27T17:11:34-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "Prep for 2026-12-28: started 16:43:00 ET, approved 17:11:14 ET = 28.2 min. A3 (under 60) met. The clock ran while the session built the observer and Ext 06; Leo's own actions were two messages."
+    }
+  ]
+}
