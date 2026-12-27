@@ -477,3 +477,9 @@ First outside research development since 2026-12-19 (eight days of self-observat
 ### 2026-12-27, 17:11 EST: prep for 2026-12-28 approved
 
 Leo: "approved" (R-20261227-002). `RS-20261228-A`: started 16:43:00, approved 17:11:14, **28.2 min**, so A3 was met. This is the second timed prep: 12-26 took 1.5 min, and 12-27 had no signed sheet. The 28.2 min is wall clock from Leo's "start prep" to his "approve". In between, the session also built the observer and produced Ext 06, so the figure overstates Leo's own effort; it is reported as registered. The sheet validates.
+
+### 2026-12-27, 17:15 EST: tag on GitHub; observer live
+
+- CTE-001 §4: Leo pushed `cte-001/watcher-v1`. On GitHub it is annotated tag `7ef3b10`, peeled to the frozen `01496f3`. R-20261224-001 is done.
+- Outside observer: running on Leo's machine against the public HLS (Leo, R-20261227-003). It observes station 0's current programme until M5 runs on the host.
+- Host route: from the cloud session, a TCP connection to the stream host's port 22 is refused (5.161.247.95, 17:15 EST). The session cannot reach the host directly; it has to go through Leo's machine.
