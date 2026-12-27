@@ -459,3 +459,17 @@ First outside research development since 2026-12-19 (eight days of self-observat
 - Leo: 0 minutes during the freeze.
 - Agent time: about 25 min.
 - Tokens: not observable (null).
+
+### 2026-12-27, 16:43 EST: Leo's answers (R-20261227-001)
+
+- **Outside observer:** Leo chose to run it locally on his machine. Built and tested as `broadcast/observer/` (4 tests). One real off-host sample of the public HLS played at 16:49 EST: H.264 High 1280×720 30 fps, AAC 48 kHz, 0 decode errors, −20.9 dB, station 0's programme (not M5). The observer task (R-20261222-001 task 4) is back to in progress. It still needs a running M5 stream and Leo starting the observer.
+- **M6 / A3:** prep for 2026-12-28 started at 16:43:00 EST, the time of Leo's message (`RS-20261228-A`, 3 rendered segments, 99 s). The clock stops at his "approve".
+- **M2:** all 10 pending candidates (12-26, 12-27) accepted by Leo and promoted.
+- **Budget (§8 item 2):** $20 a day for paid generation on station programming. Station-programming spend so far: $0.
+- **Episode:** Ext 06 *The Leading Coefficient* (Leo's own request, outside the cap): 4,016 voice credits, $0.48, 1 retake. Exported v1, awaiting approval.
+- **Distance:** `L_t` = 4 h, unchanged. The observer is code-complete; its test still needs M5 on the host. `v_move` 0 h.
+
+**Receipt costs.**
+- Voice credits: 4,016 ($0.48), episode.
+- Machine time: observer tests and the live-HLS check under 3 min; episode split, build and export about 6 min.
+- Running voice-credit total (station era): 12,473.

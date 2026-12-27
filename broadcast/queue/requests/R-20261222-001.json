@@ -35,8 +35,8 @@
     },
     {
       "task": "Independent playback observation (due 2026-12-26 freeze): record from outside the host what the public stream shows, with timestamps, and match it to the run sheet. The host's own log is not evidence of what viewers received",
-      "status": "blocked",
-      "note": "Second miss (due 2026-12-26, then 2026-12-27 freeze): no answer on where the outside observer runs, and no stream on the host to observe. Blocked under the window rule; goes to Leo as a decision (runbook 2026-12-28, decision 2).",
+      "status": "in_progress",
+      "note": "Unblocked by Leo's answer (R-20261227-001, 16:43 ET): runs locally on his machine. Tool built and tested (broadcast/observer, 4 tests); one real sample of radio.metaspn.network HLS played from the cloud session. Still needs a running M5 stream and a host playout log to match against.",
       "due": "2026-12-27T16:05:00-05:00",
       "missed_due": [
         "2026-12-26T16:05:00-05:00"
@@ -255,6 +255,12 @@
       "status": "blocked",
       "task_index": 4,
       "note": "Second miss (due 2026-12-26, then 2026-12-27 freeze): no answer on where the outside observer runs, and no stream on the host to observe. Blocked under the window rule; goes to Leo as a decision (runbook 2026-12-28, decision 2)."
+    },
+    {
+      "at": "2026-12-27T16:50:38-05:00",
+      "status": "in_progress",
+      "task_index": 4,
+      "note": "Unblocked by Leo's answer (R-20261227-001, 16:43 ET): runs locally on his machine. Tool built and tested (broadcast/observer, 4 tests); one real sample of radio.metaspn.network HLS played from the cloud session. Still needs a running M5 stream and a host playout log to match against."
     }
   ]
 }

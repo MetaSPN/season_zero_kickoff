@@ -50,7 +50,7 @@ This is a public goal and an observational experiment. It is not a promise of an
 | Run-sheet format and playout from a run sheet | **Do not exist** | — |
 | Leo's human time per episode | About **one minute**: long enough to type the idea. The rest of production is machine time | [Leo] 2026-12-19 15:43 EST |
 | Machine cost per episode | *The Asymmetry* (6:49): about 6,000 voice credits plus several hours of agent time, about 15 credits per second of program. At that rate a 24-hour day of new episodes would cost roughly 1.3 million credits | Studio production sheet; arithmetic |
-| Resource budget (Leo's hours; dollars and credits per day) | **[open]** | — |
+| Resource budget (Leo's hours; dollars and credits per day) | **set 2026-12-27:** $20/day for paid generation on station programming (Leo, R-20261227-001) | — |
 
 ### What the experiment therefore measures
 
@@ -165,6 +165,6 @@ Reporting: once a day while the goal is open, from 2026-12-20, give:
 
 To be supplied by Leo:
 1. ~~Current hours spent producing Future Radio~~ (supplied: about one minute of human time per episode).
-2. Budget: the daily cap for paid generation. The minimum-cost station needs none.
+2. ~~Budget: the daily cap for paid generation.~~ (supplied 2026-12-27 16:43 ET, R-20261227-001: **$20 per day** for station programming. Counted in dollars; voice credits are converted at the account's plan rate and logged with each generation. Leo's own episode requests stay authorized by the request itself and are not counted against the cap.) The minimum-cost station needs none.
 3. Watch-list confirmation and any additions.
 4. Acceptance or changes for each **[proposed]** item: thresholds, run-sheet definition, estimator, convergence measure.
