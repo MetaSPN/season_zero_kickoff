@@ -35,8 +35,8 @@
     },
     {
       "task": "Independent playback observation (due 2026-12-26 freeze): record from outside the host what the public stream shows, with timestamps, and match it to the run sheet. The host's own log is not evidence of what viewers received",
-      "status": "in_progress",
-      "note": "Observer running on Leo's machine since about 17:15 ET 2026-12-27 against the public HLS (R-20261227-003). It is watching station 0's programme until M5 runs on the host; matching needs the host's playout log.",
+      "status": "blocked",
+      "note": "Due 2026-12-27 passed (earlier miss 2026-12-26). The observer side is done and live on Leo's machine since 12-27 17:15 ET; matching needs M5 running on the host, which is blocked (task 2). Blocked on the same cause as M5, not on observer work.",
       "due": "2026-12-27T16:05:00-05:00",
       "missed_due": [
         "2026-12-26T16:05:00-05:00"
@@ -68,7 +68,7 @@
     {
       "task": "At every freeze: decisions still waiting for Leo, hours of work left, days left, and anything that would cost money or commit anybody, before it is incurred",
       "status": "in_progress",
-      "note": "Recurring. 2026-12-26 freeze: runbook 2026-12-27 §5 and the PREREG-001 log (day 7)."
+      "note": "Recurring. 2026-12-28 freeze: runbook 2026-12-29 section 5 and the PREREG-001 log (day 9)."
     },
     {
       "task": "Final outcome report: met, not met or partial against A1–A6 as registered, whatever the result, with the evidence listed in the request",
@@ -267,6 +267,18 @@
       "status": "in_progress",
       "task_index": 4,
       "note": "Observer running on Leo's machine since about 17:15 ET 2026-12-27 against the public HLS (R-20261227-003). It is watching station 0's programme until M5 runs on the host; matching needs the host's playout log."
+    },
+    {
+      "at": "2026-12-28T16:11:56-05:00",
+      "status": "blocked",
+      "task_index": 4,
+      "note": "Due 2026-12-27 passed (earlier miss 2026-12-26). The observer side is done and live on Leo's machine since 12-27 17:15 ET; matching needs M5 running on the host, which is blocked (task 2). Blocked on the same cause as M5, not on observer work."
+    },
+    {
+      "at": "2026-12-28T16:11:56-05:00",
+      "status": "in_progress",
+      "task_index": 9,
+      "note": "Recurring. 2026-12-28 freeze: runbook 2026-12-29 section 5 and the PREREG-001 log (day 9)."
     }
   ]
 }

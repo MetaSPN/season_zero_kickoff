@@ -27,8 +27,11 @@
     {
       "task": "Before the ceremony: feed the new programme into a second source on X and check it in private, so that the warmup loop keeps running until the new one is known to work. An ended broadcast cannot be restarted",
       "status": "queued",
-      "note": "Needs M5 and the second X source (decision 2). Must be done before the 2026-12-29 go/no-go.",
-      "due": "2026-12-28T16:05:00-05:00"
+      "note": "First miss (due 2026-12-28 16:05 ET): M5 is not on the host and no second private X source has arrived. A second miss at the 2026-12-29 freeze blocks it, and the go/no-go fails with it.",
+      "due": "2026-12-29T16:05:00-05:00",
+      "missed_due": [
+        "2026-12-28T16:05:00-05:00"
+      ]
     },
     {
       "task": "Before the ceremony: Leo saves the warmup loop's final totals (views, viewers, minutes watched, elapsed time) and its export. The daily snapshots of 20 to 22 December were not taken",
@@ -137,6 +140,13 @@
       "status": "blocked",
       "task_index": 2,
       "note": "Second miss (due 2026-12-26 16:05 ET; first miss 2026-12-25): host access and a second private X source have still not arrived. Blocked under the window rule; goes to Leo as a decision (runbook 2026-12-27, decision 1). Code built and tested locally."
+    },
+    {
+      "at": "2026-12-28T16:11:56-05:00",
+      "status": "queued",
+      "task_index": 3,
+      "note": "First miss (due 2026-12-28 16:05 ET): M5 is not on the host and no second private X source has arrived. A second miss at the 2026-12-29 freeze blocks it, and the go/no-go fails with it.",
+      "due": "2026-12-29T16:05:00-05:00"
     }
   ]
 }

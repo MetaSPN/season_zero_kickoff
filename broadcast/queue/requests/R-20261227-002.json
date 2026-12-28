@@ -11,7 +11,7 @@
       "note": "Prep for 2026-12-28: started 16:43:00 ET, approved 17:11:14 ET = 28.2 min. A3 (under 60) met. The clock ran while the session built the observer and Ext 06; Leo's own actions were two messages."
     }
   ],
-  "status": "queued",
+  "status": "done",
   "history": [
     {
       "at": "2026-12-27T17:11:18-05:00",
@@ -23,6 +23,12 @@
       "status": "done",
       "task_index": 0,
       "note": "Prep for 2026-12-28: started 16:43:00 ET, approved 17:11:14 ET = 28.2 min. A3 (under 60) met. The clock ran while the session built the observer and Ext 06; Leo's own actions were two messages."
+    },
+    {
+      "at": "2026-12-28T16:11:56-05:00",
+      "status": "done",
+      "task_index": null,
+      "note": "Task done 2026-12-27 17:11 ET (closed at the 2026-12-28 freeze)"
     }
   ]
 }

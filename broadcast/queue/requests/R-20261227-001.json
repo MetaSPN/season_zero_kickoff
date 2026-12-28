@@ -36,7 +36,7 @@
       "note": "Ext 06 · The Leading Coefficient v1 exported (4:44, -16.4 LUFS, sha256 1c345109...), sent to Leo; awaiting approval, not released. 4,016 credits ($0.48), 1 retake. Studio e3b0cb5 on gods-vs-monsters; Project sheet production/the-leading-coefficient.md."
     }
   ],
-  "status": "queued",
+  "status": "done",
   "history": [
     {
       "at": "2026-12-27T16:43:18-05:00",
@@ -84,6 +84,12 @@
       "status": "done",
       "task_index": 2,
       "note": "Approved 17:11:14 ET (R-20261227-002): 28.2 min, A3 met. RS-20261228-A signed."
+    },
+    {
+      "at": "2026-12-28T16:11:56-05:00",
+      "status": "done",
+      "task_index": null,
+      "note": "All 6 tasks done 2026-12-27 (closed at the 2026-12-28 freeze)"
     }
   ]
 }

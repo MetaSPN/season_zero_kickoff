@@ -483,3 +483,50 @@ Leo: "approved" (R-20261227-002). `RS-20261228-A`: started 16:43:00, approved 17
 - CTE-001 §4: Leo pushed `cte-001/watcher-v1`. On GitHub it is annotated tag `7ef3b10`, peeled to the frozen `01496f3`. R-20261224-001 is done.
 - Outside observer: running on Leo's machine against the public HLS (Leo, R-20261227-003). It observes station 0's current programme until M5 runs on the host.
 - Host route: from the cloud session, a TCP connection to the stream host's port 22 is refused (5.161.247.95, 17:15 EST). The session cannot reach the host directly; it has to go through Leo's machine.
+
+### 2026-12-28, day 9 (production freeze, 16:05 EST; unattended, as the daily scheduled task)
+
+**Distance.** `L_t` = **4 h** (unchanged since the 12-25 18:17 entry).
+- `v_move` = **0 h**. No milestone test passed since the last entry. The outside observer went live on Leo's machine (12-27 17:15 EST), but its test is matching an M5 run, which has not happened.
+- `v_learn` = **0 h**. No re-estimates.
+- Remaining: M5 4 h, all of it the 2-hour soak on the host with a forced restart (code built and tested locally). A2 on the host, per-stream logging, the second-source check and the observer's match ride with it.
+
+**Calendar.** 55.8 h to the latest start (2026-12-30 23:59 EST), measured at 16:12 EST. **Slack ≈ 51.8 h** if the remaining 4 estimated work hours were done back to back. Work hours are not the constraint; host access is. A go at the 12-29 freeze needs the soak, the second-source check and a signed run sheet for 12-29 by 16:05 EST tomorrow; none has started. If the ceremony moves to 12-30, the acceptance run can still start by the latest start, but without room for a second attempt.
+
+**Observation.** One run, `20261228T210619Z`, completeness 5/5, none unavailable. Receipt sha256 `c8203044bc558cd7033e8752ef623381bb1128f2140b0975d1349387225107e0`. **Cold cache:** a fresh session, so all five mirrors were cloned from scratch. The watcher is unchanged at the frozen `01496f3`.
+
+**Per-source developments (2026-12-28).**
+
+| Source | Research | Instrumentation |
+| :-- | :-- | :-- |
+| emad-dot-product | none | none |
+| pequalnp-proofs | none | none |
+| season-zero-kickoff | yes (self-observation): `goal/request-queue` fast-forwarded `c30c2dc` → `31f5b92`, 4 mixed commits (the 12-27 freeze and R-20261227-001 to -003). Tag added: `cte-001/watcher-v1` = `7ef3b10`, which peels to `01496f3`. Main unchanged at `d4b03d1` | yes: the log entries in those commits |
+| openai-math | none (main still `0364b3e`; the 12-27 BSD claim stays claimed, not verified) | none |
+| three-constants | none | none |
+
+No outside research development today. M2 mapped the day: 5 candidates (1 changed: season-zero-kickoff, self-observation; 4 unchanged; 0 unknown), valid, pending Leo's review (payload `1552748a…`). J(t) and Φ(t) are not reported: candidates are unreviewed.
+
+**Freeze-day checks.**
+- CTE-001 §4: the tag `cte-001/watcher-v1` is on GitHub and peels to the frozen `01496f3` (checked by fetch, 16:05 EST, and seen by the watcher as a ref added). The freeze record is complete. No arm was run.
+- PREREG-001 window rule: the second-source check (R-20261222-002 task 3) missed its due time (12-28) for the first time; now due 12-29. The outside observer (R-20261222-001 task 4) passed its 12-27 due time and is **blocked** on M5 (its own side is done). The host route (R-20261227-003 task 2) is due 12-29.
+- PRs #2–#5 still open, none merged (GitHub API, 16:06 EST); no rebase.
+- Audience comparison: no rule falls due today under Amendment 1. No paid generation ran at this freeze; station-programming spend $0 of the $20 cap.
+
+**Queue.** No new request. R-20261227-001 and -002 closed (done). R-20261227-003: host route carried. R-20261222-001: observer blocked with M5. R-20261222-002: second-source check first miss. R-20261219-003 still blocked; R-20261219-002 recurring. Runbook: `broadcast/runbook/2026-12-29.md`.
+
+**Studio work outside the queue.** The Project shows two episodes produced this morning in a separate session on Leo's own requests: *The Fourth Instrument* (15,194 credits ≈ $1.82, as its sheet reports) and *What Survives Sunday?* (15,481 credits ≈ $1.86). Both exported v1, awaiting approval; their code is on local branches on Leo's machine, not pushed. Not station programming, so outside the cap. The freeze did not recheck their credits.
+
+**Failures.**
+1. The second-source check missed its due time (first miss): no host and no second X source.
+2. No signed run sheet for 2026-12-29 yet: no "start prep" arrived.
+3. The host route could not be worked on: this scheduled run is cloud-only, with no link to Leo's Mac.
+
+**Receipt costs.**
+- Watcher: 1 run, 244.8 s wall, 452.5 s CPU, 1.220 GB storage, $0.
+- Mapping: 1 day, under 1 s.
+- Validate: valid, 0 errors, 0 warnings (73 events, 35 claims). Tests: 47 passed (88.9 s).
+- Generation at the freeze: 0 voice credits. Running voice-credit total (station era): 43,148 (12,473 + 30,675 reported by this morning's two sheets).
+- Leo: 0 minutes during the freeze.
+- Agent time: about 20 min.
+- Tokens: not observable (null).
