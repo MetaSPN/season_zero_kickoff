@@ -530,3 +530,50 @@ No outside research development today. M2 mapped the day: 5 candidates (1 change
 - Leo: 0 minutes during the freeze.
 - Agent time: about 20 min.
 - Tokens: not observable (null).
+
+### 2026-12-29, day 10 (production freeze, 16:05 EST; unattended, as the daily scheduled task)
+
+**Distance.** `L_t` = **4 h** (unchanged since the 12-25 18:17 entry).
+- `v_move` = **0 h**. No milestone test passed since the last entry.
+- `v_learn` = **0 h**. No re-estimates.
+- Remaining: M5 4 h, all of it the 2-hour soak on the host with a forced restart (code built and tested locally). A2 on the host, per-stream logging, the second-source check and the observer's match ride with it.
+
+**Calendar.** 31.7 h to the latest start (2026-12-30 23:59 EST), measured at 16:14 EST. **Slack ≈ 27.7 h** if the remaining 4 estimated work hours were done back to back. Work hours are not the constraint; host access, a second private X source and a signed run sheet are. **Go/no-go at this freeze: NO-GO** (no signed sheet for 12-29, no soak, no second source, no observer match). The ceremony was not held on 12-29. 12-30 is the last day the acceptance run can start and still meet A6; there is no room for a second attempt.
+
+**Observation.** One run, `20261229T210616Z`, completeness 5/5, none unavailable. Receipt sha256 `6b13ba1f1afeb0ba805244700fae60722b7cadf78abce225e4ce36bbfb6a0da6`. **Cold cache:** a fresh session, so all five mirrors were cloned from scratch. The watcher is unchanged at the frozen `01496f3`.
+
+**Per-source developments (2026-12-29).**
+
+| Source | Research | Instrumentation |
+| :-- | :-- | :-- |
+| emad-dot-product | none | none |
+| pequalnp-proofs | none | none |
+| season-zero-kickoff | yes (self-observation): `goal/request-queue` fast-forwarded `31f5b92` → `5e16317`, 1 mixed commit (the 12-28 freeze). No refs added or removed; main unchanged at `d4b03d1` | yes: the log entry in that commit |
+| openai-math | none (the 12-27 BSD claim stays claimed, not verified) | none |
+| three-constants | none | none |
+
+No outside research development today. M2 mapped the day: 5 candidates (1 changed: season-zero-kickoff, self-observation; 4 unchanged; 0 unknown), valid, pending Leo's review (payload `b55db8f9…`), alongside the 5 still pending from 12-28. J(t) and Φ(t) are not reported: candidates are unreviewed.
+
+**Freeze-day checks.**
+- CTE-001 §4: tag `cte-001/watcher-v1` still on GitHub as `7ef3b10`, peeling to the frozen `01496f3` (GitHub API, 16:15 EST). No arm was run.
+- PREREG-001 go/no-go (R-20261222-002 task 7) fell due today: **no-go**, recorded as done with the reasons.
+- Window rule: the second-source check (R-20261222-002 task 3) missed its due time a second time and is now **blocked**, to Leo as a decision. The host route (R-20261227-003 task 2) and Leo's loop totals (R-20261222-002 task 4) missed for the first time; both now due 12-30.
+- PRs #2–#5 still open, none merged (GitHub API, 16:06 EST); no rebase.
+- Audience comparison: no rule falls due today under Amendment 1 (control L ends at the ceremony, which did not happen). No paid generation ran at this freeze; station-programming spend $0 of the $20 cap.
+
+**Queue.** No new request since R-20261227-003. Runbook: `broadcast/runbook/2026-12-30.md`. No studio work was queued; `gods-vs-monsters` unchanged at `e3b0cb5`. No new studio work appeared in the Project since the 12-28 freeze.
+
+**Failures.**
+1. Go/no-go was no-go; the ceremony proposed for the evening of 12-29 did not happen.
+2. The second-source check missed a second time and is blocked.
+3. No signed run sheet for 2026-12-29: no "start prep" arrived.
+4. The host route could not be worked on (first miss): this scheduled run is cloud-only, with no link to Leo's Mac.
+
+**Receipt costs.**
+- Watcher: 1 run, 452.6 s wall, 572.8 s CPU, 1.220 GB storage, $0. Running: 11 runs, 3,421.1 s wall, 5,389.2 s CPU.
+- Mapping: 1 day, under 1 s.
+- Validate: valid, 0 errors, 0 warnings. Tests: 47 passed (92.0 s).
+- Generation at the freeze: 0 voice credits. Running voice-credit total (station era): 43,148.
+- Leo: 0 minutes during the freeze.
+- Agent time: about 20 min.
+- Tokens: not observable (null).

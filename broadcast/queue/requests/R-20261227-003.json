@@ -18,8 +18,11 @@
     {
       "task": "Give the stream host route: a way for the session to reach arc-vps through Leo's machine",
       "status": "queued",
-      "note": "Not done at the 2026-12-28 freeze: the scheduled freeze runs in the cloud with no link to Leo's Mac, and the cloud cannot reach the host (port 22 refused 12-27). No tunnel script is needed: a Claude session opened in the desktop app with a folder on Leo's Mac gets a shell there that can run 'ssh arc-vps' (handoff doc production/handoff-stream-host-2026-12-27.md). Needs Leo to open that session; then read-only checks only.",
-      "due": "2026-12-29T16:05:00-05:00"
+      "note": "Freeze 2026-12-29: first miss. This scheduled freeze runs in the cloud with no link to Leo's Mac, and the cloud cannot reach the host. Needs a session opened in the desktop app with a folder on Leo's Mac (handoff doc production/handoff-stream-host-2026-12-27.md). A second miss on 12-30 blocks it.",
+      "due": "2026-12-30T16:05:00-05:00",
+      "missed_due": [
+        "2026-12-29T16:05:00-05:00"
+      ]
     }
   ],
   "status": "in_progress",
@@ -53,6 +56,13 @@
       "status": "in_progress",
       "task_index": null,
       "note": "2 of 3 tasks done; host route carried to the 2026-12-29 freeze"
+    },
+    {
+      "at": "2026-12-29T16:14:33-05:00",
+      "status": "queued",
+      "task_index": 2,
+      "note": "Freeze 2026-12-29: first miss. This scheduled freeze runs in the cloud with no link to Leo's Mac, and the cloud cannot reach the host. Needs a session opened in the desktop app with a folder on Leo's Mac (handoff doc production/handoff-stream-host-2026-12-27.md). A second miss on 12-30 blocks it.",
+      "due": "2026-12-30T16:05:00-05:00"
     }
   ]
 }
