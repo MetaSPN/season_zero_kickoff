@@ -17,8 +17,8 @@
     },
     {
       "task": "Give the stream host route: a way for the session to reach arc-vps through Leo's machine",
-      "status": "queued",
-      "note": "Freeze 2026-12-29: first miss. This scheduled freeze runs in the cloud with no link to Leo's Mac, and the cloud cannot reach the host. Needs a session opened in the desktop app with a folder on Leo's Mac (handoff doc production/handoff-stream-host-2026-12-27.md). A second miss on 12-30 blocks it.",
+      "status": "blocked",
+      "note": "Freeze 2026-12-30: second miss (due 12-29, then 12-30). This scheduled freeze runs in the cloud with no link to Leo's Mac, and no session linked to the Mac has reached arc-vps since 12-27. Blocked; to Leo as a decision (open a desktop session on the Mac with the handoff doc production/handoff-stream-host-2026-12-27.md).",
       "due": "2026-12-30T16:05:00-05:00",
       "missed_due": [
         "2026-12-29T16:05:00-05:00"
@@ -63,6 +63,12 @@
       "task_index": 2,
       "note": "Freeze 2026-12-29: first miss. This scheduled freeze runs in the cloud with no link to Leo's Mac, and the cloud cannot reach the host. Needs a session opened in the desktop app with a folder on Leo's Mac (handoff doc production/handoff-stream-host-2026-12-27.md). A second miss on 12-30 blocks it.",
       "due": "2026-12-30T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-30T16:06:56-05:00",
+      "status": "blocked",
+      "task_index": 2,
+      "note": "Freeze 2026-12-30: second miss (due 12-29, then 12-30). This scheduled freeze runs in the cloud with no link to Leo's Mac, and no session linked to the Mac has reached arc-vps since 12-27. Blocked; to Leo as a decision (open a desktop session on the Mac with the handoff doc production/handoff-stream-host-2026-12-27.md)."
     }
   ]
 }

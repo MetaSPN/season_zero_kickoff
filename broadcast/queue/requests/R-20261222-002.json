@@ -35,8 +35,8 @@
     },
     {
       "task": "Before the ceremony: Leo saves the warmup loop's final totals (views, viewers, minutes watched, elapsed time) and its export. The daily snapshots of 20 to 22 December were not taken",
-      "status": "queued",
-      "note": "Freeze 2026-12-29: first miss. Leo's own step (save the warmup loop's final totals and export); no record of it reached the queue. Due at the 12-30 freeze.",
+      "status": "blocked",
+      "note": "Freeze 2026-12-30: second miss (due 12-29, then 12-30). Leo's own step; no record of the warmup loop's final totals or export reached the queue. Blocked; to Leo as a decision. Amendment 1 resolves R-20261219-003 from these totals, so it stays blocked too.",
       "due": "2026-12-30T16:05:00-05:00",
       "missed_due": [
         "2026-12-29T16:05:00-05:00"
@@ -45,7 +45,7 @@
     {
       "task": "Ceremony, proposed for the evening of 2026-12-29: Leo ends 'Future Radio Warmup', starts the new stream under its new title, and kicks it off. Record all three times. The A1 clock starts when the new stream is publicly live, so the changeover is outside the 24 hours",
       "status": "queued",
-      "note": "Freeze 2026-12-29: not on 12-29 (go/no-go was no-go). New date waits for Leo's decision; 12-30 is the last date that still lets the acceptance run start by 2026-12-30 23:59 EST."
+      "note": "Freeze 2026-12-30: not held. No reply to the 12-29 decision 1 (host tomorrow / start without the second source / let it miss). The ceremony and kickoff can still happen tonight before 23:59 EST only if Leo acts; otherwise A6 cannot be met."
     },
     {
       "task": "First swap, no earlier than 24 hours after the kickoff: a second stream from a different run sheet, with no code change. This demonstrates A2 on the public stream. The A1 run must finish within one stream before it",
@@ -175,6 +175,18 @@
       "status": "queued",
       "task_index": 5,
       "note": "Freeze 2026-12-29: not on 12-29 (go/no-go was no-go). New date waits for Leo's decision; 12-30 is the last date that still lets the acceptance run start by 2026-12-30 23:59 EST."
+    },
+    {
+      "at": "2026-12-30T16:06:56-05:00",
+      "status": "blocked",
+      "task_index": 4,
+      "note": "Freeze 2026-12-30: second miss (due 12-29, then 12-30). Leo's own step; no record of the warmup loop's final totals or export reached the queue. Blocked; to Leo as a decision. Amendment 1 resolves R-20261219-003 from these totals, so it stays blocked too."
+    },
+    {
+      "at": "2026-12-30T16:06:56-05:00",
+      "status": "queued",
+      "task_index": 5,
+      "note": "Freeze 2026-12-30: not held. No reply to the 12-29 decision 1 (host tomorrow / start without the second source / let it miss). The ceremony and kickoff can still happen tonight before 23:59 EST only if Leo acts; otherwise A6 cannot be met."
     }
   ]
 }

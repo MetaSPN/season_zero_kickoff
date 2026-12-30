@@ -63,12 +63,12 @@
     {
       "task": "M7 acceptance run A1–A6: aim to start on 2026-12-29, so that one more attempt is possible. The latest start is 2026-12-30 23:59 EST",
       "status": "queued",
-      "note": "Freeze 2026-12-29: the aimed start of 12-29 has passed; no room is left for a second attempt. Latest start 2026-12-30 23:59 EST (31.9 h after this freeze). Needs the M5 soak, the second source and a signed run sheet first."
+      "note": "Freeze 2026-12-30: not started. Latest start 2026-12-30 23:59 EST, 7.8 h after this freeze (measured 16:10 EST). Prerequisites still missing: M5 soak on the host, signed run sheet for 12-30 (no 'start prep'), second source or Leo's choice to skip it. If it has not started by 23:59 EST, A6 is not met; the next freeze (12-31) records that and the final report follows."
     },
     {
       "task": "At every freeze: decisions still waiting for Leo, hours of work left, days left, and anything that would cost money or commit anybody, before it is incurred",
       "status": "in_progress",
-      "note": "Freeze 2026-12-29: reported in broadcast/runbook/2026-12-30.md section 5 and the PREREG-001 log, day 10."
+      "note": "Freeze 2026-12-30: reported in broadcast/runbook/2026-12-31.md section 5 and the PREREG-001 log, day 11."
     },
     {
       "task": "Final outcome report: met, not met or partial against A1–A6 as registered, whatever the result, with the evidence listed in the request",
@@ -291,6 +291,18 @@
       "status": "in_progress",
       "task_index": 9,
       "note": "Freeze 2026-12-29: reported in broadcast/runbook/2026-12-30.md section 5 and the PREREG-001 log, day 10."
+    },
+    {
+      "at": "2026-12-30T16:06:56-05:00",
+      "status": "queued",
+      "task_index": 8,
+      "note": "Freeze 2026-12-30: not started. Latest start 2026-12-30 23:59 EST, 7.8 h after this freeze (measured 16:10 EST). Prerequisites still missing: M5 soak on the host, signed run sheet for 12-30 (no 'start prep'), second source or Leo's choice to skip it. If it has not started by 23:59 EST, A6 is not met; the next freeze (12-31) records that and the final report follows."
+    },
+    {
+      "at": "2026-12-30T16:06:56-05:00",
+      "status": "in_progress",
+      "task_index": 9,
+      "note": "Freeze 2026-12-30: reported in broadcast/runbook/2026-12-31.md section 5 and the PREREG-001 log, day 11."
     }
   ]
 }

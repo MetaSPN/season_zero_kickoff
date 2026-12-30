@@ -577,3 +577,52 @@ No outside research development today. M2 mapped the day: 5 candidates (1 change
 - Leo: 0 minutes during the freeze.
 - Agent time: about 20 min.
 - Tokens: not observable (null).
+
+### 2026-12-30, day 11 (production freeze, 16:05 EST; unattended, as the daily scheduled task)
+
+**Distance.** `L_t` = **4 h** (unchanged since the 12-25 18:17 entry).
+- `v_move` = **0 h**. No milestone test passed since the last entry.
+- `v_learn` = **0 h**. No re-estimates.
+- Remaining: M5 4 h, all of it the 2-hour soak on the host with a forced restart (code built and tested locally). A2 on the host, per-stream logging, the second-source check and the observer's match ride with it.
+
+**Calendar.** **7.8 h** to the latest start (2026-12-30 23:59 EST), measured at 16:12 EST. **Slack ≈ 3.8 h** if the remaining 4 estimated work hours were done back to back starting now. Work hours are not the constraint; host access, a signed run sheet and Leo's choice on the second source are, and none has arrived since 12-27. This is the last freeze before the latest start. If the run has not started by 23:59 EST, A6 is not met, and the 12-31 freeze records it, resolves `frc-006` and writes the final outcome report.
+
+**Observation.** One run, `20261230T210621Z`, completeness 5/5, none unavailable. Receipt sha256 `8aa0ddb461f5a6e0331008d75c4679c6fd45874db156d73396f21741aba34718`. **Cold cache:** a fresh session, so all five mirrors were cloned from scratch. The watcher is unchanged at the frozen `01496f3`.
+
+**Per-source developments (2026-12-30).**
+
+| Source | Research | Instrumentation |
+| :-- | :-- | :-- |
+| emad-dot-product | none | none |
+| pequalnp-proofs | none | none |
+| season-zero-kickoff | yes (self-observation): `goal/request-queue` fast-forwarded `5e16317` → `2cc4b32`, 1 mixed commit (the 12-29 freeze). No refs added or removed; main unchanged at `d4b03d1` | yes: the log entry in that commit |
+| openai-math | none (the 12-27 BSD claim stays claimed, not verified) | none |
+| three-constants | none | none |
+
+No outside research development today. M2 mapped the day: 5 candidates (1 changed: season-zero-kickoff, self-observation; 4 unchanged; 0 unknown), valid, pending Leo's review (payload `d8e99de1…`), with the 10 still pending from 12-28 and 12-29. J(t) and Φ(t) are not reported: candidates are unreviewed.
+
+**Freeze-day checks.**
+- CTE-001 §4: tag `cte-001/watcher-v1` still on GitHub as `7ef3b10`, peeling to the frozen `01496f3` (GitHub API, 16:07 EST). No arm was run.
+- PREREG-001 A6: today is the latest start date. The run has not started; recorded on R-20261222-001 task 8 with the hours left.
+- Window rule: the host route (R-20261227-003 task 2) and Leo's loop totals (R-20261222-002 task 4) missed their due time a second time and are now **blocked**, to Leo as decisions 1 and 2.
+- PRs #2–#5 still open, none merged (GitHub API, 16:06 EST); no rebase.
+- Audience comparison: no rule falls due today under Amendment 1 (control L ends at the ceremony, which has not happened). No paid generation ran at this freeze; station-programming spend $0 of the $20 cap.
+
+**Queue.** No new request since R-20261227-003. Runbook: `broadcast/runbook/2026-12-31.md`. No studio work was queued; `gods-vs-monsters` unchanged at `e3b0cb5`.
+
+**Studio work outside the queue.** The Project shows two episodes made since the last freeze in separate sessions on Leo's own requests: *The Three Weeks* (12-29 evening, 31:02, 23,021 credits ≈ $2.76) and *The Return of Magic* (12-30 morning, 88:27, 87,863 credits ≈ $10.54 including v2), as their sheets report. Both exported, awaiting approval; their code is on local branches, not pushed. Not station programming, so outside the cap. The freeze did not recheck their credits.
+
+**Failures.**
+1. The host route missed a second time and is blocked: this scheduled run is cloud-only, and no session on Leo's Mac reached the host.
+2. Leo's warmup-loop totals missed a second time and are blocked.
+3. No signed run sheet for 2026-12-30: no "start prep" arrived. The ceremony has not been held.
+4. With 7.8 h to the latest start and the host unreached, A6 is at risk of not being met tonight.
+
+**Receipt costs.**
+- Watcher: 1 run, 357.2 s wall, 677.7 s CPU, 1.220 GB storage, $0. Running: 12 runs, 3,778.3 s wall, 6,066.9 s CPU.
+- Mapping: 1 day, under 1 s.
+- Validate: valid, 0 errors, 0 warnings (73 events, 35 claims). Tests: 47 passed (92.6 s).
+- Generation at the freeze: 0 voice credits. Running voice-credit total (station era): 154,032 (43,148 + 23,021 + 87,863 reported by the two new sheets).
+- Leo: 0 minutes during the freeze.
+- Agent time: about 20 min.
+- Tokens: not observable (null).
