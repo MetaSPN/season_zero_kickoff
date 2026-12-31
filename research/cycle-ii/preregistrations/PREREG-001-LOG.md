@@ -626,3 +626,54 @@ No outside research development today. M2 mapped the day: 5 candidates (1 change
 - Leo: 0 minutes during the freeze.
 - Agent time: about 20 min.
 - Tokens: not observable (null).
+
+### 2026-12-31, day 12 (production freeze, 16:05 EST; unattended, as the daily scheduled task): goal closed, not met
+
+**Outcome.** The latest start for the acceptance run (2026-12-30 23:59 EST) passed with no run started. **A6 is not met, and with it A1.** A3 was met (1.5 and 28.2 min preps); A2, A4 and A5 were shown off air only. `frc-006` resolved **negative** (`evt-20261231-goal-006`, `NEG-035`). Final outcome report: [`PREREG-001-OUTCOME.md`](PREREG-001-OUTCOME.md). This is the last daily entry for the goal; `clm-goal-002` stays open.
+
+**Distance.** `L_t` = **4 h** (final; unchanged since 2026-12-25 18:17 EST).
+- `v_move` = **0 h**. No milestone test passed since the last entry.
+- `v_learn` = **0 h**. No re-estimates.
+- Remaining at close: M5 4 h (the 2-hour soak on the host with a forced restart), then M7.
+
+**Calendar.** Slack to 2026-12-30 23:59 EST: **−16.2 h** (the latest start passed 16.2 h before this freeze's 16:12 EST measurement). The goal's own deadline is 2026-12-31 23:59 EST, 7.8 h away, but a 24-hour run started now cannot end by it.
+
+**Observation.** One run, `20261231T210559Z`, completeness 5/5, none unavailable. Receipt sha256 `898175a91c56837393a73c420e35a750588156ad741b144ee3012531774dd0dc`. **Cold cache:** a fresh session, so all five mirrors were cloned from scratch. The watcher is unchanged at the frozen `01496f3`.
+
+**Per-source developments (2026-12-31).**
+
+| Source | Research | Instrumentation |
+| :-- | :-- | :-- |
+| emad-dot-product | none | none |
+| pequalnp-proofs | none | none |
+| season-zero-kickoff | yes (self-observation): `goal/request-queue` fast-forwarded `2cc4b32` → `68c0b89`, 1 mixed commit (the 12-30 freeze). No refs added or removed; main unchanged at `d4b03d1` | yes: the log entry in that commit |
+| openai-math | none (the 12-27 BSD claim stays claimed, not verified) | none |
+| three-constants | none | none |
+
+No outside research development today. M2 mapped the day: 5 candidates (1 changed: season-zero-kickoff, self-observation; 4 unchanged; 0 unknown), valid, pending Leo's review (payload `b34055c1…`), with the 15 still pending from 12-28 to 12-30. J(t) and Φ(t) are not reported: candidates are unreviewed.
+
+**Freeze-day checks.**
+- PREREG-001 A6: latest start passed without a run. Recorded on R-20261222-001 task 8 (blocked); outcome report written (task 10, done); `frc-006` resolved; ledger event, negative result and timeline entry added.
+- R-20261222-002 tasks 5 and 6 (ceremony, first swap) moved to blocked: their purpose was the acceptance run; holding them now is Leo's decision.
+- R-20261222-001 asked that TRC-PILOT-001 P1 stay outside the experiment until this result was recorded. It is now recorded; P1 is not started (no request for it).
+- CTE-001 §4: tag `cte-001/watcher-v1` still on GitHub as `7ef3b10`, peeling to the frozen `01496f3` (GitHub API, 16:11 EST). No arm was run.
+- PRs #2–#5 still open, none merged (GitHub API, 16:06 EST); no rebase.
+- Audience comparison: no rule falls due (Amendment 1: control L ends at the ceremony, which did not happen). It closes with **no treatment day**. No paid generation ran at this freeze; station-programming spend $0 of the $20 cap.
+
+**Queue.** No new request since R-20261227-003. Runbook: `broadcast/runbook/2027-01-01.md`. No studio work was queued; `gods-vs-monsters` unchanged at `e3b0cb5`.
+
+**Studio work outside the queue.** The Project shows one episode made since the last freeze in a separate session on Leo's own request: *The Scholar's Mirror* (12-30 evening, 27:11, 29,557 credits ≈ $3.55), as its sheet reports. Exported v1, awaiting approval; its code is on a local branch, not pushed. Not station programming, so outside the cap. The freeze did not recheck its credits.
+
+**Failures.**
+1. PREREG-001 not met: no acceptance run started by the latest start.
+2. The host was never reached by any session (R-20261227-003 blocked since 12-30).
+3. No signed run sheet for any day after 2026-12-28; the ceremony was never held; Leo's loop totals never arrived.
+
+**Receipt costs.**
+- Watcher: 1 run, 327.4 s wall, 537.0 s CPU, 1.220 GB storage, $0. Running: 13 runs, 4,105.7 s wall, 6,603.9 s CPU.
+- Mapping: 1 day, under 1 s.
+- Validate: valid, 0 errors, 0 warnings (74 events, 35 claims, 6 forecasts). Tests: 47 passed (101.9 s).
+- Generation at the freeze: 0 voice credits. Running voice-credit total (station era, final): 183,589 (154,032 + 29,557 reported by the new sheet).
+- Leo: 0 minutes during the freeze.
+- Agent time: about 30 min.
+- Tokens: not observable (null).

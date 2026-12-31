@@ -44,13 +44,13 @@
     },
     {
       "task": "Ceremony, proposed for the evening of 2026-12-29: Leo ends 'Future Radio Warmup', starts the new stream under its new title, and kicks it off. Record all three times. The A1 clock starts when the new stream is publicly live, so the changeover is outside the 24 hours",
-      "status": "queued",
-      "note": "Freeze 2026-12-30: not held. No reply to the 12-29 decision 1 (host tomorrow / start without the second source / let it miss). The ceremony and kickoff can still happen tonight before 23:59 EST only if Leo acts; otherwise A6 cannot be met."
+      "status": "blocked",
+      "note": "Freeze 2026-12-31: not held. Its purpose was to start the PREREG-001 acceptance run, whose latest start passed on 2026-12-30 23:59 EST. Whether to hold it at all after the deadline is Leo's decision (runbook 2027-01-01, decision 1); the warmup loop stays up until then."
     },
     {
       "task": "First swap, no earlier than 24 hours after the kickoff: a second stream from a different run sheet, with no code change. This demonstrates A2 on the public stream. The A1 run must finish within one stream before it",
-      "status": "queued",
-      "note": "No earlier than 24 h after kickoff."
+      "status": "blocked",
+      "note": "Freeze 2026-12-31: follows the ceremony, which is now Leo's decision (runbook 2027-01-01, decision 1)."
     },
     {
       "task": "Go or no-go at the 2026-12-29 freeze: a run sheet approved the day before with its preparation timed, the 2-hour soak passed, the new source checked and the outside observer working. If anything is missing, the warmup loop stays up and the ceremony moves. The latest start is 2026-12-30 23:59 EST",
@@ -187,6 +187,18 @@
       "status": "queued",
       "task_index": 5,
       "note": "Freeze 2026-12-30: not held. No reply to the 12-29 decision 1 (host tomorrow / start without the second source / let it miss). The ceremony and kickoff can still happen tonight before 23:59 EST only if Leo acts; otherwise A6 cannot be met."
+    },
+    {
+      "at": "2026-12-31T16:12:07-05:00",
+      "status": "blocked",
+      "task_index": 5,
+      "note": "Freeze 2026-12-31: not held. Its purpose was to start the PREREG-001 acceptance run, whose latest start passed on 2026-12-30 23:59 EST. Whether to hold it at all after the deadline is Leo's decision (runbook 2027-01-01, decision 1); the warmup loop stays up until then."
+    },
+    {
+      "at": "2026-12-31T16:12:07-05:00",
+      "status": "blocked",
+      "task_index": 6,
+      "note": "Freeze 2026-12-31: follows the ceremony, which is now Leo's decision (runbook 2027-01-01, decision 1)."
     }
   ]
 }

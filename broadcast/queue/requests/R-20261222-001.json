@@ -62,18 +62,18 @@
     },
     {
       "task": "M7 acceptance run A1–A6: aim to start on 2026-12-29, so that one more attempt is possible. The latest start is 2026-12-30 23:59 EST",
-      "status": "queued",
-      "note": "Freeze 2026-12-30: not started. Latest start 2026-12-30 23:59 EST, 7.8 h after this freeze (measured 16:10 EST). Prerequisites still missing: M5 soak on the host, signed run sheet for 12-30 (no 'start prep'), second source or Leo's choice to skip it. If it has not started by 23:59 EST, A6 is not met; the next freeze (12-31) records that and the final report follows."
+      "status": "blocked",
+      "note": "Freeze 2026-12-31: not met. The latest start, 2026-12-30 23:59 EST, passed with no run started: no signed run sheet, no soak on the host, host unreached, no ceremony, and no message from Leo since 2026-12-27 17:15 ET. A 24-hour run can no longer end by 2026-12-31 23:59 EST, so A6 (and with it A1 as registered) is not met. Any later run is outside PREREG-001 as registered; that is Leo's decision (runbook 2027-01-01, decision 1)."
     },
     {
       "task": "At every freeze: decisions still waiting for Leo, hours of work left, days left, and anything that would cost money or commit anybody, before it is incurred",
       "status": "in_progress",
-      "note": "Freeze 2026-12-30: reported in broadcast/runbook/2026-12-31.md section 5 and the PREREG-001 log, day 11."
+      "note": "Freeze 2026-12-31: reported in broadcast/runbook/2027-01-01.md section 5 and the PREREG-001 log. Goal closed as not met; decisions now cover what comes after PREREG-001."
     },
     {
       "task": "Final outcome report: met, not met or partial against A1–A6 as registered, whatever the result, with the evidence listed in the request",
-      "status": "queued",
-      "note": "After M7."
+      "status": "done",
+      "note": "Freeze 2026-12-31: research/cycle-ii/preregistrations/PREREG-001-OUTCOME.md. Goal not met: A3 met; A1, A2, A4, A5 and A6 not met as registered. frc-006 resolved_negative; ledger event evt-20261231-goal-006."
     }
   ],
   "status": "in_progress",
@@ -303,6 +303,24 @@
       "status": "in_progress",
       "task_index": 9,
       "note": "Freeze 2026-12-30: reported in broadcast/runbook/2026-12-31.md section 5 and the PREREG-001 log, day 11."
+    },
+    {
+      "at": "2026-12-31T16:12:07-05:00",
+      "status": "blocked",
+      "task_index": 8,
+      "note": "Freeze 2026-12-31: not met. The latest start, 2026-12-30 23:59 EST, passed with no run started: no signed run sheet, no soak on the host, host unreached, no ceremony, and no message from Leo since 2026-12-27 17:15 ET. A 24-hour run can no longer end by 2026-12-31 23:59 EST, so A6 (and with it A1 as registered) is not met. Any later run is outside PREREG-001 as registered; that is Leo's decision (runbook 2027-01-01, decision 1)."
+    },
+    {
+      "at": "2026-12-31T16:12:07-05:00",
+      "status": "done",
+      "task_index": 10,
+      "note": "Freeze 2026-12-31: research/cycle-ii/preregistrations/PREREG-001-OUTCOME.md. Goal not met: A3 met; A1, A2, A4, A5 and A6 not met as registered. frc-006 resolved_negative; ledger event evt-20261231-goal-006."
+    },
+    {
+      "at": "2026-12-31T16:12:07-05:00",
+      "status": "in_progress",
+      "task_index": 9,
+      "note": "Freeze 2026-12-31: reported in broadcast/runbook/2027-01-01.md section 5 and the PREREG-001 log. Goal closed as not met; decisions now cover what comes after PREREG-001."
     }
   ]
 }
