@@ -677,3 +677,42 @@ No outside research development today. M2 mapped the day: 5 candidates (1 change
 - Leo: 0 minutes during the freeze.
 - Agent time: about 30 min.
 - Tokens: not observable (null).
+
+### 2027-01-01, post-close entry (production freeze, 16:05 EST; unattended, as the daily scheduled task)
+
+PREREG-001 closed as not met on 2026-12-31; this entry is not a goal day. The stored freeze instructions still ask for a daily entry, so the freeze keeps the log as observation only until Leo decides what follows (runbook 2027-01-02, decision 1).
+
+**Distance.** `L_t` = **4 h** (final, frozen at close). `v_move` = **0 h**, `v_learn` = **0 h**.
+
+**Calendar.** Slack to 2026-12-30 23:59 EST: **−40.2 h** (measured 16:13 EST). The goal's own deadline, 2026-12-31 23:59 EST, passed 16.2 h ago.
+
+**Observation.** One complete run, `20270101T210812Z`, completeness 5/5, none unavailable. Receipt sha256 `b85608841ccfd669d6c8a1402abbb3a0bddb44b881136869d2006f2a575925f4`, parent `898175a9…`. **Cache:** a fresh (cold) session, but an earlier attempt, `20270101T210610Z`, was cut off after about 2 minutes by the session's command time limit. It wrote one observation (emad-dot-product, no change) and no receipt, and left partial mirrors, so the complete run saw emad-dot-product and pequalnp-proofs as warm and the other three as cold. The watcher is unchanged at the frozen `01496f3`.
+
+**Per-source developments (2027-01-01).**
+
+| Source | Research | Instrumentation |
+| :-- | :-- | :-- |
+| emad-dot-product | none | none |
+| pequalnp-proofs | none | none |
+| season-zero-kickoff | yes (self-observation): `goal/request-queue` fast-forwarded `68c0b89` → `c4498d3`, 1 mixed commit (the 12-31 freeze). Main unchanged at `d4b03d1` | yes: the log entry in that commit |
+| openai-math | **yes**: main `0364b3e` → `a2bbc6f`, "Merge pull request #12 from openai/codex/update-12-31", 94,055 files changed. `history.md` (read from a blobless clone, not built or run) adds families 388–391: Navier–Stokes blowup, Newtonian N-body escape and computation, failure of cosmic censorship in vacuum, and the 29-paper "arithmetic tensor curve" series claiming GRH and Generalized Ramanujan for GL(n) with Langlands reciprocity. 33 Lean comparator challenge statements added. **Claimed, not verified** | none |
+| three-constants | none | none |
+
+M2 mapped the day: 5 candidates (2 changed: openai-math, season-zero-kickoff; 3 unchanged; 0 unknown), valid, pending Leo's review (payload `fb9242b6…`), with the 20 still pending from 12-28 to 12-31. J(t) and Φ(t) are not reported: candidates are unreviewed.
+
+**Freeze-day checks.** No CTE-001 or PREREG-001 rule falls due today: PREREG-001 is closed and its audience comparison closed with no treatment day. CTE-001 §4: tag `cte-001/watcher-v1` still `7ef3b10` → `01496f3` (GitHub API, 16:13 EST); no arm run. PRs #2–#5 still open, none merged; no rebase.
+
+**Queue.** No new request since R-20261227-003. Runbook: `broadcast/runbook/2027-01-02.md`. No studio work queued or made outside the queue; `gods-vs-monsters` unchanged at `e3b0cb5`.
+
+**Failures.**
+1. The first watcher attempt was killed by the session's 2-minute command limit (an operator error in this freeze, not a watcher fault). Its partial observation stays on disk; it has no receipt.
+2. Carried: the host was never reached; no signed run sheet after 2026-12-28; no ceremony; Leo's loop totals never arrived.
+
+**Receipt costs.**
+- Watcher: 1 complete run, 236.4 s wall, 447.6 s CPU, 2.419 GB storage, $0; plus the interrupted attempt, about 120 s wall (CPU not recorded). Running: 14 complete runs, 4,342.1 s wall, 7,051.5 s CPU.
+- Mapping: 1 day, 0.1 s.
+- Validate: valid, 0 errors, 0 warnings (74 events, 35 claims, 6 forecasts). Tests: 47 passed (82.4 s).
+- Generation at the freeze: 0 voice credits. Running voice-credit total (station era): 183,589 (unchanged).
+- Leo: 0 minutes during the freeze.
+- Agent time: about 25 min.
+- Tokens: not observable (null).

@@ -1,0 +1,273 @@
+{
+  "schema_version": "0.1",
+  "mapper_version": "m2-0.1",
+  "watch_date": "2027-01-01",
+  "daily_view": {
+    "locator": "broadcast/watch/daily/2027-01-01.json",
+    "sha256": "7d025100cc9d727f20998a4fd658c3a95f7a701b3feec333050cb989d50e5e5c"
+  },
+  "mapping_config_sha256": "0aad519fae77dbacc82376e9a44bbd7419ecb5449ea500ac651179da45b78433",
+  "rule": "candidates only; nothing enters chronology/ without a named reviewer's accept in reviews.jsonl",
+  "counts": {
+    "changed": 2,
+    "unchanged": 3,
+    "unknown": 0
+  },
+  "candidates": [
+    {
+      "candidate_id": "cand-20270101-emad-dot-product",
+      "source_id": "emad-dot-product",
+      "watch_date": "2027-01-01",
+      "outcome": "unchanged",
+      "watch_status": "verified_no_change",
+      "self_observation": false,
+      "proposed_event": {
+        "schema_version": "0.1",
+        "event_id": "evt-watch-20270101-emad-dot-product",
+        "event_type": "claim_recorded",
+        "claim_id": "clm-watch-emad-dot-product",
+        "actor_ids": [
+          "act-watch-emad-dot-product"
+        ],
+        "question_ids": [
+          "Q-003",
+          "Q-004"
+        ],
+        "occurred_at": null,
+        "first_documented_at": "2027-01-01T21:08:12Z",
+        "public_disclosed_at": null,
+        "recorded_at": "2027-01-01T21:08:12Z",
+        "time_precision": "day",
+        "claim_type": "empirically_observed",
+        "verification_status": "unreviewed",
+        "summary": "Emad Mostaque, A Dot Product Is All You Need: verified no change on 2027-01-01 (watcher run 20270101T210812Z); refs and default branch match the previous successful observation (2027-01-01T21:06:10Z).",
+        "assumptions": [
+          "Observed through git only: no pull requests, issues, CI or file contents",
+          "Commit subjects are the source's own words, quoted, not checked"
+        ],
+        "evidence": [
+          {
+            "locator": "broadcast/watch/observations/2027-01-01/20270101T210812Z/emad-dot-product.json",
+            "sha256": "41784eb63d8922314c9b9915aebab2fe45dafdad8e0cd58ab8aa4f35971d1c54",
+            "license": "CC-BY-4.0-proposed"
+          },
+          {
+            "locator": "broadcast/watch/daily/2027-01-01.json",
+            "sha256": "7d025100cc9d727f20998a4fd658c3a95f7a701b3feec333050cb989d50e5e5c",
+            "license": "CC-BY-4.0-proposed"
+          }
+        ],
+        "resource_receipt": null,
+        "supersedes": [],
+        "visibility": "public"
+      },
+      "proposed_claim": null,
+      "mapper_notes": [],
+      "mapping_rationale": "Future Radio Ext 02 (One Dot Product): a single-mechanism account of learned computation, read as structural transfer and accumulated-intelligence economics"
+    },
+    {
+      "candidate_id": "cand-20270101-pequalnp-proofs",
+      "source_id": "pequalnp-proofs",
+      "watch_date": "2027-01-01",
+      "outcome": "unchanged",
+      "watch_status": "verified_no_change",
+      "self_observation": false,
+      "proposed_event": {
+        "schema_version": "0.1",
+        "event_id": "evt-watch-20270101-pequalnp-proofs",
+        "event_type": "claim_recorded",
+        "claim_id": "clm-watch-pequalnp-proofs",
+        "actor_ids": [
+          "act-watch-pequalnp-proofs"
+        ],
+        "question_ids": [
+          "Q-001"
+        ],
+        "occurred_at": null,
+        "first_documented_at": "2027-01-01T21:08:12Z",
+        "public_disclosed_at": null,
+        "recorded_at": "2027-01-01T21:08:12Z",
+        "time_precision": "day",
+        "claim_type": "empirically_observed",
+        "verification_status": "unreviewed",
+        "summary": "P vs NP research watch (open-goat): verified no change on 2027-01-01 (watcher run 20270101T210812Z); refs and default branch match the previous successful observation (2026-12-31T21:05:59Z).",
+        "assumptions": [
+          "Observed through git only: no pull requests, issues, CI or file contents",
+          "Commit subjects are the source's own words, quoted, not checked"
+        ],
+        "evidence": [
+          {
+            "locator": "broadcast/watch/observations/2027-01-01/20270101T210812Z/pequalnp-proofs.json",
+            "sha256": "0fbd0439be9c014a75d22aa3a2c2dd5cf0510c9b6e8125f437ce1213e27703ac",
+            "license": "CC-BY-4.0-proposed"
+          },
+          {
+            "locator": "broadcast/watch/daily/2027-01-01.json",
+            "sha256": "7d025100cc9d727f20998a4fd658c3a95f7a701b3feec333050cb989d50e5e5c",
+            "license": "CC-BY-4.0-proposed"
+          }
+        ],
+        "resource_receipt": null,
+        "supersedes": [],
+        "visibility": "public"
+      },
+      "proposed_claim": null,
+      "mapper_notes": [],
+      "mapping_rationale": "Continues the Temporal Dynamics Observatory P vs NP watch (clm-tdo-001, clm-tdo-002)"
+    },
+    {
+      "candidate_id": "cand-20270101-season-zero-kickoff",
+      "source_id": "season-zero-kickoff",
+      "watch_date": "2027-01-01",
+      "outcome": "changed",
+      "watch_status": "new_developments",
+      "self_observation": true,
+      "proposed_event": {
+        "schema_version": "0.1",
+        "event_id": "evt-watch-20270101-season-zero-kickoff",
+        "event_type": "claim_recorded",
+        "claim_id": "clm-watch-season-zero-kickoff",
+        "actor_ids": [
+          "act-leo-guinan"
+        ],
+        "question_ids": [],
+        "occurred_at": null,
+        "first_documented_at": "2027-01-01T21:08:12Z",
+        "public_disclosed_at": null,
+        "recorded_at": "2027-01-01T21:08:12Z",
+        "time_precision": "day",
+        "claim_type": "source_reported",
+        "verification_status": "unreviewed",
+        "summary": "MetaSPN Season Zero (this repository): changed on 2027-01-01 (watcher run 20270101T210812Z). goal/request-queue moved 68c0b89 -> c4498d3 (fast-forward; 1 commit(s): 1 mixed).",
+        "assumptions": [
+          "Observed through git only: no pull requests, issues, CI or file contents",
+          "Commit subjects are the source's own words, quoted, not checked"
+        ],
+        "evidence": [
+          {
+            "locator": "broadcast/watch/observations/2027-01-01/20270101T210812Z/season-zero-kickoff.json",
+            "sha256": "20dae794f70842f60e3e347b9e5b7162650d209b74973fca2f7c2f6b524aa60c",
+            "license": "CC-BY-4.0-proposed"
+          },
+          {
+            "locator": "broadcast/watch/daily/2027-01-01.json",
+            "sha256": "7d025100cc9d727f20998a4fd658c3a95f7a701b3feec333050cb989d50e5e5c",
+            "license": "CC-BY-4.0-proposed"
+          }
+        ],
+        "resource_receipt": null,
+        "supersedes": [],
+        "visibility": "public"
+      },
+      "proposed_claim": null,
+      "mapper_notes": [
+        "self-observation: the station's own repository; no question links, never counted as convergence"
+      ],
+      "mapping_rationale": "The station's own repository. Its deltas are mapped as self-observation with no question links, so the station cannot observe itself into apparent convergence"
+    },
+    {
+      "candidate_id": "cand-20270101-openai-math",
+      "source_id": "openai-math",
+      "watch_date": "2027-01-01",
+      "outcome": "changed",
+      "watch_status": "new_developments",
+      "self_observation": false,
+      "proposed_event": {
+        "schema_version": "0.1",
+        "event_id": "evt-watch-20270101-openai-math",
+        "event_type": "claim_recorded",
+        "claim_id": "clm-watch-openai-math",
+        "actor_ids": [
+          "act-watch-openai-math"
+        ],
+        "question_ids": [
+          "Q-001",
+          "Q-004"
+        ],
+        "occurred_at": "2026-12-31T14:34:17-08:00",
+        "first_documented_at": "2027-01-01T21:08:12Z",
+        "public_disclosed_at": null,
+        "recorded_at": "2027-01-01T21:08:12Z",
+        "time_precision": "day",
+        "claim_type": "source_reported",
+        "verification_status": "unreviewed",
+        "summary": "OpenAI, math (machine-generated proofs and Lean): changed on 2027-01-01 (watcher run 20270101T210812Z). default branch 0364b3e -> a2bbc6f, 1 new commit(s) (1 research); subjects as written by the source: \"Merge pull request #12 from openai/codex/update-12-31\"; main moved 0364b3e -> a2bbc6f (fast-forward; 2 commit(s): 2 research).",
+        "assumptions": [
+          "Observed through git only: no pull requests, issues, CI or file contents",
+          "Commit subjects are the source's own words, quoted, not checked"
+        ],
+        "evidence": [
+          {
+            "locator": "broadcast/watch/observations/2027-01-01/20270101T210812Z/openai-math.json",
+            "sha256": "bd92cbe4ecb5df9fa9091fd2c8fcc385671d2135c034d6a7ca34f9c4c27e3c7e",
+            "license": "CC-BY-4.0-proposed"
+          },
+          {
+            "locator": "broadcast/watch/daily/2027-01-01.json",
+            "sha256": "7d025100cc9d727f20998a4fd658c3a95f7a701b3feec333050cb989d50e5e5c",
+            "license": "CC-BY-4.0-proposed"
+          }
+        ],
+        "resource_receipt": null,
+        "supersedes": [],
+        "visibility": "public"
+      },
+      "proposed_claim": null,
+      "mapper_notes": [],
+      "mapping_rationale": "Machine-generated proofs and Lean: formal results and transfer across problem families (Ext 04, Twenty-Five Hundred Pages)"
+    },
+    {
+      "candidate_id": "cand-20270101-three-constants",
+      "source_id": "three-constants",
+      "watch_date": "2027-01-01",
+      "outcome": "unchanged",
+      "watch_status": "verified_no_change",
+      "self_observation": false,
+      "proposed_event": {
+        "schema_version": "0.1",
+        "event_id": "evt-watch-20270101-three-constants",
+        "event_type": "claim_recorded",
+        "claim_id": "clm-watch-three-constants",
+        "actor_ids": [
+          "act-walter-external"
+        ],
+        "question_ids": [
+          "Q-001",
+          "Q-003"
+        ],
+        "occurred_at": null,
+        "first_documented_at": "2027-01-01T21:08:12Z",
+        "public_disclosed_at": null,
+        "recorded_at": "2027-01-01T21:08:12Z",
+        "time_precision": "day",
+        "claim_type": "empirically_observed",
+        "verification_status": "unreviewed",
+        "summary": "Walter Henrique Alves da Silva, three-constants: verified no change on 2027-01-01 (watcher run 20270101T210812Z); refs and default branch match the previous successful observation (2026-12-31T21:05:59Z).",
+        "assumptions": [
+          "Observed through git only: no pull requests, issues, CI or file contents",
+          "Commit subjects are the source's own words, quoted, not checked"
+        ],
+        "evidence": [
+          {
+            "locator": "broadcast/watch/observations/2027-01-01/20270101T210812Z/three-constants.json",
+            "sha256": "e643c113b1ecedcec6b48e5faae456533c7bb83fa4ac87c8c609c163935c39c8",
+            "license": "CC-BY-4.0-proposed"
+          },
+          {
+            "locator": "broadcast/watch/daily/2027-01-01.json",
+            "sha256": "7d025100cc9d727f20998a4fd658c3a95f7a701b3feec333050cb989d50e5e5c",
+            "license": "CC-BY-4.0-proposed"
+          }
+        ],
+        "resource_receipt": null,
+        "supersedes": [],
+        "visibility": "public"
+      },
+      "proposed_claim": null,
+      "mapper_notes": [],
+      "mapping_rationale": "Same questions as the earlier watch entry clm-ext-walter-001 (Ext 05, Three Constants)"
+    }
+  ],
+  "unmapped": [],
+  "payload_sha256": "fb9242b691b0db85cbdea680d7558fa999a75e8170648b8cdfb907054a0d643c"
+}

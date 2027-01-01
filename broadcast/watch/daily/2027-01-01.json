@@ -1,0 +1,119 @@
+{
+  "schema_version": "0.2",
+  "watch_date": "2027-01-01",
+  "derived_from_runs": [
+    "20270101T210610Z",
+    "20270101T210812Z"
+  ],
+  "receipts": [],
+  "sources": [
+    {
+      "source_id": "emad-dot-product",
+      "label": "Emad Mostaque, A Dot Product Is All You Need",
+      "runs": [
+        {
+          "run_id": "20270101T210610Z",
+          "status": "verified_no_change",
+          "observation_sha256": "fe050ef83807138a9bd20e9e7a1db648e4bc029e034f46323c9cb1f4cae08669"
+        },
+        {
+          "run_id": "20270101T210812Z",
+          "status": "verified_no_change",
+          "observation_sha256": "d172ad2027e47694402b7d0570615c7dc3856d7aa90d494213eed55abadd0f9b"
+        }
+      ],
+      "new_commits": [],
+      "ref_events": [],
+      "status": "verified_no_change",
+      "research_commits": 0,
+      "instrumentation_commits": 0
+    },
+    {
+      "source_id": "openai-math",
+      "label": "OpenAI, math (machine-generated proofs and Lean)",
+      "runs": [
+        {
+          "run_id": "20270101T210812Z",
+          "status": "new_developments",
+          "observation_sha256": "74183cd8ad38d82584ea8656f36520f70b203b9e2460d5c6e6ad475679ccc1e0"
+        }
+      ],
+      "new_commits": [
+        {
+          "sha": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+          "committed_at": "2026-12-31T14:34:17-08:00",
+          "subject": "Merge pull request #12 from openai/codex/update-12-31",
+          "class": "research"
+        }
+      ],
+      "ref_events": [
+        {
+          "run_id": "20270101T210812Z",
+          "kind": "moved",
+          "ref": "refs/heads/main",
+          "class": "research"
+        }
+      ],
+      "status": "new_developments",
+      "research_commits": 1,
+      "instrumentation_commits": 0
+    },
+    {
+      "source_id": "pequalnp-proofs",
+      "label": "P vs NP research watch (open-goat)",
+      "runs": [
+        {
+          "run_id": "20270101T210812Z",
+          "status": "verified_no_change",
+          "observation_sha256": "645bae54e87968ef304b1dac5a8b16952e8f1b93476924f73a13510e95f75130"
+        }
+      ],
+      "new_commits": [],
+      "ref_events": [],
+      "status": "verified_no_change",
+      "research_commits": 0,
+      "instrumentation_commits": 0
+    },
+    {
+      "source_id": "season-zero-kickoff",
+      "label": "MetaSPN Season Zero (this repository)",
+      "runs": [
+        {
+          "run_id": "20270101T210812Z",
+          "status": "new_developments",
+          "observation_sha256": "044b523c95986cb2763e8ca8aa6fa5e437921fcbbccba1f168a091fef873cf72"
+        }
+      ],
+      "new_commits": [],
+      "ref_events": [
+        {
+          "run_id": "20270101T210812Z",
+          "kind": "moved",
+          "ref": "refs/heads/goal/request-queue",
+          "class": "research"
+        }
+      ],
+      "status": "new_developments",
+      "research_commits": 0,
+      "instrumentation_commits": 0
+    },
+    {
+      "source_id": "three-constants",
+      "label": "Walter Henrique Alves da Silva, three-constants",
+      "runs": [
+        {
+          "run_id": "20270101T210812Z",
+          "status": "verified_no_change",
+          "observation_sha256": "056053dab0977ee0f92c61756e82b30d80004030b71b0790c7f71c5c3c431a82"
+        }
+      ],
+      "new_commits": [],
+      "ref_events": [],
+      "status": "verified_no_change",
+      "research_commits": 0,
+      "instrumentation_commits": 0
+    }
+  ],
+  "rule": "daily status is the most informative status across that date's runs (new_developments > baseline > verified_no_change > unavailable); runs are never overwritten; each run's receipt is in its own run directory (receipts list = those present when this view was derived)",
+  "payload_sha256": "d6ac4b3239c3ca1d15291a3cce72359edacc787950239e57da3ca182b7a8909e"
+}

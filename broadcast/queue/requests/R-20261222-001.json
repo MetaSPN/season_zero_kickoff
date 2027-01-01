@@ -68,7 +68,7 @@
     {
       "task": "At every freeze: decisions still waiting for Leo, hours of work left, days left, and anything that would cost money or commit anybody, before it is incurred",
       "status": "in_progress",
-      "note": "Freeze 2026-12-31: reported in broadcast/runbook/2027-01-01.md section 5 and the PREREG-001 log. Goal closed as not met; decisions now cover what comes after PREREG-001."
+      "note": "Freeze 2027-01-01: reported in broadcast/runbook/2027-01-02.md section 5 and the PREREG-001 log (post-close entry). Goal closed as not met on 12-31; no reply from Leo since 2026-12-27 17:15 ET."
     },
     {
       "task": "Final outcome report: met, not met or partial against A1–A6 as registered, whatever the result, with the evidence listed in the request",
@@ -321,6 +321,12 @@
       "status": "in_progress",
       "task_index": 9,
       "note": "Freeze 2026-12-31: reported in broadcast/runbook/2027-01-01.md section 5 and the PREREG-001 log. Goal closed as not met; decisions now cover what comes after PREREG-001."
+    },
+    {
+      "at": "2027-01-01T16:13:01-05:00",
+      "status": "in_progress",
+      "task_index": 9,
+      "note": "Freeze 2027-01-01: reported in broadcast/runbook/2027-01-02.md section 5 and the PREREG-001 log (post-close entry). Goal closed as not met on 12-31; no reply from Leo since 2026-12-27 17:15 ET."
     }
   ]
 }

@@ -13,7 +13,7 @@
     {
       "task": "At each daily freeze: process all queued requests in one batch and write the daily runbook for Leo's approval",
       "status": "in_progress",
-      "note": "Freeze 2026-12-31: runbook broadcast/runbook/2027-01-01.md written. No new request since R-20261227-003."
+      "note": "Freeze 2027-01-01: runbook broadcast/runbook/2027-01-02.md written. No new request since R-20261227-003. Running as observation only (PREREG-001 closed; Leo has not chosen a next step)."
     }
   ],
   "status": "in_progress",
@@ -106,6 +106,12 @@
       "status": "in_progress",
       "task_index": 1,
       "note": "Freeze 2026-12-31: runbook broadcast/runbook/2027-01-01.md written. No new request since R-20261227-003."
+    },
+    {
+      "at": "2027-01-01T16:12:58-05:00",
+      "status": "in_progress",
+      "task_index": 1,
+      "note": "Freeze 2027-01-01: runbook broadcast/runbook/2027-01-02.md written. No new request since R-20261227-003. Running as observation only (PREREG-001 closed; Leo has not chosen a next step)."
     }
   ]
 }
