@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1",
+  "baseline_id": "three-constants-2026-12-20",
+  "request": "R-20261220-001",
+  "recorded_at_utc": "2026-12-20T21:35:00Z",
+  "recorded_by": "Claude (Future Radio studio), production freeze 2026-12-20",
+  "source": {
+    "url": "https://github.com/faltz009/three-constants",
+    "commit": "85de78d51bb5ecdffeaa2c08ee64f92d9fde43e4",
+    "commits_total": 3,
+    "first_commit": "708928b 2026-12-19T19:10:37-03:00",
+    "announcement": "https://x.com/Faltz009/status/2134656103866630191 (2026-12-20 09:24 ET; author named as a source only)",
+    "paper_doi": "10.5281/zenodo.25427265 (as stated in README; not fetched)"
+  },
+  "handling": "Cloned to a fresh /tmp/untrusted/three-constants; read only. Nothing built or executed (lake build, checks/*.py and the .rs verifier were not run).",
+  "files_sha256": {
+    "paper/three-constants.pdf": "0c619d2a7ab749c62609732bc51a511134ae0d521b051236b0bd764455d3be56",
+    "paper/three-constants.tex": "65274fa4570ece5d9dbd8f9e0ce664f4e91cd47f9c88e56d86b2931fe28be5ba",
+    "lean/CarrierOperators.lean": "4aee5e5075ad3e71a303b1a2c57f2e586938faf737a00225b18a5bbef94a97c5",
+    "lean/FanGeometry.lean": "43347799b68f753c5538e6dab143f738aa25025e261ee2ea5c661a0efbf80659",
+    "lean/ParticleZooTheorems.lean": "41219681b6538d7c82c48dab7da839c0939e02fff305dc642f45c73720f07e09",
+    "lean/ShellCheck.lean": "818c71c29d713df887cec9db9c1ad6e0d4085561b073dd8805f2735bf44a3c2e",
+    "lean/lean-toolchain": "8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205",
+    "results/constants.csv": "484fd2a50a6741aea716072d06834fa972d52b6cd31b5a7df6a399a3eef396d4",
+    "README.md": "0df602d4647e1aa738ba2eb06d1326b1a655d52781a32526a4b10afc67198a72"
+  },
+  "lean_scope": {
+    "toolchain": "leanprover/lean4:v4.37.1, core only, no Mathlib",
+    "theorems": 86,
+    "files": 4,
+    "lines": 1247,
+    "text_search": "no 'sorry', 'admit', axiom declarations, native_decide, implemented_by or extern attributes found",
+    "what_is_proved": "Statements about natural numbers and rationals, e.g. n(n-1)(n-2)(n+1)=24 with n>2 forces n=3; (p^2-1)(q^2-1) | 24pq with 2<=p<q forces (p,q)=(2,3); anomaly-cancellation equations force hypercharges 1/6, -1/2, -2/3, 1/3; partial sums of S^4 shell series against harmonic numbers.",
+    "what_is_not_in_lean": "pi, e and zeta(5) as real numbers; the three physical formulas; any statement linking the integers to alpha, m_p/m_e or G. The physical reading of each premise is argued in the paper, not checked."
+  },
+  "status": "claimed, not verified",
+  "payload_sha256": "37b43d3bba90d6981b5d912a1ca0823f9de2c0d2445d789367b72b96b0698162"
+}

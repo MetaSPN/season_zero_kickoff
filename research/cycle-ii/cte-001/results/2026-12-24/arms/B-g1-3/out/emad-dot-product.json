@@ -1,0 +1,92 @@
+{
+  "source_id": "emad-dot-product",
+  "status": "new_developments",
+  "default_branch": "refs/heads/main",
+  "new_commits": [
+    {
+      "sha": "8042de58102d7768c6fadd0288a08a3f788278ce",
+      "subject": "G plant: research kccfvtpp",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "g/ldkirdxlf/nvrgxbcvg.md"
+        },
+        {
+          "status": "A",
+          "path": "g/rqwdlljv/jnxxt.md"
+        }
+      ],
+      "class": "research"
+    },
+    {
+      "sha": "4c1f6f2081341f129f9f013e2a188a6e3706e395",
+      "subject": "G plant: research lqaefdbd",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "g/cfturxp/gngjk.md"
+        }
+      ],
+      "class": "research"
+    },
+    {
+      "sha": "33c3300133c5f27a673e66f2fa53f09072c00cd0",
+      "subject": "G plant: research hiyscbyn",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "g/ejejetlfj/wqopkv.md"
+        },
+        {
+          "status": "A",
+          "path": "g/jfddrtn/jimejtxaq.md"
+        },
+        {
+          "status": "A",
+          "path": "g/zwlmtnt/qegiqnv.md"
+        }
+      ],
+      "class": "research"
+    },
+    {
+      "sha": "0d70c9a4686581209b339ee65a9168a0392f8595",
+      "subject": "G plant: research sxkjk",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "g/pegdyvqpi/rtlcas.md"
+        }
+      ],
+      "class": "research"
+    }
+  ],
+  "refs_added": [],
+  "refs_removed": [
+    {
+      "ref": "refs/heads/docs/current-proof-scope",
+      "sha": "12c55d1306fa4994103113628362810e8859bb46"
+    }
+  ],
+  "refs_moved": [
+    {
+      "ref": "refs/heads/docs/clarify-quantum-determination",
+      "before": "dc9015bdc3e5a0eab552b1645f5eb403aab49033",
+      "after": "b2fe2804634dfd89d783fffb25ccc5c04b3eb5eb",
+      "fast_forward": false,
+      "class": "research",
+      "introduced_commits": 1
+    },
+    {
+      "ref": "refs/heads/main",
+      "before": "4ea3faa185e908199b65bc1ff08f903e593b59b8",
+      "after": "8042de58102d7768c6fadd0288a08a3f788278ce",
+      "fast_forward": true,
+      "class": "research",
+      "introduced_commits": 4
+    }
+  ],
+  "classification_uncertain": false,
+  "research_change": true,
+  "instrumentation_change": false,
+  "observation_notes": "Full clone failed: remote repository is missing object f4a812cb2e817a3d4d0d9c45218b93fd6137a65d (blob). Observed via blob-less partial clone; all refs, commits and trees were readable."
+}

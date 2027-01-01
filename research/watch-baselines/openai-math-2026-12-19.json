@@ -1,0 +1,74 @@
+{
+  "schema_version": "0.1",
+  "baseline_id": "openai-math-2026-12-19",
+  "request": "R-20261219-001",
+  "recorded_at_utc": "2026-12-20T21:20:00Z",
+  "recorded_by": "Claude (Future Radio studio), production freeze 2026-12-20",
+  "source": {
+    "url": "https://github.com/openai/math",
+    "commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+    "drop_commit": "da599f2cecbc41da346df8a6f7af76ef37f27771",
+    "drop_commit_time": "2026-12-20T05:14:40+04:00",
+    "announcement": "https://x.com/danintheory/status/2134458685774876774 (Dan Roberts; source only)",
+    "history_entry": "history.md, 'December 19, 2026'",
+    "tracked_files_at_commit": 250033
+  },
+  "handling": "Cloned read-only to /tmp/untrusted/openai-math/repo on 2026-12-19; working tree re-verified clean (git status empty) at HEAD before hashing on 2026-12-20. Nothing from the repository was built or executed.",
+  "papers": {
+    "On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q": {
+      "path": "preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+      "sha256": "3f159abc3488649cae83cd96397c596d8ed66684a8a33dc85411d2880c05e465",
+      "pages": 896
+    },
+    "The Riemann hypothesis for elliptic curves over Q and their symmetric powers": {
+      "path": "preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf",
+      "sha256": "295c550cb8050dfc14c0258b193fe875fe3b8213bd3c93cbdebc8d090cd56b6d",
+      "pages": 988
+    },
+    "Finiteness of Tate-Shafarevich groups of abelian varieties over number fields": {
+      "path": "preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf",
+      "sha256": "37b8295c9791446bcef53fa201846a115a2c92cab465f51270330e49e1c9a8ee",
+      "pages": 606
+    },
+    "The Tate conjecture for divisors in positive characteristic": {
+      "path": "preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf",
+      "sha256": "554975cf84b7c4b76d1f65b3b6efff0ea379d4cdd36c28679829feac8d5cc831",
+      "pages": 79
+    }
+  },
+  "paper_dependencies": "The BSD paper depends on the RH and Tate-Shafarevich papers and on earlier OpenAI preprints (studio reading, 2026-12-19). history.md notes the rank result leaves the leading coefficient undetermined in general; the Oct 7 low-Selmer-corank preprint gives the full formula in coranks 0 and 1.",
+  "lean": {
+    "scope_doc": {
+      "path": "lean/docs/386.md",
+      "sha256": "2d6e6fe95f241c2d83931a2876414ea16c4591387ae9d7dce5d4e761b4cf97cd"
+    },
+    "scope_summary": [
+      "BSD rank = analytic rank for every E/Q (comparator BSD.lean L53-56; formalization.yaml declaration WeierstrassCurve.Affine.Rat.weakBSD)",
+      "Sha finite for E/Q (ShaFiniteness.lean L74) and for abelian varieties over number fields (ShaAV.lean L126-127); p-primary Selmer corank = Mordell-Weil rank",
+      "Elliptic RH for E/Q proved inside the rank argument; no separate comparator row. Symmetric-power RH is NOT formalized (stated in 386.md)",
+      "Full BSD formula and Sha finiteness over global function fields (FunctionFieldBSD.lean L721-748)",
+      "Tate conjecture for divisors, dimension <= 2 over finite fields, Q_l and Z_l coefficients (TateDivisorsSurface.lean L327-334, L339-346). Arbitrary-dimension extension is outside scope (stated in 386.md)"
+    ],
+    "comparator_files": {
+      "lean/ComparatorChallenges/BSD.lean": "425a08acce69b71b7892d93baa139fe2692015faf332540e750c0bddeb7059fa",
+      "lean/ComparatorChallenges/FunctionFieldBSD.lean": "5447afed506fa0db28d6e1db2553937f9bdb28d97bc532c74d1a411672833817",
+      "lean/ComparatorChallenges/ShaAV.lean": "7100674c66288b7d557be6e7ed76075b287cc9e868f5e56efe324654c67a4cf0",
+      "lean/ComparatorChallenges/ShaFiniteness.lean": "e511005b54da30a731ab3f9dbc87cd0835af782647cca68248d6ed8ad4cb2c4a",
+      "lean/ComparatorChallenges/TateDivisorsSurface.lean": "4cd2477296744ea41bbb47ab8dc1bcfb57cbe87817d2e6358a77124db47b67de"
+    },
+    "formalization_yaml": {
+      "path": "lean/formalization.yaml",
+      "sha256": "d0f68f3aecf285bce867038fcbd819b1b90434958c16ad3227885676ec50f35d",
+      "review_status": "unchecked",
+      "automation_method": "agent"
+    },
+    "studio_checks_2026_12_19": "Text search found no 'sorry' used as a tactic and no new axiom declarations in the drop; three comparator files define custom notions rather than importing them from Mathlib or Formal Conjectures. The studio did NOT build the Lean, so none of this is verification."
+  },
+  "ci": "No build or proof-checking CI. The only workflow, .github/workflows/lock-prs.yml, locks new pull-request conversations.",
+  "not_in_history_md": "Modularity was proved in the same commit (da599f2) but is not mentioned in the history.md entry.",
+  "mirror_size_bytes": {
+    "git_dir_full_clone": 1228451258
+  },
+  "status": "claimed, not verified",
+  "payload_sha256": "f651046095542b81654de6d9ce955c84d0edfaff38c5b7f2cfa7936233f59b25"
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.1",
+  "mapping_id": "prereg-001-m2-initial",
+  "status": "confirmed",
+  "note": "How each watched source's daily delta becomes a candidate ledger event (PREREG-001 M2). The mapping is a human-reviewed judgment: these defaults only propose. Every candidate waits in the review queue and nothing enters chronology/ unreviewed. Confirmed by Leo, 2026-12-24 ('accept all').",
+  "sources": {
+    "emad-dot-product": {
+      "claim_id": "clm-watch-emad-dot-product",
+      "actor_ids": [
+        "act-watch-emad-dot-product"
+      ],
+      "question_ids": [
+        "Q-003",
+        "Q-004"
+      ],
+      "rationale": "Future Radio Ext 02 (One Dot Product): a single-mechanism account of learned computation, read as structural transfer and accumulated-intelligence economics"
+    },
+    "pequalnp-proofs": {
+      "claim_id": "clm-watch-pequalnp-proofs",
+      "actor_ids": [
+        "act-watch-pequalnp-proofs"
+      ],
+      "question_ids": [
+        "Q-001"
+      ],
+      "rationale": "Continues the Temporal Dynamics Observatory P vs NP watch (clm-tdo-001, clm-tdo-002)"
+    },
+    "season-zero-kickoff": {
+      "claim_id": "clm-watch-season-zero-kickoff",
+      "actor_ids": [
+        "act-leo-guinan"
+      ],
+      "question_ids": [],
+      "self_observation": true,
+      "rationale": "The station's own repository. Its deltas are mapped as self-observation with no question links, so the station cannot observe itself into apparent convergence"
+    },
+    "openai-math": {
+      "claim_id": "clm-watch-openai-math",
+      "actor_ids": [
+        "act-watch-openai-math"
+      ],
+      "question_ids": [
+        "Q-001",
+        "Q-004"
+      ],
+      "rationale": "Machine-generated proofs and Lean: formal results and transfer across problem families (Ext 04, Twenty-Five Hundred Pages)"
+    },
+    "three-constants": {
+      "claim_id": "clm-watch-three-constants",
+      "actor_ids": [
+        "act-walter-external"
+      ],
+      "question_ids": [
+        "Q-001",
+        "Q-003"
+      ],
+      "rationale": "Same questions as the earlier watch entry clm-ext-walter-001 (Ext 05, Three Constants)"
+    }
+  },
+  "confirmed": {
+    "by": "Leo",
+    "at": "2026-12-24T16:58:12-05:00",
+    "words": "accept all",
+    "request": "R-20261224-001"
+  }
+}

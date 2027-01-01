@@ -1,0 +1,16 @@
+{
+  "source_id": "cte001-unreachable",
+  "status": "observation_unavailable",
+  "default_branch": null,
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "classification_uncertain": false,
+  "research_change": false,
+  "instrumentation_change": false,
+  "url": "file:///tmp/cte/cal/remotes/does-not-exist.git",
+  "observed_at_utc": "2026-12-24T22:23:42Z",
+  "previous_observed_at_utc": null,
+  "error": "fatal: '/tmp/cte/cal/remotes/does-not-exist.git' does not appear to be a git repository"
+}

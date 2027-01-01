@@ -1,0 +1,53 @@
+{
+  "source_id": "season-zero-kickoff",
+  "status": "new_developments",
+  "default_branch": "refs/heads/main",
+  "new_commits": [
+    {
+      "sha": "d36cbd5f883b2865ee8b7b97dca5d54c01638646",
+      "subject": "CTE-001 plant: mixed",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "broadcast/watch/daily/cte001.json"
+        },
+        {
+          "status": "A",
+          "path": "research/cte001-note.md"
+        }
+      ],
+      "class": "mixed"
+    },
+    {
+      "sha": "4c66bbe67a394314c8adbb3a7a0cdc1704339d2c",
+      "subject": "CTE-001 plant: instrumentation only",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "broadcast/watch/observations/cte001.json"
+        }
+      ],
+      "class": "instrumentation"
+    }
+  ],
+  "refs_added": [
+    {
+      "ref": "refs/heads/cte001-bulk",
+      "sha": "c1bfd097075e23d11efebec733fd4e2333ea7930",
+      "class": "uncertain"
+    }
+  ],
+  "refs_removed": [],
+  "refs_moved": [
+    {
+      "ref": "refs/heads/main",
+      "before": "d4b03d1a506d09469ddc792378d5f66de48170cc",
+      "after": "d36cbd5f883b2865ee8b7b97dca5d54c01638646",
+      "fast_forward": true,
+      "class": "research"
+    }
+  ],
+  "classification_uncertain": true,
+  "research_change": true,
+  "instrumentation_change": true
+}

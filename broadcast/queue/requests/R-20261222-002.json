@@ -1,0 +1,204 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261222-002",
+  "received_at": "2026-12-22T20:44:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "yes, I accept. And let's do this, we should have a ceremony where I end the existing stream, start a new one with a fresh title, and kick it off.\n\nthis way we can do specific chops between streams that loop until we swap them.",
+  "tasks": [
+    {
+      "task": "Record the acceptance as an event, as PREREG-001 requires. Leo was asked whether he accepts the items PREREG-001 marks [proposed], and answered 'yes, I accept' (2026-12-22 20:44 ET). No daily cap for paid generation was named, so that stays open and nothing paid runs",
+      "status": "done",
+      "note": "Ledger event evt-20261222-goal-004; acceptance note added to PREREG-001. Daily cap still open; nothing paid ran."
+    },
+    {
+      "task": "Record the decision on the control: the acceptance run replaces the warmup loop, which Leo ends himself. Add a dated amendment to the audience comparison: control L ends at the ceremony, and later programmed days are compared with its recorded history, not with a loop running beside them",
+      "status": "done",
+      "note": "Ledger event evt-20261222-goal-005; Amendment 1 in PREREG-001-AUDIENCE-COMPARISON.md (control L ends at the ceremony; rule 4 snapshots for 20-22 Dec recorded as not taken)."
+    },
+    {
+      "task": "Programmes as separate streams (part of M5): each stream is its own broadcast with its own title and run sheet, and its programme loops until Leo swaps it. Every pass after the first is logged as deliberate replay. Log the stream, run-sheet digest and pass number",
+      "status": "blocked",
+      "note": "Second miss (due 2026-12-26 16:05 ET; first miss 2026-12-25): host access and a second private X source have still not arrived. Blocked under the window rule; goes to Leo as a decision (runbook 2026-12-27, decision 1). Code built and tested locally.",
+      "due": "2026-12-26T16:05:00-05:00",
+      "missed_due": [
+        "2026-12-25T16:05:00-05:00"
+      ]
+    },
+    {
+      "task": "Before the ceremony: feed the new programme into a second source on X and check it in private, so that the warmup loop keeps running until the new one is known to work. An ended broadcast cannot be restarted",
+      "status": "blocked",
+      "note": "Freeze 2026-12-29: second miss (due 12-28, then 12-29). Needs M5 on the stream host (blocked) and an RTMP URL and key for a second, private X source. Goes to Leo as a decision; not rolled forward again.",
+      "due": "2026-12-29T16:05:00-05:00",
+      "missed_due": [
+        "2026-12-28T16:05:00-05:00"
+      ]
+    },
+    {
+      "task": "Before the ceremony: Leo saves the warmup loop's final totals (views, viewers, minutes watched, elapsed time) and its export. The daily snapshots of 20 to 22 December were not taken",
+      "status": "blocked",
+      "note": "Freeze 2026-12-30: second miss (due 12-29, then 12-30). Leo's own step; no record of the warmup loop's final totals or export reached the queue. Blocked; to Leo as a decision. Amendment 1 resolves R-20261219-003 from these totals, so it stays blocked too.",
+      "due": "2026-12-30T16:05:00-05:00",
+      "missed_due": [
+        "2026-12-29T16:05:00-05:00"
+      ]
+    },
+    {
+      "task": "Ceremony, proposed for the evening of 2026-12-29: Leo ends 'Future Radio Warmup', starts the new stream under its new title, and kicks it off. Record all three times. The A1 clock starts when the new stream is publicly live, so the changeover is outside the 24 hours",
+      "status": "blocked",
+      "note": "Freeze 2026-12-31: not held. Its purpose was to start the PREREG-001 acceptance run, whose latest start passed on 2026-12-30 23:59 EST. Whether to hold it at all after the deadline is Leo's decision (runbook 2027-01-01, decision 1); the warmup loop stays up until then."
+    },
+    {
+      "task": "First swap, no earlier than 24 hours after the kickoff: a second stream from a different run sheet, with no code change. This demonstrates A2 on the public stream. The A1 run must finish within one stream before it",
+      "status": "blocked",
+      "note": "Freeze 2026-12-31: follows the ceremony, which is now Leo's decision (runbook 2027-01-01, decision 1)."
+    },
+    {
+      "task": "Go or no-go at the 2026-12-29 freeze: a run sheet approved the day before with its preparation timed, the 2-hour soak passed, the new source checked and the outside observer working. If anything is missing, the warmup loop stays up and the ceremony moves. The latest start is 2026-12-30 23:59 EST",
+      "status": "done",
+      "note": "Freeze 2026-12-29, evaluated at 16:05 ET: NO-GO. No run sheet for 2026-12-29 was signed (no 'start prep' arrived), the M5 soak has not run, the second-source check is blocked, and the outside observer has not matched an M5 run. The ceremony does not happen on the evening of 12-29.",
+      "due": "2026-12-29T16:05:00-05:00"
+    }
+  ],
+  "status": "in_progress",
+  "history": [
+    {
+      "at": "2026-12-22T20:45:32-05:00",
+      "status": "queued",
+      "note": "received"
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "in_progress",
+      "task_index": null,
+      "note": "picked up at the 2026-12-23 freeze"
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "Ledger event evt-20261222-goal-004; acceptance note added to PREREG-001. Daily cap still open; nothing paid ran."
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "done",
+      "task_index": 1,
+      "note": "Ledger event evt-20261222-goal-005; Amendment 1 in PREREG-001-AUDIENCE-COMPARISON.md (control L ends at the ceremony; rule 4 snapshots for 20-22 Dec recorded as not taken)."
+    },
+    {
+      "at": "2026-12-23T16:11:10-05:00",
+      "status": "queued",
+      "task_index": 2,
+      "note": "Part of M5 (stream, sheet digest and pass number in the playout log). The run-sheet side is in place: stream.title is required and every pass after the first must be 'replay'.",
+      "due": "2026-12-25T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:11:11-05:00",
+      "status": "queued",
+      "task_index": 3,
+      "note": "Needs M5 and the second X source (decision 2). Must be done before the 2026-12-29 go/no-go.",
+      "due": "2026-12-28T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:11:11-05:00",
+      "status": "queued",
+      "task_index": 4,
+      "note": "Leo's step, before the ceremony. Reminder carried in each runbook.",
+      "due": "2026-12-29T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:11:11-05:00",
+      "status": "queued",
+      "task_index": 5,
+      "note": "Proposed for the evening of 2026-12-29, subject to the go/no-go."
+    },
+    {
+      "at": "2026-12-23T16:11:11-05:00",
+      "status": "queued",
+      "task_index": 6,
+      "note": "No earlier than 24 h after kickoff."
+    },
+    {
+      "at": "2026-12-23T16:11:11-05:00",
+      "status": "queued",
+      "task_index": 7,
+      "note": "Go/no-go at the 2026-12-29 freeze.",
+      "due": "2026-12-29T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-23T16:16:17-05:00",
+      "status": "in_progress",
+      "task_index": 2,
+      "note": "Playout logs stream title, sheet digest and pass number; passes after the first are logged as replay. Needs the host for the per-stream setup.",
+      "due": "2026-12-25T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-25T16:13:01-05:00",
+      "status": "in_progress",
+      "task_index": 2,
+      "note": "First miss (due 2026-12-25 16:05 ET): host access and a second private X source have not arrived (runbook decision). Code is built and tested locally. Second miss at the 2026-12-26 freeze makes this blocked.",
+      "due": "2026-12-26T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-26T16:10:11-05:00",
+      "status": "blocked",
+      "task_index": 2,
+      "note": "Second miss (due 2026-12-26 16:05 ET; first miss 2026-12-25): host access and a second private X source have still not arrived. Blocked under the window rule; goes to Leo as a decision (runbook 2026-12-27, decision 1). Code built and tested locally."
+    },
+    {
+      "at": "2026-12-28T16:11:56-05:00",
+      "status": "queued",
+      "task_index": 3,
+      "note": "First miss (due 2026-12-28 16:05 ET): M5 is not on the host and no second private X source has arrived. A second miss at the 2026-12-29 freeze blocks it, and the go/no-go fails with it.",
+      "due": "2026-12-29T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-29T16:14:32-05:00",
+      "status": "blocked",
+      "task_index": 3,
+      "note": "Freeze 2026-12-29: second miss (due 12-28, then 12-29). Needs M5 on the stream host (blocked) and an RTMP URL and key for a second, private X source. Goes to Leo as a decision; not rolled forward again."
+    },
+    {
+      "at": "2026-12-29T16:14:32-05:00",
+      "status": "queued",
+      "task_index": 4,
+      "note": "Freeze 2026-12-29: first miss. Leo's own step (save the warmup loop's final totals and export); no record of it reached the queue. Due at the 12-30 freeze.",
+      "due": "2026-12-30T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-29T16:14:32-05:00",
+      "status": "done",
+      "task_index": 7,
+      "note": "Freeze 2026-12-29, evaluated at 16:05 ET: NO-GO. No run sheet for 2026-12-29 was signed (no 'start prep' arrived), the M5 soak has not run, the second-source check is blocked, and the outside observer has not matched an M5 run. The ceremony does not happen on the evening of 12-29."
+    },
+    {
+      "at": "2026-12-29T16:14:32-05:00",
+      "status": "queued",
+      "task_index": 5,
+      "note": "Freeze 2026-12-29: not on 12-29 (go/no-go was no-go). New date waits for Leo's decision; 12-30 is the last date that still lets the acceptance run start by 2026-12-30 23:59 EST."
+    },
+    {
+      "at": "2026-12-30T16:06:56-05:00",
+      "status": "blocked",
+      "task_index": 4,
+      "note": "Freeze 2026-12-30: second miss (due 12-29, then 12-30). Leo's own step; no record of the warmup loop's final totals or export reached the queue. Blocked; to Leo as a decision. Amendment 1 resolves R-20261219-003 from these totals, so it stays blocked too."
+    },
+    {
+      "at": "2026-12-30T16:06:56-05:00",
+      "status": "queued",
+      "task_index": 5,
+      "note": "Freeze 2026-12-30: not held. No reply to the 12-29 decision 1 (host tomorrow / start without the second source / let it miss). The ceremony and kickoff can still happen tonight before 23:59 EST only if Leo acts; otherwise A6 cannot be met."
+    },
+    {
+      "at": "2026-12-31T16:12:07-05:00",
+      "status": "blocked",
+      "task_index": 5,
+      "note": "Freeze 2026-12-31: not held. Its purpose was to start the PREREG-001 acceptance run, whose latest start passed on 2026-12-30 23:59 EST. Whether to hold it at all after the deadline is Leo's decision (runbook 2027-01-01, decision 1); the warmup loop stays up until then."
+    },
+    {
+      "at": "2026-12-31T16:12:07-05:00",
+      "status": "blocked",
+      "task_index": 6,
+      "note": "Freeze 2026-12-31: follows the ceremony, which is now Leo's decision (runbook 2027-01-01, decision 1)."
+    }
+  ]
+}

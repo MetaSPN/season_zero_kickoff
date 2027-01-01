@@ -1,0 +1,44 @@
+{
+  "source_id": "emad-dot-product",
+  "status": "baseline",
+  "default_branch": "refs/heads/main",
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "classification_uncertain": false,
+  "research_change": false,
+  "instrumentation_change": false,
+  "default_branch_tip": "8042de58102d7768c6fadd0288a08a3f788278ce",
+  "observed_refs": [
+    {
+      "ref": "refs/heads/docs/audit-common-analysis-errors",
+      "sha": "b4036f9891034479d0450c6993290d83a9db1602"
+    },
+    {
+      "ref": "refs/heads/docs/axiomatic-method-review-clarity",
+      "sha": "b98dec6e9cd2ff78c16d9bf24480f5dbf748cbd6"
+    },
+    {
+      "ref": "refs/heads/docs/clarify-quantum-determination",
+      "sha": "b2fe2804634dfd89d783fffb25ccc5c04b3eb5eb"
+    },
+    {
+      "ref": "refs/heads/docs/lean-axioms-and-scope-20261207",
+      "sha": "42012f816f447e94a42dee21fc001f80c439e783"
+    },
+    {
+      "ref": "refs/heads/docs/lean-update-placement",
+      "sha": "f9812e645ac0711e2e322e652d3e63aed30a6b65"
+    },
+    {
+      "ref": "refs/heads/formalization/paper1-complete",
+      "sha": "6ddc09616e49468a6eb1c261035d7e22281d2cc3"
+    },
+    {
+      "ref": "refs/heads/main",
+      "sha": "8042de58102d7768c6fadd0288a08a3f788278ce"
+    }
+  ],
+  "note": "No previous observation available; refs recorded as baseline, no changes computed."
+}

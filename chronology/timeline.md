@@ -36,3 +36,4 @@
 ## Epoch C — Future Append-Only Updates (`> 2026-12-19`)
 
 - Reserved for verified external drops, independent replications, adversarial parameter sweeps (`frc-001`), Season 0 pilot measurements (`frc-002`), and superseding corrections.
+- **`2026-12-31` (`evt-20261231-goal-006`)** — **MetaSPN goal 1 not met** ([PREREG-001 outcome](../research/cycle-ii/preregistrations/PREREG-001-OUTCOME.md)): the latest start for the 24-hour acceptance run passed on 2026-12-30 23:59 EST with no run started; A3 met, A1 and A6 failed, A2, A4 and A5 shown off air only; `frc-006` resolved negative (`NEG-035`).

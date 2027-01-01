@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.2",
+  "source_id": "pequalnp-proofs",
+  "label": "P vs NP research watch (open-goat)",
+  "url": "https://github.com/open-goat/pequalnp-proofs",
+  "observed_at_utc": "2026-12-23T21:06:17Z",
+  "observation_boundary": {
+    "observes": [
+      "branch and tag refs (added, removed, moved; fast-forward or not)",
+      "first-parent commits on the default branch: commit time, subject, changed paths",
+      "commits introduced by moved or added refs, for classification only",
+      "default-branch changes and history rewrites"
+    ],
+    "does_not_observe": [
+      "GitHub releases (only the git tags behind them)",
+      "pull requests, reviews, issues, discussions and comments",
+      "CI runs, deployments, stars, forks and other platform metadata",
+      "file contents (mirrors are fetched without blobs)",
+      "author identities beyond what commit subjects contain"
+    ]
+  },
+  "instrumentation_paths": [],
+  "status": "verified_no_change",
+  "research_change": false,
+  "instrumentation_change": false,
+  "classification_uncertain": false,
+  "previous_observed_at_utc": "2026-12-22T21:06:10Z",
+  "default_branch": "refs/heads/main",
+  "default_branch_changed": false,
+  "head": {
+    "before": "4db4bf951404b36631eab8311508cfb712268273",
+    "after": "4db4bf951404b36631eab8311508cfb712268273"
+  },
+  "history_rewritten": false,
+  "new_commits": [],
+  "new_commits_truncated": false,
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "watch_date": "2026-12-23",
+  "run_id": "20261223T210617Z",
+  "payload_sha256": "120e9fd0a915576596d02de16f36d3f163924f57c8efaab42172cb39797c8eed"
+}

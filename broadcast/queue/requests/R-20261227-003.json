@@ -1,0 +1,74 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261227-003",
+  "received_at": "2026-12-27T17:15:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "tag pushed and observer is live now. - can we set up a local script on my machine that you can access to ssh through?",
+  "tasks": [
+    {
+      "task": "Record: Leo pushed cte-001/watcher-v1 (verify on GitHub)",
+      "status": "done",
+      "note": "Verified 17:15 ET: annotated tag 7ef3b10 -> 01496f3."
+    },
+    {
+      "task": "Record: outside observer running on Leo's machine",
+      "status": "done",
+      "note": "Recorded on R-20261222-001 task 4."
+    },
+    {
+      "task": "Give the stream host route: a way for the session to reach arc-vps through Leo's machine",
+      "status": "blocked",
+      "note": "Freeze 2026-12-30: second miss (due 12-29, then 12-30). This scheduled freeze runs in the cloud with no link to Leo's Mac, and no session linked to the Mac has reached arc-vps since 12-27. Blocked; to Leo as a decision (open a desktop session on the Mac with the handoff doc production/handoff-stream-host-2026-12-27.md).",
+      "due": "2026-12-30T16:05:00-05:00",
+      "missed_due": [
+        "2026-12-29T16:05:00-05:00"
+      ]
+    }
+  ],
+  "status": "in_progress",
+  "history": [
+    {
+      "at": "2026-12-27T17:15:57-05:00",
+      "status": "queued",
+      "note": "received"
+    },
+    {
+      "at": "2026-12-27T17:15:58-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "Verified 17:15 ET: annotated tag 7ef3b10 -> 01496f3."
+    },
+    {
+      "at": "2026-12-27T17:15:58-05:00",
+      "status": "done",
+      "task_index": 1,
+      "note": "Recorded on R-20261222-001 task 4."
+    },
+    {
+      "at": "2026-12-28T16:11:56-05:00",
+      "status": "queued",
+      "task_index": 2,
+      "note": "Not done at the 2026-12-28 freeze: the scheduled freeze runs in the cloud with no link to Leo's Mac, and the cloud cannot reach the host (port 22 refused 12-27). No tunnel script is needed: a Claude session opened in the desktop app with a folder on Leo's Mac gets a shell there that can run 'ssh arc-vps' (handoff doc production/handoff-stream-host-2026-12-27.md). Needs Leo to open that session; then read-only checks only.",
+      "due": "2026-12-29T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-28T16:11:56-05:00",
+      "status": "in_progress",
+      "task_index": null,
+      "note": "2 of 3 tasks done; host route carried to the 2026-12-29 freeze"
+    },
+    {
+      "at": "2026-12-29T16:14:33-05:00",
+      "status": "queued",
+      "task_index": 2,
+      "note": "Freeze 2026-12-29: first miss. This scheduled freeze runs in the cloud with no link to Leo's Mac, and the cloud cannot reach the host. Needs a session opened in the desktop app with a folder on Leo's Mac (handoff doc production/handoff-stream-host-2026-12-27.md). A second miss on 12-30 blocks it.",
+      "due": "2026-12-30T16:05:00-05:00"
+    },
+    {
+      "at": "2026-12-30T16:06:56-05:00",
+      "status": "blocked",
+      "task_index": 2,
+      "note": "Freeze 2026-12-30: second miss (due 12-29, then 12-30). This scheduled freeze runs in the cloud with no link to Leo's Mac, and no session linked to the Mac has reached arc-vps since 12-27. Blocked; to Leo as a decision (open a desktop session on the Mac with the handoff doc production/handoff-stream-host-2026-12-27.md)."
+    }
+  ]
+}

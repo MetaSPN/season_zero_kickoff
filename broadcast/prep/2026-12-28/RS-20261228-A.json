@@ -1,0 +1,1722 @@
+{
+ "schema_version": "0.1",
+ "sheet_id": "RS-20261228-A",
+ "broadcast_date": "2026-12-28",
+ "stream": {
+  "title": "Future Radio · programmed day (template A: observation block, then approved episodes)"
+ },
+ "day_length_s": 86400,
+ "fallback": {
+  "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a"
+ },
+ "approval": {
+  "by": "Leo Guinan",
+  "at": "2026-12-27T17:11:14-05:00"
+ },
+ "prep": {
+  "started_at": "2026-12-27T16:43:00-05:00",
+  "stopped_at": "2026-12-27T17:11:14-05:00"
+ },
+ "rendered": [
+  {
+   "kind": "updates",
+   "sha256": "1d6768340e49a109683fe7effa7fb036faaa3d9ee1d392db116a76a6365870a0",
+   "manifest": "updates-2026-12-27.json"
+  },
+  {
+   "kind": "board",
+   "sha256": "b6270bb24195f2e0f6410acc090a43c22d2210028ee15e23cec7cf2c322d6069",
+   "manifest": "board-2026-12-27.json"
+  },
+  {
+   "kind": "convergence",
+   "sha256": "da86a328309b8dfa00220ecc619d07af2880653795b241bb90168959946fb04c",
+   "manifest": "convergence-2026-12-27.json"
+  }
+ ],
+ "segments": [
+  {
+   "start_s": 0,
+   "length_s": 44,
+   "kind": "new",
+   "asset": {
+    "sha256": "1d6768340e49a109683fe7effa7fb036faaa3d9ee1d392db116a76a6365870a0",
+    "title": "updates 2026-12-27 (rendered)"
+   }
+  },
+  {
+   "start_s": 44,
+   "length_s": 30,
+   "kind": "new",
+   "asset": {
+    "sha256": "b6270bb24195f2e0f6410acc090a43c22d2210028ee15e23cec7cf2c322d6069",
+    "title": "board 2026-12-27 (rendered)"
+   }
+  },
+  {
+   "start_s": 74,
+   "length_s": 25,
+   "kind": "new",
+   "asset": {
+    "sha256": "da86a328309b8dfa00220ecc619d07af2880653795b241bb90168959946fb04c",
+    "title": "convergence 2026-12-27 (rendered)"
+   }
+  },
+  {
+   "start_s": 99,
+   "length_s": 1201,
+   "kind": "approved",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 1300,
+   "length_s": 398,
+   "kind": "approved",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 1698,
+   "length_s": 345,
+   "kind": "approved",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 2043,
+   "length_s": 409,
+   "kind": "approved",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 2452,
+   "length_s": 296,
+   "kind": "approved",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 2748,
+   "length_s": 294,
+   "kind": "approved",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 3042,
+   "length_s": 328,
+   "kind": "approved",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 3370,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 4571,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 4969,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 5314,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 5723,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 6019,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 6313,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 6641,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 7842,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 8240,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 8585,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 8994,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 9290,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 9584,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 9912,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 11113,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 11511,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 11856,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 12265,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 12561,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 12855,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 13183,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 14384,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 14782,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 15127,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 15536,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 15832,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 16126,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 16454,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 17655,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 18053,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 18398,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 18807,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 19103,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 19397,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 19725,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 20926,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 21324,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 21669,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 22078,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 22374,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 22668,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 22996,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 24197,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 24595,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 24940,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 25349,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 25645,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 25939,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 26267,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 27468,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 27866,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 28211,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 28620,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 28916,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 29210,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 29538,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 30739,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 31137,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 31482,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 31891,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 32187,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 32481,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 32809,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 34010,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 34408,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 34753,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 35162,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 35458,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 35752,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 36080,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 37281,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 37679,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 38024,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 38433,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 38729,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 39023,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 39351,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 40552,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 40950,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 41295,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 41704,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 42000,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 42294,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 42622,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 43823,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 44221,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 44566,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 44975,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 45271,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 45565,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 45893,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 47094,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 47492,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 47837,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 48246,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 48542,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 48836,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 49164,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 50365,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 50763,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 51108,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 51517,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 51813,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 52107,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 52435,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 53636,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 54034,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 54379,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 54788,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 55084,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 55378,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 55706,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 56907,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 57305,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 57650,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 58059,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 58355,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 58649,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 58977,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 60178,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 60576,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 60921,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 61330,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 61626,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 61920,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 62248,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 63449,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 63847,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 64192,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 64601,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 64897,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 65191,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 65519,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 66720,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 67118,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 67463,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 67872,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 68168,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 68462,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 68790,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 69991,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 70389,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 70734,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 71143,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 71439,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 71733,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 72061,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 73262,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 73660,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 74005,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 74414,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 74710,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 75004,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 75332,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 76533,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 76931,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 77276,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 77685,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 77981,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 78275,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 78603,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 79804,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 80202,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 80547,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 80956,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 81252,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 81546,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 81874,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 83075,
+   "length_s": 398,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  },
+  {
+   "start_s": 83473,
+   "length_s": 345,
+   "kind": "replay",
+   "asset": {
+    "sha256": "67ea7ef451eec884b227f972e4bf5324efaee4532e5062e1225bc8134dc54056",
+    "title": "Extension 03: Temporal Hardness"
+   }
+  },
+  {
+   "start_s": 83818,
+   "length_s": 409,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0235e47f471aca55114cf148a4360ef5ab2745dac94f95031c40d0e8026a87f1",
+    "title": "Episode 02: The Asymmetry (v3, L040 retake: ledger now merged, PR #1 d4b03d1)"
+   }
+  },
+  {
+   "start_s": 84227,
+   "length_s": 296,
+   "kind": "replay",
+   "asset": {
+    "sha256": "1a16194da23b66c18673fbf55bda152425ad8823b709b88f2ee6b7e81aeb30b5",
+    "title": "Extension 02: One Dot Product (baseline)"
+   }
+  },
+  {
+   "start_s": 84523,
+   "length_s": 294,
+   "kind": "replay",
+   "asset": {
+    "sha256": "74b0bffb2491af8f3dc7918921295807ae999f9363a9ed91b8d6bdb5071c6425",
+    "title": "Extension 04: Twenty-Five Hundred Pages"
+   }
+  },
+  {
+   "start_s": 84817,
+   "length_s": 328,
+   "kind": "replay",
+   "asset": {
+    "sha256": "0033757ada4f2e1a11d7b7e3f2036e189c04b0585e44c969bdb0332b7a354301",
+    "title": "Extension 05: Three Constants"
+   }
+  },
+  {
+   "start_s": 85145,
+   "length_s": 1201,
+   "kind": "replay",
+   "asset": {
+    "sha256": "db2514814730e700094cb17178452ec4ff2d9bb7892c3d4c95b7c34911b84b1a",
+    "title": "The First Broadcast"
+   }
+  },
+  {
+   "start_s": 86346,
+   "length_s": 54,
+   "kind": "replay",
+   "asset": {
+    "sha256": "00aaa94706e0440099ad9b3179e7377ff218e67f9244a035b34199b56d6356ea",
+    "title": "Extension 01: The Further Theorems"
+   }
+  }
+ ]
+}

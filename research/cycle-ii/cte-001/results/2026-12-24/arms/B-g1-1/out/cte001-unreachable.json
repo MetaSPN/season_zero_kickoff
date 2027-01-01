@@ -1,0 +1,15 @@
+{
+  "source_id": "cte001-unreachable",
+  "url": "file:///tmp/cte/g1/remotes/does-not-exist.git",
+  "observed_at_utc": "2026-12-24T22:34:59Z",
+  "status": "observation_unavailable",
+  "default_branch": null,
+  "new_commits": [],
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [],
+  "classification_uncertain": false,
+  "research_change": false,
+  "instrumentation_change": false,
+  "note": "git ls-remote failed: repository does not exist / could not be read"
+}

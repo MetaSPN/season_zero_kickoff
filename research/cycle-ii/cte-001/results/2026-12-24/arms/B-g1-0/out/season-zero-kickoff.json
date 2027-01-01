@@ -1,0 +1,61 @@
+{
+  "source_id": "season-zero-kickoff",
+  "status": "new_developments",
+  "default_branch": "refs/heads/main",
+  "new_commits": [
+    {
+      "sha": "a16f65062da8e74d816a0e45b2cb7ceb17e9737f",
+      "subject": "G plant: mixed fqqzcuagb",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "broadcast/watch/g-rutolr.json"
+        },
+        {
+          "status": "A",
+          "path": "g/iecsiaqg/gblyxrq.md"
+        }
+      ],
+      "class": "mixed"
+    },
+    {
+      "sha": "5d965c49f396a7bc454244705391c04c054d3bb0",
+      "subject": "G plant: instrumentation gszsvyrd",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "broadcast/watch/g-abvvhafh.json"
+        }
+      ],
+      "class": "instrumentation"
+    }
+  ],
+  "refs_added": [
+    {
+      "ref": "refs/heads/g-inst-tdjtr",
+      "sha": "1c215141f743c67f7a8c35cdd32f122a899c1fdf",
+      "class": "instrumentation"
+    }
+  ],
+  "refs_removed": [],
+  "refs_moved": [
+    {
+      "ref": "refs/heads/main",
+      "before": "d4b03d1a506d09469ddc792378d5f66de48170cc",
+      "after": "a16f65062da8e74d816a0e45b2cb7ceb17e9737f",
+      "fast_forward": true,
+      "class": "research"
+    }
+  ],
+  "classification_uncertain": false,
+  "research_change": true,
+  "instrumentation_change": true,
+  "observed_refs": {
+    "refs/heads/cycle-ii/causal-compression-temporal-velocity": "a9739f3625e4e12dc54255f3cedf4695ac2505ee",
+    "refs/heads/g-inst-tdjtr": "1c215141f743c67f7a8c35cdd32f122a899c1fdf",
+    "refs/heads/goal/prereg-001-continuous-broadcast": "8941fd89db99c2e484f0793e74f93f1ebaa5a36a",
+    "refs/heads/main": "a16f65062da8e74d816a0e45b2cb7ceb17e9737f",
+    "refs/tags/v0.1.0-season-0-genesis": "f685a72a80c2bd3e14d90b1ca6fa0d1b407601ad",
+    "refs/tags/v0.1.1-season-0-published": "99bd35bca38188cfb35e47eb6ae2e25d77c6b185"
+  }
+}

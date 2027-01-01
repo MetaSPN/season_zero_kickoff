@@ -1,0 +1,62 @@
+{
+  "schema_version": "0.2",
+  "source_id": "season-zero-kickoff",
+  "label": "MetaSPN Season Zero (this repository)",
+  "url": "https://github.com/MetaSPN/season_zero_kickoff",
+  "observed_at_utc": "2026-12-30T21:06:21Z",
+  "observation_boundary": {
+    "observes": [
+      "branch and tag refs (added, removed, moved; fast-forward or not)",
+      "first-parent commits on the default branch: commit time, subject, changed paths",
+      "commits introduced by moved or added refs, for classification only",
+      "default-branch changes and history rewrites"
+    ],
+    "does_not_observe": [
+      "GitHub releases (only the git tags behind them)",
+      "pull requests, reviews, issues, discussions and comments",
+      "CI runs, deployments, stars, forks and other platform metadata",
+      "file contents (mirrors are fetched without blobs)",
+      "author identities beyond what commit subjects contain"
+    ]
+  },
+  "instrumentation_paths": [
+    "broadcast/watch/",
+    "broadcast/tests/test_watch.py",
+    "research/cycle-ii/preregistrations/PREREG-001-LOG.md"
+  ],
+  "status": "new_developments",
+  "research_change": true,
+  "instrumentation_change": true,
+  "classification_uncertain": false,
+  "previous_observed_at_utc": "2026-12-29T21:06:16Z",
+  "default_branch": "refs/heads/main",
+  "default_branch_changed": false,
+  "head": {
+    "before": "d4b03d1a506d09469ddc792378d5f66de48170cc",
+    "after": "d4b03d1a506d09469ddc792378d5f66de48170cc"
+  },
+  "history_rewritten": false,
+  "new_commits": [],
+  "new_commits_truncated": false,
+  "refs_added": [],
+  "refs_removed": [],
+  "refs_moved": [
+    {
+      "ref": "refs/heads/goal/request-queue",
+      "before": "5e1631708f4f47ad588f403a51c3be86dfd765ed",
+      "after": "2cc4b320730e647d7a0d0385bdd13177f459cba2",
+      "fast_forward": true,
+      "commits_classified": 1,
+      "truncated": false,
+      "class_counts": {
+        "research": 0,
+        "instrumentation": 0,
+        "mixed": 1
+      },
+      "class": "research"
+    }
+  ],
+  "watch_date": "2026-12-30",
+  "run_id": "20261230T210621Z",
+  "payload_sha256": "313820b4bdb156338e64b3997863ab8b23f893500e284892efbcbb5a86fcb051"
+}

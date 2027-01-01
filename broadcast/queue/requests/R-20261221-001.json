@@ -1,0 +1,45 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261221-001",
+  "received_at": "2026-12-21T08:53:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "All approved. You can do the retake. That source list is fine.",
+  "tasks": [
+    {
+      "task": "Record decisions from runbook 2026-12-21: Ext02/04/05 approved for air (decision 5); watch list of 5 confirmed (decision 2)",
+      "status": "done",
+      "note": "broadcast/catalog/reuse-tier.json: 7 approved, 54.5 min; watchlist.json 'confirmed' block added"
+    },
+    {
+      "task": "Retake Episode 02 The Asymmetry (decision 1): re-voice L040 (Bookkeeper, voice yE92kjHV7JLsMwRaRjeg) as 'The ledger. Five claims, now merged into the Season Zero repository. One checked, and elementary. Four proposals or hypotheses, unreviewed.' (PR #1 merged 2026-12-19 15:02 ET, d4b03d1); update the board footer (panels.js line 80) and credits line to 'merged (PR #1, d4b03d1)'; gate, export v3, log credits, send for approval. v2 stays the posted cut until Leo swaps it",
+      "status": "done",
+      "note": "Freeze 2026-12-21: L040 re-voiced (Bookkeeper, eleven_v4, 1 take, 139 credits, flow DRDg4tMwJMPs8qJBDIvJ, generation NGz3A9JI1CKJ3i4JIPFQ); footer and credits now 'merged (PR #1, d4b03d1)'; gate L040 exact (37/48 overall, as v2); v3 exported 6:49, -16.9 LUFS, sha256 0235e47f...87f1, sent to Leo for approval; v2 stays posted. Studio commit 10430d0 (future-radio-studio, gods-vs-monsters)."
+    }
+  ],
+  "status": "done",
+  "history": [
+    {
+      "at": "2026-12-21T08:54:15-05:00",
+      "status": "queued",
+      "note": "received"
+    },
+    {
+      "at": "2026-12-21T08:54:18-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "broadcast/catalog/reuse-tier.json: 7 approved, 54.5 min; watchlist.json 'confirmed' block added"
+    },
+    {
+      "at": "2026-12-21T16:16:09-05:00",
+      "status": "done",
+      "task_index": 1,
+      "note": "Freeze 2026-12-21: L040 re-voiced (Bookkeeper, eleven_v4, 1 take, 139 credits, flow DRDg4tMwJMPs8qJBDIvJ, generation NGz3A9JI1CKJ3i4JIPFQ); footer and credits now 'merged (PR #1, d4b03d1)'; gate L040 exact (37/48 overall, as v2); v3 exported 6:49, -16.9 LUFS, sha256 0235e47f...87f1, sent to Leo for approval; v2 stays posted. Studio commit 10430d0 (future-radio-studio, gods-vs-monsters)."
+    },
+    {
+      "at": "2026-12-21T16:16:09-05:00",
+      "status": "done",
+      "task_index": null,
+      "note": "both tasks done at the 2026-12-21 freeze"
+    }
+  ]
+}

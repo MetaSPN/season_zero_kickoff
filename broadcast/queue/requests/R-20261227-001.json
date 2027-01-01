@@ -1,0 +1,95 @@
+{
+  "schema_version": "0.1",
+  "request_id": "R-20261227-001",
+  "received_at": "2026-12-27T16:43:00-05:00",
+  "source": "Leo Guinan, studio chat",
+  "text": "let's set up the outside observer locally on this machine. give me the command to push the tag. start prep. accept all. Daily cap of $20. let's create an episode for it. [+ pasted HANDOVER-X-STREAM.md, Marvin, 2026-12-22]",
+  "tasks": [
+    {
+      "task": "Outside observer (decision 2): set it up to run locally on Leo's machine; record from outside the host what the public stream shows, timestamped, matched to the run sheet",
+      "status": "done",
+      "note": "broadcast/observer built (observe + match), tested; run command given to Leo. The observation of an M5 run continues under R-20261222-001 task 4."
+    },
+    {
+      "task": "Give Leo the command to push cte-001/watcher-v1 (decision 3)",
+      "status": "done",
+      "note": "Command given in chat at ~16:44 ET (same as runbook 2026-12-28 decision 3). R-20261224-001 task 4 stays blocked until the tag shows on GitHub."
+    },
+    {
+      "task": "Start the timed prep for 2026-12-28 (decision 4); Leo's 'approve' stops the clock",
+      "status": "done",
+      "note": "Approved 17:11:14 ET (R-20261227-002): 28.2 min, A3 met. RS-20261228-A signed."
+    },
+    {
+      "task": "Accept all pending M2 candidates for 2026-12-26 and 2026-12-27 in Leo's name and promote them (decision 5)",
+      "status": "done",
+      "note": "10 candidates (5 for 12-26, 5 for 12-27) accepted with reviewer Leo and promoted to chronology/events.jsonl."
+    },
+    {
+      "task": "Record the daily cap for station programming: $20 per day (decision 6)",
+      "status": "done",
+      "note": "Recorded in PREREG-001 §2 table and §8 item 2: $20/day for paid generation on station programming. Leo's own episode requests are authorized by the request and not counted against it (stated as the reading taken; Leo can correct)."
+    },
+    {
+      "task": "Create an episode on the openai-math BSD claim (decision 7); Leo's own episode request, paid generation authorized by the request",
+      "status": "done",
+      "note": "Ext 06 · The Leading Coefficient v1 exported (4:44, -16.4 LUFS, sha256 1c345109...), sent to Leo; awaiting approval, not released. 4,016 credits ($0.48), 1 retake. Studio e3b0cb5 on gods-vs-monsters; Project sheet production/the-leading-coefficient.md."
+    }
+  ],
+  "status": "done",
+  "history": [
+    {
+      "at": "2026-12-27T16:43:18-05:00",
+      "status": "queued",
+      "note": "received"
+    },
+    {
+      "at": "2026-12-27T16:50:38-05:00",
+      "status": "done",
+      "task_index": 0,
+      "note": "broadcast/observer built (observe + match), tested; run command given to Leo. The observation of an M5 run continues under R-20261222-001 task 4."
+    },
+    {
+      "at": "2026-12-27T16:50:38-05:00",
+      "status": "done",
+      "task_index": 1,
+      "note": "Command given in chat at ~16:44 ET (same as runbook 2026-12-28 decision 3). R-20261224-001 task 4 stays blocked until the tag shows on GitHub."
+    },
+    {
+      "at": "2026-12-27T16:50:38-05:00",
+      "status": "in_progress",
+      "task_index": 2,
+      "note": "Prep for 2026-12-28 started 16:43:00 ET (Leo's message time), RS-20261228-A, 3 rendered segments (99 s) sent for review. Waiting for 'approve'."
+    },
+    {
+      "at": "2026-12-27T16:50:38-05:00",
+      "status": "done",
+      "task_index": 3,
+      "note": "10 candidates (5 for 12-26, 5 for 12-27) accepted with reviewer Leo and promoted to chronology/events.jsonl."
+    },
+    {
+      "at": "2026-12-27T16:50:38-05:00",
+      "status": "done",
+      "task_index": 4,
+      "note": "Recorded in PREREG-001 §2 table and §8 item 2: $20/day for paid generation on station programming. Leo's own episode requests are authorized by the request and not counted against it (stated as the reading taken; Leo can correct)."
+    },
+    {
+      "at": "2026-12-27T17:03:57-05:00",
+      "status": "done",
+      "task_index": 5,
+      "note": "Ext 06 · The Leading Coefficient v1 exported (4:44, -16.4 LUFS, sha256 1c345109...), sent to Leo; awaiting approval, not released. 4,016 credits ($0.48), 1 retake. Studio e3b0cb5 on gods-vs-monsters; Project sheet production/the-leading-coefficient.md."
+    },
+    {
+      "at": "2026-12-27T17:11:34-05:00",
+      "status": "done",
+      "task_index": 2,
+      "note": "Approved 17:11:14 ET (R-20261227-002): 28.2 min, A3 met. RS-20261228-A signed."
+    },
+    {
+      "at": "2026-12-28T16:11:56-05:00",
+      "status": "done",
+      "task_index": null,
+      "note": "All 6 tasks done 2026-12-27 (closed at the 2026-12-28 freeze)"
+    }
+  ]
+}

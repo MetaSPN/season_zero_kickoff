@@ -1,0 +1,144 @@
+{
+  "schema_version": "0.1",
+  "renderer": "broadcast.render.convergence",
+  "renderer_version": "m4-0.1",
+  "kind": "convergence",
+  "date": "2026-12-27",
+  "file": "convergence-2026-12-27.mp4",
+  "sha256": "da86a328309b8dfa00220ecc619d07af2880653795b241bb90168959946fb04c",
+  "duration_s": 25,
+  "inputs": [
+    {
+      "path": "chronology/events.jsonl",
+      "sha256": "d4569206cc5a95e5bf5e993c615df5f8ab81463792dbd0b07f18f0d76e7cd0b4"
+    },
+    {
+      "path": "chronology/relationships.jsonl",
+      "sha256": "fe4e5bc41d7cda0edc98f928b8327c4a300de8f17d38686208d4aa5c233f37a6"
+    },
+    {
+      "path": "broadcast/mapping/sources.json",
+      "sha256": "0aad519fae77dbacc82376e9a44bbd7419ecb5449ea500ac651179da45b78433"
+    }
+  ],
+  "facts": {
+    "series": [
+      {
+        "date": "2026-12-14",
+        "J": null,
+        "Phi": null,
+        "active_systems": 0,
+        "updates": 0,
+        "observations": 0
+      },
+      {
+        "date": "2026-12-15",
+        "J": null,
+        "Phi": null,
+        "active_systems": 0,
+        "updates": 0,
+        "observations": 0
+      },
+      {
+        "date": "2026-12-16",
+        "J": null,
+        "Phi": null,
+        "active_systems": 0,
+        "updates": 0,
+        "observations": 0
+      },
+      {
+        "date": "2026-12-17",
+        "J": null,
+        "Phi": null,
+        "active_systems": 0,
+        "updates": 0,
+        "observations": 0
+      },
+      {
+        "date": "2026-12-18",
+        "J": null,
+        "Phi": null,
+        "active_systems": 0,
+        "updates": 0,
+        "observations": 0
+      },
+      {
+        "date": "2026-12-19",
+        "J": null,
+        "Phi": null,
+        "active_systems": 0,
+        "updates": 0,
+        "observations": 0
+      },
+      {
+        "date": "2026-12-20",
+        "J": null,
+        "Phi": null,
+        "active_systems": 0,
+        "updates": 0,
+        "observations": 0
+      },
+      {
+        "date": "2026-12-21",
+        "J": null,
+        "Phi": null,
+        "active_systems": 0,
+        "updates": 0,
+        "observations": 0
+      },
+      {
+        "date": "2026-12-22",
+        "J": null,
+        "Phi": null,
+        "active_systems": 0,
+        "updates": 0,
+        "observations": 0
+      },
+      {
+        "date": "2026-12-23",
+        "J": null,
+        "Phi": null,
+        "active_systems": 0,
+        "updates": 0,
+        "observations": 4
+      },
+      {
+        "date": "2026-12-24",
+        "J": null,
+        "Phi": null,
+        "active_systems": 0,
+        "updates": 0,
+        "observations": 8
+      },
+      {
+        "date": "2026-12-25",
+        "J": null,
+        "Phi": null,
+        "active_systems": 0,
+        "updates": 0,
+        "observations": 12
+      },
+      {
+        "date": "2026-12-26",
+        "J": null,
+        "Phi": null,
+        "active_systems": 0,
+        "updates": 0,
+        "observations": 16
+      },
+      {
+        "date": "2026-12-27",
+        "J": null,
+        "Phi": null,
+        "active_systems": 1,
+        "updates": 1,
+        "observations": 20
+      }
+    ],
+    "computable_points": 0
+  },
+  "tier": "observation",
+  "sheet_kind": "new",
+  "approval": "awaiting_approval"
+}

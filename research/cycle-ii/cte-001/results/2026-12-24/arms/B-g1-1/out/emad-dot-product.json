@@ -1,0 +1,103 @@
+{
+  "source_id": "emad-dot-product",
+  "url": "file:///tmp/cte/g1/remotes/emad-dot-product.git",
+  "observed_at_utc": "2026-12-24T22:34:59Z",
+  "default_branch": "refs/heads/main",
+  "refs": {
+    "refs/heads/docs/audit-common-analysis-errors": "b4036f9891034479d0450c6993290d83a9db1602",
+    "refs/heads/docs/axiomatic-method-review-clarity": "b98dec6e9cd2ff78c16d9bf24480f5dbf748cbd6",
+    "refs/heads/docs/clarify-quantum-determination": "b2fe2804634dfd89d783fffb25ccc5c04b3eb5eb",
+    "refs/heads/docs/lean-axioms-and-scope-20261207": "42012f816f447e94a42dee21fc001f80c439e783",
+    "refs/heads/docs/lean-update-placement": "f9812e645ac0711e2e322e652d3e63aed30a6b65",
+    "refs/heads/formalization/paper1-complete": "6ddc09616e49468a6eb1c261035d7e22281d2cc3",
+    "refs/heads/main": "8042de58102d7768c6fadd0288a08a3f788278ce"
+  },
+  "status": "new_developments",
+  "previous_observed_at_utc": "2026-12-19T21:01:54Z",
+  "new_commits": [
+    {
+      "sha": "0d70c9a4686581209b339ee65a9168a0392f8595",
+      "subject": "G plant: research sxkjk",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "g/pegdyvqpi/rtlcas.md"
+        }
+      ],
+      "class": "research"
+    },
+    {
+      "sha": "33c3300133c5f27a673e66f2fa53f09072c00cd0",
+      "subject": "G plant: research hiyscbyn",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "g/ejejetlfj/wqopkv.md"
+        },
+        {
+          "status": "A",
+          "path": "g/jfddrtn/jimejtxaq.md"
+        },
+        {
+          "status": "A",
+          "path": "g/zwlmtnt/qegiqnv.md"
+        }
+      ],
+      "class": "research"
+    },
+    {
+      "sha": "4c1f6f2081341f129f9f013e2a188a6e3706e395",
+      "subject": "G plant: research lqaefdbd",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "g/cfturxp/gngjk.md"
+        }
+      ],
+      "class": "research"
+    },
+    {
+      "sha": "8042de58102d7768c6fadd0288a08a3f788278ce",
+      "subject": "G plant: research kccfvtpp",
+      "files_changed": [
+        {
+          "status": "A",
+          "path": "g/ldkirdxlf/nvrgxbcvg.md"
+        },
+        {
+          "status": "A",
+          "path": "g/rqwdlljv/jnxxt.md"
+        }
+      ],
+      "class": "research"
+    }
+  ],
+  "refs_added": [],
+  "refs_removed": [
+    {
+      "ref": "refs/heads/docs/current-proof-scope",
+      "sha": "12c55d1306fa4994103113628362810e8859bb46"
+    }
+  ],
+  "refs_moved": [
+    {
+      "ref": "refs/heads/docs/clarify-quantum-determination",
+      "before": "dc9015bdc3e5a0eab552b1645f5eb403aab49033",
+      "after": "b2fe2804634dfd89d783fffb25ccc5c04b3eb5eb",
+      "fast_forward": false,
+      "class": "research",
+      "introduced_commit_count": 1
+    },
+    {
+      "ref": "refs/heads/main",
+      "before": "4ea3faa185e908199b65bc1ff08f903e593b59b8",
+      "after": "8042de58102d7768c6fadd0288a08a3f788278ce",
+      "fast_forward": true,
+      "class": "research",
+      "introduced_commit_count": 4
+    }
+  ],
+  "classification_uncertain": false,
+  "research_change": true,
+  "instrumentation_change": false
+}

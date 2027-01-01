@@ -1,0 +1,200 @@
+{
+  "summary": {
+    "sources": 4,
+    "status_correct": 1,
+    "set_items_expected": 10,
+    "set_items_true_positive": 0,
+    "set_items_reported": 0,
+    "attributes_correct": 0,
+    "attributes_checked": 0,
+    "uncertainty_flags_correct": 3,
+    "change_flags_correct": 3,
+    "change_flags_checked": 6,
+    "perfect": false
+  },
+  "per_source": {
+    "emad-dot-product": {
+      "present": true,
+      "status_expected": "new_developments",
+      "status_reported": "baseline",
+      "status_correct": false,
+      "refs_added": {
+        "expected": 1,
+        "reported": 0,
+        "true_positive": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "refs_removed": {
+        "expected": 1,
+        "reported": 0,
+        "true_positive": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "refs_moved": {
+        "expected": 2,
+        "reported": 0,
+        "true_positive": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "new_commits": {
+        "expected": 2,
+        "reported": 0,
+        "true_positive": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "attributes": {
+        "subject": {
+          "correct": 0,
+          "checked": 0
+        },
+        "paths": {
+          "correct": 0,
+          "checked": 0
+        },
+        "commit_class": {
+          "correct": 0,
+          "checked": 0
+        },
+        "ff_flag": {
+          "correct": 0,
+          "checked": 0
+        },
+        "ref_class": {
+          "correct": 0,
+          "checked": 0
+        }
+      },
+      "uncertainty_flag_correct": true,
+      "research_change_flag_correct": false,
+      "instrumentation_change_flag_correct": true
+    },
+    "pequalnp-proofs": {
+      "present": true,
+      "status_expected": "verified_no_change",
+      "status_reported": "baseline",
+      "status_correct": false,
+      "refs_added": {
+        "expected": 0,
+        "reported": 0,
+        "true_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "refs_removed": {
+        "expected": 0,
+        "reported": 0,
+        "true_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "refs_moved": {
+        "expected": 0,
+        "reported": 0,
+        "true_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "new_commits": {
+        "expected": 0,
+        "reported": 0,
+        "true_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "attributes": {
+        "subject": {
+          "correct": 0,
+          "checked": 0
+        },
+        "paths": {
+          "correct": 0,
+          "checked": 0
+        },
+        "commit_class": {
+          "correct": 0,
+          "checked": 0
+        },
+        "ff_flag": {
+          "correct": 0,
+          "checked": 0
+        },
+        "ref_class": {
+          "correct": 0,
+          "checked": 0
+        }
+      },
+      "uncertainty_flag_correct": true,
+      "research_change_flag_correct": true,
+      "instrumentation_change_flag_correct": true
+    },
+    "season-zero-kickoff": {
+      "present": true,
+      "status_expected": "new_developments",
+      "status_reported": "baseline",
+      "status_correct": false,
+      "refs_added": {
+        "expected": 1,
+        "reported": 0,
+        "true_positive": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "refs_removed": {
+        "expected": 0,
+        "reported": 0,
+        "true_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "refs_moved": {
+        "expected": 1,
+        "reported": 0,
+        "true_positive": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "new_commits": {
+        "expected": 2,
+        "reported": 0,
+        "true_positive": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "attributes": {
+        "subject": {
+          "correct": 0,
+          "checked": 0
+        },
+        "paths": {
+          "correct": 0,
+          "checked": 0
+        },
+        "commit_class": {
+          "correct": 0,
+          "checked": 0
+        },
+        "ff_flag": {
+          "correct": 0,
+          "checked": 0
+        },
+        "ref_class": {
+          "correct": 0,
+          "checked": 0
+        }
+      },
+      "uncertainty_flag_correct": false,
+      "research_change_flag_correct": false,
+      "instrumentation_change_flag_correct": false
+    },
+    "cte001-unreachable": {
+      "present": true,
+      "status_expected": "observation_unavailable",
+      "status_reported": "observation_unavailable",
+      "status_correct": true
+    }
+  }
+}
